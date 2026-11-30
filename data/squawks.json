@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-30T18:25:44Z",
+ "generated_at": "2026-11-30T19:25:46Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d955ebd4fea0",
+   "ts": "2026-11-30T19:25:10Z",
+   "headline": "Nine nations sign founding charter of a Canada-led global defence bank in Luxembourg",
+   "detail": "Reuters reports that nine countries signed the charter on Monday for what is described as the world's first global defence bank, which aims to fund allied rearmament. Other nations have been given extra time to join after the initiative struggled to win backing from other major economies.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "448065268282c2da"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3khj6hpzy2e",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3khj6hpzy2e"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8f0a6ee32e22",
+   "created_at": "2026-11-30T19:25:46Z"
+  },
   {
    "id": "782d3c3b0431",
    "ts": "2026-11-30T18:25:11Z",
@@ -4607,27 +4628,6 @@
    "model": "opus",
    "run_id": "ef5565a0e812",
    "created_at": "2026-11-23T09:01:22Z"
-  },
-  {
-   "id": "26bad777e9f1",
-   "ts": "2026-11-23T08:51:43Z",
-   "headline": "Iran dismisses reports that its oil tankers are being loaded as speculation",
-   "detail": "Iran called reports about the loading of its oil tankers speculation, according to a market news feed. The statement comes while the US naval blockade of Iran remains in place.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "428da9a6ab51fc82"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2xqtztwgz2b",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2xqtztwgz2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0d444d46d140",
-   "created_at": "2026-11-23T08:56:00Z"
   }
  ]
 }
