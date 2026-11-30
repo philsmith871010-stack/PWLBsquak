@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-27T22:05:57Z",
+ "generated_at": "2026-11-30T06:20:47Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "70ebe34769a6",
+   "ts": "2026-11-29T22:25:09Z",
+   "headline": "Former BoJ executive Maeda says a December rate hike is likely and borrowing costs could reach 2.25% next year",
+   "detail": "Eiji Maeda, a former Bank of Japan executive, told Reuters the BoJ is likely to raise rates in December unless there is a severe stock market pullback. He said rates could go as high as 2.25% next year.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "2a0ec83103ce8835"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ib43hoid2b",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3ib43hoid2b"
+    }
+   ],
+   "model": "opus",
+   "run_id": "42232e0f33f9",
+   "created_at": "2026-11-30T06:20:47Z"
+  },
   {
    "id": "5bd7c3d13a42",
    "ts": "2026-11-27T22:05:12Z",
@@ -4745,27 +4766,6 @@
    "model": "opus",
    "run_id": "87278ba927ea",
    "created_at": "2026-11-20T20:45:51Z"
-  },
-  {
-   "id": "555617eecec0",
-   "ts": "2026-11-20T20:31:27Z",
-   "headline": "Trump threatens a heavy tax on data centres built outside the US, citing competition with China over AI",
-   "detail": "The Financial Times reports that the US president threatened a 'tremendous' tax on data centres built abroad, saying the aim is to stop Beijing taking the lead in AI development.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "0de64240fedd55a8"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n2rgkihl7f2u",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n2rgkihl7f2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "89549478dd31",
-   "created_at": "2026-11-20T20:35:44Z"
   }
  ]
 }
