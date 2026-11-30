@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-30T12:51:02Z",
+ "generated_at": "2026-11-30T13:15:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "78d7f1fb58d2",
+   "ts": "2026-11-30T11:20:35Z",
+   "headline": "Average rate on new UK mortgages rises to 4.7% in October from 4.63% in September, BoE data show",
+   "detail": "The Bank of England's Money and Credit release for October shows the average interest rate paid on newly agreed mortgages rose to 4.7%, up from 4.63% the month before.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "4e5f9ff837a42ef6"
+   ],
+   "sources": [
+    {
+     "author": "cityam.com.web.brid.gy",
+     "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n3jsojpulim2",
+     "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n3jsojpulim2"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ac3b1af1c4c0",
+   "created_at": "2026-11-30T13:15:54Z"
+  },
   {
    "id": "0c52ff966e80",
    "ts": "2026-11-30T12:50:15Z",
@@ -4637,33 +4658,6 @@
    "model": "opus",
    "run_id": "77f8ea9b4f85",
    "created_at": "2026-11-23T07:20:52Z"
-  },
-  {
-   "id": "70317d595916",
-   "ts": "2026-11-23T06:58:58Z",
-   "headline": "French finance minister Lescure warns the government's 1% GDP growth forecast for 2027 may be cut",
-   "detail": "French Finance Minister Lescure said the government's 2027 economic growth forecast of 1% is at risk of being lowered.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "1b93e440a344ca15",
-    "ede3b7419f6786c1"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2xkkg7jtk2b",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2xkkg7jtk2b"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2xkl4u35s2j",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2xkl4u35s2j"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6a7e688d356b",
-   "created_at": "2026-11-23T07:01:15Z"
   }
  ]
 }
