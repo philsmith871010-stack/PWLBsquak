@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-30T06:25:42Z",
+ "generated_at": "2026-11-30T08:25:47Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "8b2ab193eed8",
+   "ts": "2026-11-30T08:25:09Z",
+   "headline": "Iraq is in talks with OPEC to lift its oil production quota to 5.9 million bpd, deputy PM for energy says",
+   "detail": "Iraq's deputy prime minister for energy affairs, Mohsen al-Mandalawi, told a conference on Monday that Baghdad is in talks with OPEC to raise its quota to 5.9 million barrels per day, Reuters reports.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "332962e14b77caf3"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3jcmy725j2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3jcmy725j2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4dd40ec5cf07",
+   "created_at": "2026-11-30T08:25:47Z"
+  },
   {
    "id": "8ef6035ee77c",
    "ts": "2026-11-30T03:20:14Z",
@@ -4751,27 +4772,6 @@
    "model": "opus",
    "run_id": "7ace7657247a",
    "created_at": "2026-11-20T21:50:48Z"
-  },
-  {
-   "id": "6cf9917c7099",
-   "ts": "2026-11-20T21:40:45Z",
-   "headline": "Iran's foreign minister Araghchi says Tehran sees no reason to replace the intermediaries in its peace talks with the US",
-   "detail": "Iran's foreign minister Araghchi said Iran does not need to change the mediators used in the peace talks. No market reaction was reported.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "ebc0aa7e2c84227e"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2rkgg3y5c2p",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2rkgg3y5c2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ee4e4ea194ba",
-   "created_at": "2026-11-20T21:45:48Z"
   }
  ]
 }
