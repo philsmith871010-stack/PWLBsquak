@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-30T09:15:57Z",
+ "generated_at": "2026-11-30T10:05:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "129bb72ed151",
+   "ts": "2026-11-30T10:05:10Z",
+   "headline": "Riksbank says risks to Sweden's financial system remain elevated, citing geopolitics, AI and cyber threats",
+   "detail": "Sweden's central bank said on Monday that geopolitics, AI and cyber threats are adding to risks to the Swedish financial system, but that the system is well placed to handle disruptions, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "b7ffeb36b5398370"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ji7st7wy2u",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3ji7st7wy2u"
+    }
+   ],
+   "model": "opus",
+   "run_id": "27c58358d566",
+   "created_at": "2026-11-30T10:05:50Z"
+  },
   {
    "id": "6b2f995f3389",
    "ts": "2026-11-30T07:54:13Z",
@@ -4721,39 +4742,6 @@
    "model": "opus",
    "run_id": "e8c9a1f9379f",
    "created_at": "2026-11-23T06:25:46Z"
-  },
-  {
-   "id": "c4e1da1902bd",
-   "ts": "2026-11-20T22:54:59Z",
-   "headline": "Saudi civil defence issues an early warning alert over a possible threat in Riyadh",
-   "detail": "Saudi Arabia's civil defence authority issued an early warning alert over a possible danger in the capital, Riyadh. It came after Houthi attacks on Saudi targets including Jazan and Al-Shuqaiq earlier in the day, and no further details were reported.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "6ce04c7817008159",
-    "05d46844170ae8c6",
-    "94a28471991127d8"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2rol5tass26",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2rol5tass26"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2rolv5wlw2w",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2rolv5wlw2w"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2rolvjrbk26",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2rolvjrbk26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ea5b31a2e452",
-   "created_at": "2026-11-20T22:55:43Z"
   }
  ]
 }
