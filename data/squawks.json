@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T16:45:53Z",
+ "generated_at": "2026-12-01T17:05:47Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "5c3b61be1151",
+   "ts": "2026-12-01T17:05:04Z",
+   "headline": "Sterling gains on the dollar as the US currency pulls back from a 20-month high",
+   "detail": "Reuters reports the pound rose against the dollar on Tuesday after falling the previous day. The dollar eased from a 20-month high ahead of US labour market data and a Federal Reserve rate hike that markets expect next week.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "da9cd91e8ff0ff4b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3mq5lftof26",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3mq5lftof26"
+    }
+   ],
+   "model": "opus",
+   "run_id": "33ba26f00e58",
+   "created_at": "2026-12-01T17:05:47Z"
+  },
   {
    "id": "0864f1ea7749",
    "ts": "2026-12-01T16:45:10Z",
@@ -4416,33 +4437,6 @@
      "author": "fintwitter.bsky.social",
      "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yemy2png2t",
      "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yemy2png2t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c5ad5949fc0f",
-   "created_at": "2026-11-23T14:45:57Z"
-  },
-  {
-   "id": "080264a395dd",
-   "ts": "2026-11-23T14:44:04Z",
-   "headline": "Merz calls reports of a Russian nuclear-armed satellite shocking and says NATO's eastern flank needs stronger defence",
-   "detail": "Germany's chancellor said the reports that Russia is ready to launch a nuclear-armed satellite were not new but still shocking. He said defence of NATO's eastern flank will be discussed this week and must be stronger than before.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "028ab71b634bdff2",
-    "8f48d22381c6971f"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yek3qjhi2b",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yek3qjhi2b"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yemaj4sw24",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yemaj4sw24"
     }
    ],
    "model": "opus",
