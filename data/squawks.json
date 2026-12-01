@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T14:05:48Z",
+ "generated_at": "2026-12-01T14:15:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a872088366bb",
+   "ts": "2026-12-01T14:15:19Z",
+   "headline": "Resolution Foundation says OBR forecasts put 2020s income growth at the weakest of any decade on record",
+   "detail": "The Resolution Foundation, citing the latest OBR forecasts, says household incomes are set to be only 1.4% higher in 2030 than in 2020.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "53b48ddfa6b98e2c"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n3mgo2cq3a22",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n3mgo2cq3a22"
+    }
+   ],
+   "model": "opus",
+   "run_id": "fc5bb1c31b64",
+   "created_at": "2026-12-01T14:15:51Z"
+  },
   {
    "id": "427378172f61",
    "ts": "2026-12-01T14:05:04Z",
@@ -4463,39 +4484,6 @@
    "model": "opus",
    "run_id": "55ba51dc2ba1",
    "created_at": "2026-11-23T14:05:42Z"
-  },
-  {
-   "id": "4ceac02ae771",
-   "ts": "2026-11-23T13:58:17Z",
-   "headline": "Russia accuses Estonia of letting Ukraine use its airspace for attacks and warns this risks open war with Russia",
-   "detail": "Russia's foreign ministry says Estonia lets Ukraine use its airspace to attack Russia and is trying to obstruct Russian cargo ships in the Baltic Sea. The ministry says such actions are close to triggering an open war with Russia.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "54b28660502e3c42",
-    "ee397eb16cbbf13c",
-    "543f18412bf1839e"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2ybxik73p2t",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2ybxik73p2t"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yby7pefi2b",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yby7pefi2b"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yc3t5o6b2b",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yc3t5o6b2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "063f69ac5911",
-   "created_at": "2026-11-23T14:01:19Z"
   }
  ]
 }
