@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T14:45:51Z",
+ "generated_at": "2026-12-01T15:05:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "829ef91e2438",
+   "ts": "2026-12-01T15:05:04Z",
+   "headline": "Iran says three oil tankers strike naval mines near the Strait of Hormuz, causing explosions and fires",
+   "detail": "Iran's Revolutionary Guards navy said three oil tankers hit mines on Tuesday as they tried to leave the Strait of Hormuz, Reuters reports. The posts report no market reaction.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "cd2e70047e3370f9"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3mjgyszjp22",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3mjgyszjp22"
+    }
+   ],
+   "model": "opus",
+   "run_id": "02b915d20147",
+   "created_at": "2026-12-01T15:05:49Z"
+  },
   {
    "id": "de9212d6b440",
    "ts": "2026-12-01T14:43:49Z",
@@ -4451,39 +4472,6 @@
    "model": "opus",
    "run_id": "ab933222f4c2",
    "created_at": "2026-11-23T14:25:42Z"
-  },
-  {
-   "id": "14519dea7d6e",
-   "ts": "2026-11-23T14:07:08Z",
-   "headline": "Traders increase bets on BoE and ECB rate hikes after Nvidia reinstates Jensen Huang as chief executive",
-   "detail": "Market reports say traders added to BoE and ECB rate-hike bets after the Nvidia news. Nvidia's board voted unanimously to reinstate Huang with immediate effect, and its shares rose more than 30% in pre-market trading, according to the FT.",
-   "category": "boe",
-   "importance": 2,
-   "source_event_ids": [
-    "48d9e25fdd46244f",
-    "d9e9297c9c6463c4",
-    "79c345732fd280bc"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yci2wsb72w",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yci2wsb72w"
-    },
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n2ycmr3dcx2b",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n2ycmr3dcx2b"
-    },
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n2ycoczeo22b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n2ycoczeo22b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "32c0286767d5",
-   "created_at": "2026-11-23T14:10:48Z"
   }
  ]
 }
