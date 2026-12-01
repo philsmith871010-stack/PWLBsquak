@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T17:05:47Z",
+ "generated_at": "2026-12-01T18:25:44Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "b3bc2a29b244",
+   "ts": "2026-12-01T18:25:10Z",
+   "headline": "China says the US advisory on business risks in China distorts the facts and urges an end to unilateral restrictions",
+   "detail": "China's commerce ministry responded on Tuesday to the US advisory warning American companies of business risks in China, Reuters reports. The ministry called on Washington to stop bringing in unilateral restrictive measures against China.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "c1299f24fcf48d21"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3mumswp2k2t",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3mumswp2k2t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8449a1bea568",
+   "created_at": "2026-12-01T18:25:44Z"
+  },
   {
    "id": "5c3b61be1151",
    "ts": "2026-12-01T17:05:04Z",
@@ -4415,33 +4436,6 @@
    "model": "opus",
    "run_id": "f2a43b4eaad9",
    "created_at": "2026-11-23T14:50:51Z"
-  },
-  {
-   "id": "359dc2c05a9c",
-   "ts": "2026-11-23T14:45:41Z",
-   "headline": "US flash composite PMI falls to 54.6 from 55.9, below the 55.6 forecast, as manufacturing eases to 54.5",
-   "detail": "The S&P Global flash composite PMI for the US came in at 54.6 against a forecast of 55.6 and a previous reading of 55.9. The flash manufacturing PMI was 54.5, matching the forecast and down from 54.9.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "f6d8d25d813ee961",
-    "9b3bb5fb6272c29b"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yemxovck2t",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yemxovck2t"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yemy2png2t",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yemy2png2t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c5ad5949fc0f",
-   "created_at": "2026-11-23T14:45:57Z"
   }
  ]
 }
