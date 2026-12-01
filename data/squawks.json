@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T18:25:44Z",
+ "generated_at": "2026-12-01T20:05:53Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "77b7b9c0a1d3",
+   "ts": "2026-12-01T20:05:11Z",
+   "headline": "US manufacturing PMI stays close to a four-year high in November on strong order growth",
+   "detail": "Reuters reports that US manufacturing activity in November held near its highest in four years, with strong new orders lifting factory employment. Price pressures stayed elevated.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "853db7be1912344c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3n27o36tb27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3n27o36tb27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4f449da43ad8",
+   "created_at": "2026-12-01T20:05:53Z"
+  },
   {
    "id": "b3bc2a29b244",
    "ts": "2026-12-01T18:25:10Z",
@@ -4386,51 +4407,6 @@
      "author": "fintwitter.bsky.social",
      "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yeutkoug2d",
      "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yeutkoug2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "f2a43b4eaad9",
-   "created_at": "2026-11-23T14:50:51Z"
-  },
-  {
-   "id": "ddaf5c478b90",
-   "ts": "2026-11-23T14:48:28Z",
-   "headline": "NATO's Rutte says every incident in Europe will bring more support for Ukraine and NATO must not be pushed back to its 1997 borders",
-   "detail": "NATO Secretary General Rutte said the alliance has response options to Russia's hybrid war that the public may not always see, and that only allies decide on NATO membership. He also said the US and Europe are aligned.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "f6cc937451a5cffa",
-    "818496f09c22bfdb",
-    "253d5d34c3622298",
-    "4e9e3ad2eb369f18",
-    "06b12f346aec68e1"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yerava7p2p",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yerava7p2p"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yerxs4uj2m",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yerxs4uj2m"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yesozrx32b",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yesozrx32b"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yetfufbt2s",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yetfufbt2s"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yeu4omcp2p",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yeu4omcp2p"
     }
    ],
    "model": "opus",
