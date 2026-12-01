@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T13:50:52Z",
+ "generated_at": "2026-12-01T14:05:48Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "427378172f61",
+   "ts": "2026-12-01T14:05:04Z",
+   "headline": "Lloyds CEO says most US investors in UK banks expect the new bank levy to last more than 15 months",
+   "detail": "Lloyds Banking Group Chief Executive Charlie Nunn said on Tuesday that most US investors in British banks think the new levy on the sector will remain in place for more than 15 months, Reuters reports. He said this could reduce their appetite for investing in the sector.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "beea671faad1c838"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3mg3pwdjo26",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3mg3pwdjo26"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ba527fe98b92",
+   "created_at": "2026-12-01T14:05:48Z"
+  },
   {
    "id": "bf662f0eb9dc",
    "ts": "2026-12-01T13:50:08Z",
@@ -4475,33 +4496,6 @@
    "model": "opus",
    "run_id": "063f69ac5911",
    "created_at": "2026-11-23T14:01:19Z"
-  },
-  {
-   "id": "554741de5c69",
-   "ts": "2026-11-23T13:45:37Z",
-   "headline": "India's trade secretary says a fix on bulk Scotch tariffs is being sought quickly, as negotiators were unaware of Indian court cases",
-   "detail": "India's trade secretary said negotiators on both sides of the India-UK trade agreement did not know about court cases in India on the tariff issues. He said India is working to resolve the bulk Scotch tariff dispute as quickly as it can.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "ce86c3e53eaead8b",
-    "3f29881b0fc0c9eb"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yb6qn6gx2b",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yb6qn6gx2b"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2ybbl3jwl2p",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2ybbl3jwl2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "804fdc628ac2",
-   "created_at": "2026-11-23T13:45:52Z"
   }
  ]
 }
