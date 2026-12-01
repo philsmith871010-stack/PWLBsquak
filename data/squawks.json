@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T06:31:11Z",
+ "generated_at": "2026-12-01T06:45:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "016ce6563187",
+   "ts": "2026-12-01T06:45:14Z",
+   "headline": "Asian factory activity grows in November despite AI-driven equity sell-off, private PMIs show",
+   "detail": "Reuters says private surveys published on Tuesday show factory activity across Asia expanded in November. It reports that the stock market sell-off over AI profitability has not yet hit global demand or exports of tech-related goods, although uncertainty over AI weighs on the outlook.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "bdd1be8e57886208"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3lnjag5tw26",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3lnjag5tw26"
+    }
+   ],
+   "model": "opus",
+   "run_id": "873acddff081",
+   "created_at": "2026-12-01T06:45:50Z"
+  },
   {
    "id": "4022e7d914ec",
    "ts": "2026-12-01T06:30:27Z",
@@ -4506,27 +4527,6 @@
      "author": "fintwitter.bsky.social",
      "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2y2mfhrkh2p",
      "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2y2mfhrkh2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "267b78d4e639",
-   "created_at": "2026-11-23T11:50:59Z"
-  },
-  {
-   "id": "eb65824559c4",
-   "ts": "2026-11-23T11:49:24Z",
-   "headline": "ONS linked employer-employee data shows about 60,000 fewer UK workers a month moving to better-paying firms than before the pandemic",
-   "detail": "New ONS linked employee-employer data show 56% of job-to-job moves are to a firm that pays more on average. Around 60,000 fewer employees a month make such a switch than before the pandemic, according to an economist's reading of the release.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "65a830d069feda63"
-   ],
-   "sources": [
-    {
-     "author": "benzaranko.bsky.social",
-     "uri": "at://did:plc:kehpugaokgf2xoovbavfsnad/app.bsky.feed.post/3n2y2rrewz226",
-     "url": "https://bsky.app/profile/benzaranko.bsky.social/post/3n2y2rrewz226"
     }
    ],
    "model": "opus",
