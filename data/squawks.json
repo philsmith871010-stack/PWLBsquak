@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T11:15:59Z",
+ "generated_at": "2026-12-01T12:10:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ad341c2dd6a9",
+   "ts": "2026-12-01T12:10:07Z",
+   "headline": "Gulf stock markets fall as the Saudi-Houthi conflict widens and naval attacks continue",
+   "detail": "Reuters reports that major Gulf stock markets fell in early trading on Tuesday. Traders cut positions as the conflict between Saudi Arabia and the Houthis widened and naval attacks continued.",
+   "category": "geopolitics",
+   "importance": 2,
+   "source_event_ids": [
+    "cf9ff9f0c8de7cf0"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3m7o6dj2j27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3m7o6dj2j27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0abb4f701993",
+   "created_at": "2026-12-01T12:10:55Z"
+  },
   {
    "id": "15841625c620",
    "ts": "2026-12-01T11:15:14Z",
@@ -4481,39 +4502,6 @@
    "model": "opus",
    "run_id": "804fdc628ac2",
    "created_at": "2026-11-23T13:45:52Z"
-  },
-  {
-   "id": "1503712ad3b8",
-   "ts": "2026-11-23T13:35:47Z",
-   "headline": "India's trade secretary says blocked containers of bulk Scotch have been released from Indian ports",
-   "detail": "India's trade secretary said shipping containers of bulk Scotch held at Indian ports have been released, and that the UK government has raised the Scotch whisky tariff issue with India. He added that he sees no problem with other countries under the trade pact after the dispute.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "cddc2c1f9627bc36",
-    "31bbbf593f76193c",
-    "24c5b4025e5da6c2"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yapyrayb2j",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yapyrayb2j"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yassjmmp2s",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yassjmmp2s"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yavmwxjx2s",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yavmwxjx2s"
-    }
-   ],
-   "model": "opus",
-   "run_id": "42bad5769008",
-   "created_at": "2026-11-23T13:40:50Z"
   }
  ]
 }
