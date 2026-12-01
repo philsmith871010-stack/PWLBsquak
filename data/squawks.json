@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T10:25:43Z",
+ "generated_at": "2026-12-01T10:40:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "17e72ff522b7",
+   "ts": "2026-12-01T10:40:08Z",
+   "headline": "Nationwide says UK house prices are flat in the 12 months to November, the weakest annual reading since January 2024",
+   "detail": "Nationwide Building Society reported on Tuesday that UK house prices showed no change over the 12 months to November. It is the weakest annual performance since January 2024.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "551bd0e5b0ef66f7"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3m2nbolge2u",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3m2nbolge2u"
+    }
+   ],
+   "model": "opus",
+   "run_id": "7f989df338bc",
+   "created_at": "2026-12-01T10:40:55Z"
+  },
   {
    "id": "715a3e6d1a94",
    "ts": "2026-12-01T10:25:03Z",
@@ -4493,33 +4514,6 @@
    "model": "opus",
    "run_id": "0e07e65b3b0f",
    "created_at": "2026-11-23T13:35:46Z"
-  },
-  {
-   "id": "0b1b05ef7d19",
-   "ts": "2026-11-23T13:29:51Z",
-   "headline": "India seeks legal opinion to resolve a dispute over tariffs on bulk Scotch under the UK trade pact",
-   "detail": "India's trade secretary says the trade ministry is working with the finance ministry on technical solutions to the tariff issue on bulk Scotch. He says differing court orders and legal interpretations have complicated the issue.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "6e96fbd3a7ce4904",
-    "d98bab5d57d204d4"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2ya7rqk7b2w",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2ya7rqk7b2w"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yaffieri2t",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yaffieri2t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c6b942c82ffe",
-   "created_at": "2026-11-23T13:31:04Z"
   }
  ]
 }
