@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T20:05:53Z",
+ "generated_at": "2026-12-01T21:35:47Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "41c6ce0433c4",
+   "ts": "2026-12-01T21:35:13Z",
+   "headline": "Trump says the US is not seeking an agreement with Iran and wants a lasting end to the war",
+   "detail": "US President Donald Trump said on Tuesday that Washington is not looking for a deal with Iran and is aiming for a long-term rather than a short-term end to the war, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "1090b45851d08fe3"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3n7anygrm2r",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3n7anygrm2r"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8933ef2f7a6b",
+   "created_at": "2026-12-01T21:35:47Z"
+  },
   {
    "id": "77b7b9c0a1d3",
    "ts": "2026-12-01T20:05:11Z",
@@ -4379,39 +4400,6 @@
    "model": "opus",
    "run_id": "57b591ad454e",
    "created_at": "2026-11-23T14:55:40Z"
-  },
-  {
-   "id": "ab2de588f405",
-   "ts": "2026-11-23T14:50:29Z",
-   "headline": "Germany's Merz says security guarantees for Ukraine should come close to NATO membership",
-   "detail": "German Chancellor Merz said the planned security guarantees for Ukraine would come close to NATO accession. He also said it was a mistake not to admit Ukraine to NATO in 2008.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "a3408b123acfe356",
-    "1dafd59c737c66ea",
-    "c222c5300ac63d78"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yevkcuyf2s",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yevkcuyf2s"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yevkrd6c2j",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yevkrd6c2j"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yeutkoug2d",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yeutkoug2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "f2a43b4eaad9",
-   "created_at": "2026-11-23T14:50:51Z"
   }
  ]
 }
