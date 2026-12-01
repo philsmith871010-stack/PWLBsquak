@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T10:10:51Z",
+ "generated_at": "2026-12-01T10:25:43Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "715a3e6d1a94",
+   "ts": "2026-12-01T10:25:03Z",
+   "headline": "RBI partly eases FX curbs, letting state oil refiners buy half their dollar needs in the market again",
+   "detail": "Reuters, citing a person familiar with the matter, reports that India's central bank has told state-run oil refiners to resume sourcing half of their US dollar requirements from the foreign exchange market. The move partly reverses measures brought in to support the rupee.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "22db29da0f2f357e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3lzscexvf2m",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3lzscexvf2m"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6a896bfa483f",
+   "created_at": "2026-12-01T10:25:43Z"
+  },
   {
    "id": "d48cf6320d25",
    "ts": "2026-12-01T10:10:05Z",
@@ -4499,27 +4520,6 @@
    "model": "opus",
    "run_id": "c6b942c82ffe",
    "created_at": "2026-11-23T13:31:04Z"
-  },
-  {
-   "id": "30b384913da6",
-   "ts": "2026-11-23T13:22:26Z",
-   "headline": "India's trade secretary says India is sticking to its commitments under the India-UK trade agreement",
-   "detail": "India's trade secretary said India continues to honour its commitments under the India-UK trade agreement. No market reaction was reported.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "4dc7813d08a6c106"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2y7y4uik32m",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2y7y4uik32m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "05098cc27a9c",
-   "created_at": "2026-11-23T13:25:47Z"
   }
  ]
 }
