@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T14:15:51Z",
+ "generated_at": "2026-12-01T14:45:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "de9212d6b440",
+   "ts": "2026-12-01T14:43:49Z",
+   "headline": "US is set to overhaul how energy infrastructure is developed, FT reports",
+   "detail": "The Financial Times reports that the US is close to major reforms to energy infrastructure development, which could release billions in investment. Environmental groups are divided because the reforms weaken some protections.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "dafd3a44ef9f6485"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3miayijue2o",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n3miayijue2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4a1d8e0a1ca2",
+   "created_at": "2026-12-01T14:45:51Z"
+  },
   {
    "id": "a872088366bb",
    "ts": "2026-12-01T14:15:19Z",
@@ -4463,27 +4484,6 @@
    "model": "opus",
    "run_id": "32c0286767d5",
    "created_at": "2026-11-23T14:10:48Z"
-  },
-  {
-   "id": "17b61908a1e7",
-   "ts": "2026-11-23T14:01:33Z",
-   "headline": "Bank of Israel leaves its interest rate unchanged, Israeli reports say",
-   "detail": "Reports in Israel say the Bank of Israel has kept its policy rate unchanged. The reports did not give the rate level.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "88c0a3f950a5c276"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yc63dapi2p",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yc63dapi2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "55ba51dc2ba1",
-   "created_at": "2026-11-23T14:05:42Z"
   }
  ]
 }
