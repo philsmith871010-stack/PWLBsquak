@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T06:45:50Z",
+ "generated_at": "2026-12-01T08:50:53Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "cd3b06e41f34",
+   "ts": "2026-12-01T08:47:54Z",
+   "headline": "Estonia closes its border crossings with Russia after suspected sabotage",
+   "detail": "Reuters reports that Estonia has shut its border crossings with Russia following a suspected act of sabotage. No market reaction was reported.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "fbccff7a69ba879a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3luel6mjk27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3luel6mjk27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "83e2d8da81e0",
+   "created_at": "2026-12-01T08:50:53Z"
+  },
   {
    "id": "016ce6563187",
    "ts": "2026-12-01T06:45:14Z",
@@ -4505,33 +4526,6 @@
    "model": "opus",
    "run_id": "18462fef4cab",
    "created_at": "2026-11-23T12:16:02Z"
-  },
-  {
-   "id": "f1fba289da7b",
-   "ts": "2026-11-23T11:49:57Z",
-   "headline": "NATO's Rutte says the US is fully aligned with Ukraine and the EU and the alliance will never start an attack",
-   "detail": "NATO Secretary General Rutte said the alliance is defensive and that none of its members would start an attack on another nation. He added that the US is completely aligned with Ukraine and the EU.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "66ccd73b8be4ca7f",
-    "45434f80164b1c1d"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2y2sqiyy62v",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2y2sqiyy62v"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2y2mfhrkh2p",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2y2mfhrkh2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "267b78d4e639",
-   "created_at": "2026-11-23T11:50:59Z"
   }
  ]
 }
