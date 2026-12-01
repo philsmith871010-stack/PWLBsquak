@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T09:01:19Z",
+ "generated_at": "2026-12-01T09:31:07Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "3bdf4a839cf5",
+   "ts": "2026-12-01T09:30:07Z",
+   "headline": "Resolution Foundation says higher energy bills raised inflation more for the poorest UK households than the richest",
+   "detail": "The Resolution Foundation says that between June and September, higher energy bills added 0.9 percentage points to inflation for the poorest households and 0.5 percentage points for the richest.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "573dc6db3084ac3b"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n3lwq32ac52b",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n3lwq32ac52b"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ebf25a6bd783",
+   "created_at": "2026-12-01T09:31:07Z"
+  },
   {
    "id": "3e8bdf1cf3dd",
    "ts": "2026-12-01T09:00:19Z",
@@ -4499,33 +4520,6 @@
    "model": "opus",
    "run_id": "734edeb01989",
    "created_at": "2026-11-23T12:55:41Z"
-  },
-  {
-   "id": "79c3233a9200",
-   "ts": "2026-11-23T12:26:19Z",
-   "headline": "UK PM's spokesman says talks with the EU on options for ties are starting, with no commitment to tariffs on Chinese EVs",
-   "detail": "The Prime Minister's spokesman said the UK is opening talks with the EU on realistic options for the relationship. He added that the UK has made no commitment to the EU to impose tariffs on electric vehicles from China.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "7bfa687882254a35",
-    "fe1a795beddbc911"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2y4trygnr2s",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2y4trygnr2s"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2y522zg4m24",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2y522zg4m24"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d453a8542a82",
-   "created_at": "2026-11-23T12:31:02Z"
   }
  ]
 }
