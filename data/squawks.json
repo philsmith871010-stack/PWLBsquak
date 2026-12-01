@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T08:50:53Z",
+ "generated_at": "2026-12-01T09:01:19Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "3e8bdf1cf3dd",
+   "ts": "2026-12-01T09:00:19Z",
+   "headline": "EU governments and European Parliament provisionally agree to widen and tighten the carbon border levy",
+   "detail": "Reuters reports that on Tuesday EU countries reached a provisional deal with the European Parliament to strengthen the carbon border adjustment mechanism. The mechanism charges an emissions fee on imports of steel, cement, aluminium, fertilisers, electricity and hydrogen.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "8222b72aa81eedc4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3lv2rcxgg27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3lv2rcxgg27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "65ca59be14b6",
+   "created_at": "2026-12-01T09:01:19Z"
+  },
   {
    "id": "cd3b06e41f34",
    "ts": "2026-12-01T08:47:54Z",
@@ -4505,27 +4526,6 @@
    "model": "opus",
    "run_id": "d453a8542a82",
    "created_at": "2026-11-23T12:31:02Z"
-  },
-  {
-   "id": "cc82f4b0f0d6",
-   "ts": "2026-11-23T12:15:26Z",
-   "headline": "Allies warn Russia may launch a nuclear space weapon as soon as next month",
-   "detail": "Western allies have warned that Russia may launch a nuclear-armed space weapon next month, according to a market news feed. This follows the German government saying it takes reports of such a satellite very seriously.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "0e1424015bc9a090"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2y4ackyi32d",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2y4ackyi32d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "18462fef4cab",
-   "created_at": "2026-11-23T12:16:02Z"
   }
  ]
 }
