@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T06:01:18Z",
+ "generated_at": "2026-12-01T06:05:47Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "2817869bb53d",
+   "ts": "2026-12-01T05:40:16Z",
+   "headline": "Oil rises more than $1 a barrel as Strait of Hormuz shipping attacks outweigh signs of better supply",
+   "detail": "Reuters reports that oil prices gained more than $1 a barrel on Tuesday because attacks on shipping in the Strait of Hormuz offset signs that crude supply is improving.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "41851629a3f1d83b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ljv3bs3f27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3ljv3bs3f27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "449622f0517e",
+   "created_at": "2026-12-01T06:05:47Z"
+  },
   {
    "id": "b7a4986f8fec",
    "ts": "2026-12-01T04:30:27Z",
@@ -4517,27 +4538,6 @@
    "model": "opus",
    "run_id": "2b24d5620246",
    "created_at": "2026-11-23T11:15:49Z"
-  },
-  {
-   "id": "0b4c9fc0ce40",
-   "ts": "2026-11-23T11:10:11Z",
-   "headline": "ECB's Simkus says a December hike may not fully contain inflation but sees no urgency for a follow-up move",
-   "detail": "Lithuanian ECB policymaker Gediminas Simkus said a rate rise next month may fall short of fully containing inflation, but a further move is not urgent as second-round effects are building only gradually, Reuters reports.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "c3daf1fa85ca63cf"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n2xylmthau2s",
-     "url": "https://bsky.app/profile/reuters.com/post/3n2xylmthau2s"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c20cf9044feb",
-   "created_at": "2026-11-23T11:10:50Z"
   }
  ]
 }
