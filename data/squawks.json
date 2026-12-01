@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T21:35:47Z",
+ "generated_at": "2026-12-01T21:45:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "97f56c9b301e",
+   "ts": "2026-12-01T21:45:18Z",
+   "headline": "US House advances bill to overhaul federal permitting of large energy and infrastructure projects",
+   "detail": "Reuters reports that the US House of Representatives voted on Tuesday to advance the permitting reform bill, which brings it closer to becoming law.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "1a988a1c99379e12"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3n7so5pwu2r",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3n7so5pwu2r"
+    }
+   ],
+   "model": "opus",
+   "run_id": "bf78017f3b5d",
+   "created_at": "2026-12-01T21:45:55Z"
+  },
   {
    "id": "41c6ce0433c4",
    "ts": "2026-12-01T21:35:13Z",
@@ -4361,45 +4382,6 @@
    "model": "opus",
    "run_id": "a8a34ba6cd6f",
    "created_at": "2026-11-23T15:01:15Z"
-  },
-  {
-   "id": "c3896dd50672",
-   "ts": "2026-11-23T14:51:39Z",
-   "headline": "Czech PM Babis rejects the next EU budget proposal and says positions are too far apart to see a deal",
-   "detail": "Czech Prime Minister Babis called the current proposal for the next EU budget unacceptable and said he disagrees with the proposed split of funding between national and centrally run programmes. He also said financing for Ukraine should sit outside the EU budget.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "6683d7bf95e04495",
-    "d750444a022afb81",
-    "d9eec3e57f6d0121",
-    "2b3f90bede4cf148"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yexnsmcv2s",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yexnsmcv2s"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yeyfeata26",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yeyfeata26"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yezsy7ta2t",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yezsy7ta2t"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yf4mduus2a",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yf4mduus2a"
-    }
-   ],
-   "model": "opus",
-   "run_id": "57b591ad454e",
-   "created_at": "2026-11-23T14:55:40Z"
   }
  ]
 }
