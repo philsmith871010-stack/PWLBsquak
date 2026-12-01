@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T06:15:51Z",
+ "generated_at": "2026-12-01T06:31:11Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4022e7d914ec",
+   "ts": "2026-12-01T06:30:27Z",
+   "headline": "Japan agrees with Kuwait Petroleum Corp to expand joint crude oil stockpiling",
+   "detail": "Japan's Agency for Natural Resources and Energy said on Tuesday it has agreed with Kuwait Petroleum Corp to expand their joint crude stockpiling project, as Tokyo seeks to strengthen its ability to handle a supply crisis, Reuters reports.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "adb4809901cc1e58"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3lmos4r7m2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3lmos4r7m2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f34d9846f3de",
+   "created_at": "2026-12-01T06:31:11Z"
+  },
   {
    "id": "78fb5b7b9add",
    "ts": "2026-12-01T06:15:14Z",
@@ -4511,27 +4532,6 @@
    "model": "opus",
    "run_id": "267b78d4e639",
    "created_at": "2026-11-23T11:50:59Z"
-  },
-  {
-   "id": "1b18c4986284",
-   "ts": "2026-11-23T11:45:11Z",
-   "headline": "NATO's Rutte says the alliance would defend itself if attacked, after Russian missiles entered Polish airspace",
-   "detail": "NATO Secretary General Mark Rutte said members would have to defend themselves in the event of an attack. He spoke after earlier calling the Russian missile incursion into Poland a dangerous incident. No market reaction was reported.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "944e01ca0f52833a"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2y2k7zpjg2t",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2y2k7zpjg2t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "9076c4e72a69",
-   "created_at": "2026-11-23T11:45:50Z"
   }
  ]
 }
