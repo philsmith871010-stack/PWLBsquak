@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T06:10:57Z",
+ "generated_at": "2026-12-01T06:15:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "78fb5b7b9add",
+   "ts": "2026-12-01T06:15:14Z",
+   "headline": "China's factory activity grows at its slowest pace in three months in November, private PMI shows",
+   "detail": "A private business survey released on Tuesday showed China's manufacturing sector still expanding in November, but more slowly as growth in new orders and export sales weakened, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "75a484bcbd246783"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3lltmbkoe2k",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3lltmbkoe2k"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d36b5c66e151",
+   "created_at": "2026-12-01T06:15:51Z"
+  },
   {
    "id": "7be116b5be38",
    "ts": "2026-12-01T06:10:12Z",
@@ -4511,33 +4532,6 @@
    "model": "opus",
    "run_id": "9076c4e72a69",
    "created_at": "2026-11-23T11:45:50Z"
-  },
-  {
-   "id": "8b970ddee999",
-   "ts": "2026-11-23T11:30:44Z",
-   "headline": "NATO's Rutte calls Russian missiles entering Poland a dangerous incident and says it must be established whether it was intentional",
-   "detail": "NATO Secretary General Mark Rutte said Russian missiles had entered Polish territory and called it a dangerous incident. He said the authorities need to establish whether it was intentional.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "c89134b5b8a88891",
-    "cc5b12aaf51bf48e"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2xzqf3rbc2b",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2xzqf3rbc2b"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2xzr3rnff2p",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2xzr3rnff2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b6663ae39cd8",
-   "created_at": "2026-11-23T11:31:13Z"
   }
  ]
 }
