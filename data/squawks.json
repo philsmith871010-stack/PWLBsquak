@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T15:05:49Z",
+ "generated_at": "2026-12-01T15:40:58Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "02fff354559d",
+   "ts": "2026-12-01T15:40:12Z",
+   "headline": "Iran's Revolutionary Guards navy says it will soon act to counter the US blockade, possibly targeting US interests",
+   "detail": "Reuters reports that a senior official in the navy of Iran's Revolutionary Guards said plans to counter the US blockade will be carried out soon. The official said these could include targeting US military and civilian interests. No market reaction was reported.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "d78eaa111737ccd2"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3mlft4cqg2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3mlft4cqg2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d8048ab51650",
+   "created_at": "2026-12-01T15:40:58Z"
+  },
   {
    "id": "829ef91e2438",
    "ts": "2026-12-01T15:05:04Z",
@@ -4451,27 +4472,6 @@
    "model": "opus",
    "run_id": "e5f43cd97032",
    "created_at": "2026-11-23T14:40:51Z"
-  },
-  {
-   "id": "beaa03bc3891",
-   "ts": "2026-11-23T14:23:01Z",
-   "headline": "BoE chief economist Pill says action is needed now to keep prices stable",
-   "detail": "Bank of England chief economist and MPC member Huw Pill said policy action should be taken now to preserve price stability, according to a market news feed. No further detail on the occasion or any market reaction was given.",
-   "category": "boe",
-   "importance": 2,
-   "source_event_ids": [
-    "a9bc3c703a7e8e8c"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2ydegwife2f",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2ydegwife2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ab933222f4c2",
-   "created_at": "2026-11-23T14:25:42Z"
   }
  ]
 }
