@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T12:10:55Z",
+ "generated_at": "2026-12-01T13:50:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "bf662f0eb9dc",
+   "ts": "2026-12-01T13:50:08Z",
+   "headline": "UK manufacturing PMI shows fastest growth since May in November, with strong cost pressures",
+   "detail": "Reuters reports that a survey published on Tuesday showed British manufacturers' growth accelerated last month to its strongest since May. The survey also showed strong cost pressures.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "12f6e9630ea32116"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3mfazcoex2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3mfazcoex2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "633aea81fc28",
+   "created_at": "2026-12-01T13:50:52Z"
+  },
   {
    "id": "ad341c2dd6a9",
    "ts": "2026-12-01T12:10:07Z",
@@ -4476,27 +4497,6 @@
      "author": "fintwitter.bsky.social",
      "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2ybbl3jwl2p",
      "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2ybbl3jwl2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "804fdc628ac2",
-   "created_at": "2026-11-23T13:45:52Z"
-  },
-  {
-   "id": "cf97afcf0662",
-   "ts": "2026-11-23T13:42:27Z",
-   "headline": "US Chicago Fed National Activity Index falls to -0.06 in October, missing the 0.2 forecast",
-   "detail": "The Chicago Fed National Activity Index came in at -0.06 for October, below the 0.2 forecast. September's reading was revised to 0.05 from 0.07.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "9f61bba463b64836"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yb3vighf2b",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yb3vighf2b"
     }
    ],
    "model": "opus",
