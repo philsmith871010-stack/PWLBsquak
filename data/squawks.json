@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T09:10:51Z",
+ "generated_at": "2026-12-02T10:10:53Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "bb02b73151e7",
+   "ts": "2026-12-02T10:06:21Z",
+   "headline": "US Secretary of State Rubio says the Ukraine war risks spreading to other countries",
+   "detail": "Rubio made the remarks as NATO foreign ministers met in Brussels to discuss how to respond to Russian attacks on European soil, the FT reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "11e7aa1dd380eae1"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3oj7ri27j2u",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n3oj7ri27j2u"
+    }
+   ],
+   "model": "opus",
+   "run_id": "098bf0ef40ff",
+   "created_at": "2026-12-02T10:10:53Z"
+  },
+  {
+   "id": "674ca6ac3587",
+   "ts": "2026-12-02T10:05:55Z",
+   "headline": "Markets price about 0.8 percentage points of further BoE rate hikes over the coming year as Berkeley warns on profits",
+   "detail": "An FT journalist reports that markets expect another 0.8 percentage points of BoE hikes over the next year. Separately, housebuilder Berkeley's shares fall sharply after it cut £85mn from its profit outlook, citing lower reservations and sales prices.",
+   "category": "boe",
+   "importance": 2,
+   "source_event_ids": [
+    "e115e175d0e2b421"
+   ],
+   "sources": [
+    {
+     "author": "iankmsmith.ft.com",
+     "uri": "at://did:plc:xbzge44ocelaiqhwia6sns3l/app.bsky.feed.post/3n3oj6ywk7k25",
+     "url": "https://bsky.app/profile/iankmsmith.ft.com/post/3n3oj6ywk7k25"
+    }
+   ],
+   "model": "opus",
+   "run_id": "098bf0ef40ff",
+   "created_at": "2026-12-02T10:10:53Z"
+  },
   {
    "id": "c63ca3f0b540",
    "ts": "2026-12-02T09:10:11Z",
@@ -4220,48 +4262,6 @@
    "model": "opus",
    "run_id": "d2b01493ba9f",
    "created_at": "2026-11-23T16:40:52Z"
-  },
-  {
-   "id": "1d196a10d0e0",
-   "ts": "2026-11-23T16:35:09Z",
-   "headline": "Sterling edges up against the dollar but gives back some earlier gains as the dollar steadies",
-   "detail": "Reuters reports the pound edged higher against the dollar on Monday, paring some earlier gains as the dollar steadied and investors assessed new signals on the economic outlook. No levels were given.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "7ba1abe22583fefa"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n2ykqqcn6r26",
-     "url": "https://bsky.app/profile/reuters.com/post/3n2ykqqcn6r26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "61483f73ed81",
-   "created_at": "2026-11-23T16:35:43Z"
-  },
-  {
-   "id": "2c2cdd4ff108",
-   "ts": "2026-11-23T16:25:30Z",
-   "headline": "UK PM Burnham says the UK could not rejoin the EU without a referendum",
-   "detail": "Prime Minister Burnham said on Monday that taking the UK back into the EU without a referendum would be unthinkable. He spoke as the government presses ahead with its EU summit deal.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "71a1e29356d628b3"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yk7hpgpg2f",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yk7hpgpg2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "be6b6418276a",
-   "created_at": "2026-11-23T16:25:42Z"
   }
  ]
 }
