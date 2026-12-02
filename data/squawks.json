@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T06:15:50Z",
+ "generated_at": "2026-12-02T06:35:45Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "9af72e025d0f",
+   "ts": "2026-12-02T06:35:10Z",
+   "headline": "Dollar stays close to a 21-month high on hawkish Fed bets as the yen weakens towards intervention levels",
+   "detail": "Reuters reports that the dollar held near a 21-month peak on Wednesday, supported by expectations of a more hawkish Federal Reserve and rising Treasury yields. The yen slid towards levels where traders see a risk of intervention.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "1f897f339cc52ddb"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3o5g5w6au26",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3o5g5w6au26"
+    }
+   ],
+   "model": "opus",
+   "run_id": "11f77cce8953",
+   "created_at": "2026-12-02T06:35:45Z"
+  },
   {
    "id": "8ca9e3552aaa",
    "ts": "2026-12-02T06:15:13Z",
@@ -4289,39 +4310,6 @@
    "model": "opus",
    "run_id": "a4c521a4e531",
    "created_at": "2026-11-23T15:15:51Z"
-  },
-  {
-   "id": "089807e6b35f",
-   "ts": "2026-11-23T15:06:26Z",
-   "headline": "Libya's Tripoli government condemns Ukraine's announced operations against Russian naval vessels off Benghazi",
-   "detail": "Libya's Tripoli-based Government of National Unity says it rejects any foreign military operations on its territory or in its waters, and says it has authorised none. It also warns against any use of Libyan ports and facilities for military purposes.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "59bd06e7c6b24007",
-    "2d935d259de0c42d",
-    "98de8236125e0f66"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yfs3rzzm2t",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yfs3rzzm2t"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yfssqysg2v",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yfssqysg2v"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yfylvre42t",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yfylvre42t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ba179d0671ad",
-   "created_at": "2026-11-23T15:10:54Z"
   }
  ]
 }
