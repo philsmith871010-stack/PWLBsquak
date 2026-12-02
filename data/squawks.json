@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T17:16:10Z",
+ "generated_at": "2026-12-02T17:25:42Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "c00931598aed",
+   "ts": "2026-12-02T17:25:11Z",
+   "headline": "US Treasury moves to cut off UAE branches of Pakistan's United Bank Limited from dollar access over Iran sanctions evasion",
+   "detail": "Reuters reports that the US Treasury acted on Wednesday to cut the UAE branches of United Bank Limited off from US correspondent banking and dollar access. The Treasury says the branches helped move hundreds of millions of dollars in transactions to help Iran evade sanctions.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "9fb6676e23ee9a9a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3pbqhwi222b",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3pbqhwi222b"
+    }
+   ],
+   "model": "opus",
+   "run_id": "dea8d3ec8618",
+   "created_at": "2026-12-02T17:25:42Z"
+  },
   {
    "id": "409b70c5edbb",
    "ts": "2026-12-02T17:15:16Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "98475716bbee",
    "created_at": "2026-11-24T06:01:12Z"
-  },
-  {
-   "id": "70c7f36f6833",
-   "ts": "2026-11-23T18:45:15Z",
-   "headline": "Estonia closes its land border with Russia as Moscow says Tallinn's hostile actions are close to triggering open war",
-   "detail": "Russia's Foreign Ministry on Monday said Estonia's actions were nearing the point of open war, according to Reuters. It made the accusation after Estonia announced it was closing their land border. Estonia is a member of both NATO and the EU.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "399de88461b7c3a6"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n2yrzduv4e22",
-     "url": "https://bsky.app/profile/reuters.com/post/3n2yrzduv4e22"
-    }
-   ],
-   "model": "opus",
-   "run_id": "7f9b126540fe",
-   "created_at": "2026-11-23T18:45:51Z"
   }
  ]
 }
