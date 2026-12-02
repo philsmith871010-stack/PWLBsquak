@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T09:01:16Z",
+ "generated_at": "2026-12-02T09:10:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "c63ca3f0b540",
+   "ts": "2026-12-02T09:10:11Z",
+   "headline": "BoJ comes under pressure over its messaging and rate-hike plans as a hawkish Fed and strong dollar weigh on the yen, Reuters reports",
+   "detail": "Reuters reports that a hawkish Federal Reserve and a stronger dollar are increasing pressure on the Bank of Japan to take a firmer line in its communication and rate-hike plans to support the yen.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "24764b7f3c41a7f5"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3og3e5ahh2r",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3og3e5ahh2r"
+    }
+   ],
+   "model": "opus",
+   "run_id": "19d291504a17",
+   "created_at": "2026-12-02T09:10:51Z"
+  },
   {
    "id": "c037e1391e63",
    "ts": "2026-12-02T09:00:31Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "be6b6418276a",
    "created_at": "2026-11-23T16:25:42Z"
-  },
-  {
-   "id": "203351603137",
-   "ts": "2026-11-23T15:54:23Z",
-   "headline": "US crude oil drops below $80 a barrel for the first time since August",
-   "detail": "US crude futures fell under $80 per barrel on Monday afternoon, their lowest level since August, according to a market newswire report.",
-   "category": "energy",
-   "importance": 2,
-   "source_event_ids": [
-    "72f67636934931c9"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yihtlpw22t",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yihtlpw22t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0ae90dd8998b",
-   "created_at": "2026-11-23T15:55:43Z"
   }
  ]
 }
