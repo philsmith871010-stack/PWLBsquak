@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T18:10:54Z",
+ "generated_at": "2026-12-02T21:15:53Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "fbebcf51f10d",
+   "ts": "2026-12-02T21:15:18Z",
+   "headline": "Japan's finance minister Katayama to hold online talks with US Treasury Secretary Bessent on yen weakness, TV Asahi reports",
+   "detail": "Japanese broadcaster TV Asahi reported on Wednesday that Finance Minister Satsuki Katayama will meet US Treasury Secretary Scott Bessent online on Thursday to discuss the yen's recent weakness.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "bb15d1b5cf72db14"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3polxpio627",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3polxpio627"
+    }
+   ],
+   "model": "opus",
+   "run_id": "def738605c45",
+   "created_at": "2026-12-02T21:15:53Z"
+  },
   {
    "id": "16d1d69901ab",
    "ts": "2026-12-02T18:10:19Z",
@@ -4200,27 +4221,6 @@
      "author": "financialtimes.com",
      "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n2zvn3uqkz2m",
      "url": "https://bsky.app/profile/financialtimes.com/post/3n2zvn3uqkz2m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "98475716bbee",
-   "created_at": "2026-11-24T06:01:12Z"
-  },
-  {
-   "id": "c5005289d594",
-   "ts": "2026-11-24T04:20:11Z",
-   "headline": "Japan's flash manufacturing PMI shows factory activity growing slightly faster in November",
-   "detail": "A preliminary survey released on Tuesday showed output and export orders picking up on demand for semiconductors and electronics, Reuters reported.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "64f94b4e0636ee7f"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n2zs5gilsh22",
-     "url": "https://bsky.app/profile/reuters.com/post/3n2zs5gilsh22"
     }
    ],
    "model": "opus",
