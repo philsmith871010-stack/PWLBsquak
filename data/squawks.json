@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T21:40:50Z",
+ "generated_at": "2026-12-02T21:55:42Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ba4047088711",
+   "ts": "2026-12-02T21:52:58Z",
+   "headline": "Prime Minister Burnham plans 150 small cost-of-living measures to ease pressure on households, FT reports",
+   "detail": "The Financial Times reports that the prime minister has stressed his commitment to everyday fixes aimed at easing household economic pressures. The report does not give costings or a timetable.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "f32dfa906e713204"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3pqpckasd2b",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n3pqpckasd2b"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5d771e743338",
+   "created_at": "2026-12-02T21:55:42Z"
+  },
   {
    "id": "266483dd7f8a",
    "ts": "2026-12-02T21:40:18Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "26d7f415f8dd",
    "created_at": "2026-11-24T10:40:56Z"
-  },
-  {
-   "id": "9c6499eea7dd",
-   "ts": "2026-11-24T06:25:12Z",
-   "headline": "Oil falls for a second day to trade near three-month lows on rising supply despite Hormuz shipping risks",
-   "detail": "Reuters reports that oil prices fell further on Tuesday to trade near three-month lows, citing signs of rising crude supply and a possible market surplus. Risks to shipping through the Strait of Hormuz remain, the report says.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "2904f897bb67f1bf"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n2zz4xs7mo2u",
-     "url": "https://bsky.app/profile/reuters.com/post/3n2zz4xs7mo2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "bf0a9e29b716",
-   "created_at": "2026-11-24T06:25:42Z"
   }
  ]
 }
