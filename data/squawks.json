@@ -1,8 +1,56 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T21:45:55Z",
+ "generated_at": "2026-12-02T06:01:19Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "22594a9f2bb7",
+   "ts": "2026-12-02T02:32:01Z",
+   "headline": "US Congress gives final approval to sweeping energy permitting overhaul as House passes the bill",
+   "detail": "The US House of Representatives passed a major permitting bill on Tuesday to speed approvals for power plants, transmission lines, data centres and other large infrastructure, completing congressional passage, Reuters and Semafor report. The bill covers both clean energy and fossil fuel projects and caps a four-year effort in Congress.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "1ad87592717071ae",
+    "e6f0290efc94b325"
+   ],
+   "sources": [
+    {
+     "author": "semafor.com",
+     "uri": "at://did:plc:2jwxoziacifmtqa5felhqms6/app.bsky.feed.post/3n3nptfcj6f2j",
+     "url": "https://bsky.app/profile/semafor.com/post/3n3nptfcj6f2j"
+    },
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3nqc4dlse2k",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3nqc4dlse2k"
+    }
+   ],
+   "model": "opus",
+   "run_id": "65c65fc663e7",
+   "created_at": "2026-12-02T06:01:19Z"
+  },
+  {
+   "id": "a2df698db7a2",
+   "ts": "2026-12-01T23:43:35Z",
+   "headline": "Economists urge parliamentary inquiry to broaden experience on the BoE's Monetary Policy Committee",
+   "detail": "Submissions to a parliamentary inquiry call for an overhaul of the Bank of England's rate-setting committee, including a wider range of experience among members, the FT reports.",
+   "category": "boe",
+   "importance": 1,
+   "source_event_ids": [
+    "51af9968ecb3c23d"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3ngg6hrlo2l",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n3ngg6hrlo2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "65c65fc663e7",
+   "created_at": "2026-12-02T06:01:19Z"
+  },
   {
    "id": "97f56c9b301e",
    "ts": "2026-12-01T21:45:18Z",
@@ -4335,48 +4383,6 @@
      "author": "fintwitter.bsky.social",
      "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yfimbw762a",
      "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yfimbw762a"
-    }
-   ],
-   "model": "opus",
-   "run_id": "a8a34ba6cd6f",
-   "created_at": "2026-11-23T15:01:15Z"
-  },
-  {
-   "id": "f6821e55565c",
-   "ts": "2026-11-23T15:00:54Z",
-   "headline": "ECB's Panetta warns that fragmenting payment systems risk raising costs and weakening economic ties",
-   "detail": "ECB policymaker Fabio Panetta said on Monday that payment systems are becoming tools of geopolitical power, and that a push for national autonomy could fragment networks, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "864dada2d8662706"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n2yfi75wjp25",
-     "url": "https://bsky.app/profile/reuters.com/post/3n2yfi75wjp25"
-    }
-   ],
-   "model": "opus",
-   "run_id": "a8a34ba6cd6f",
-   "created_at": "2026-11-23T15:01:15Z"
-  },
-  {
-   "id": "fdc7a928fe5b",
-   "ts": "2026-11-23T14:58:37Z",
-   "headline": "UK PM Burnham to use Henry VIII powers to fast-track adoption of EU rules, Telegraph reports",
-   "detail": "The Telegraph reports that the government plans to use Henry VIII clauses so the Prime Minister can amend legislation to bring in EU rules with minimal Commons scrutiny.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "6a39753306472d40"
-   ],
-   "sources": [
-    {
-     "author": "matthewholehouse.bsky.social",
-     "uri": "at://did:plc:phrwhxykvoi3zwiasdcaijyi/app.bsky.feed.post/3n2yfe45oak2u",
-     "url": "https://bsky.app/profile/matthewholehouse.bsky.social/post/3n2yfe45oak2u"
     }
    ],
    "model": "opus",
