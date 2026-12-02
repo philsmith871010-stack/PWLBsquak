@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T16:05:42Z",
+ "generated_at": "2026-12-02T17:10:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "efe5d1898cb9",
+   "ts": "2026-12-02T17:07:22Z",
+   "headline": "UK and EU plan to allocate youth mobility visas by lottery, FT reports",
+   "detail": "The FT reports that an unpublished text of the UK-EU Youth Experience Scheme lets capitals hand out visas either by ballot or on a first-come, first-served basis.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "441e6547cd499e05"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3paqmbzip2d",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n3paqmbzip2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "dced86c63a41",
+   "created_at": "2026-12-02T17:10:52Z"
+  },
   {
    "id": "7a737cef2a8f",
    "ts": "2026-12-02T16:05:10Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "781226829598",
    "created_at": "2026-11-23T18:10:50Z"
-  },
-  {
-   "id": "d5be8d4949aa",
-   "ts": "2026-11-23T17:36:14Z",
-   "headline": "US Treasury announces new sanctions linked to Iran",
-   "detail": "The US Treasury has posted a new set of Iran-related sanctions on its website. No further details or market reaction were reported.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "75d82c4f54c573e4"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yo5ww6wr2j",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yo5ww6wr2j"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8e61b33b9bea",
-   "created_at": "2026-11-23T17:40:52Z"
   }
  ]
 }
