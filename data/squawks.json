@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T17:50:52Z",
+ "generated_at": "2026-12-02T18:01:43Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "224184f01591",
+   "ts": "2026-12-02T18:00:29Z",
+   "headline": "Citigroup now expects a 25bp Fed hike in January as well as a likely increase next week",
+   "detail": "Citigroup said on Wednesday it had added a January Fed hike of 25bp to its forecast, citing strong US economic data and steadier equity markets, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "67ce9e3c54b0d660"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3pdplousx2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3pdplousx2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5cf7be5c87f0",
+   "created_at": "2026-12-02T18:01:43Z"
+  },
   {
    "id": "ad1169cb2ce8",
    "ts": "2026-12-02T17:48:45Z",
@@ -4206,27 +4227,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n2ztt4w4y72q",
      "url": "https://bsky.app/profile/reuters.com/post/3n2ztt4w4y72q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "98475716bbee",
-   "created_at": "2026-11-24T06:01:12Z"
-  },
-  {
-   "id": "ee2969af723a",
-   "ts": "2026-11-23T23:34:13Z",
-   "headline": "Fed Governor Bowman faces a probe over whether she broke blackout rules after a Fed meeting",
-   "detail": "The FT reports that Michelle Bowman spoke at an invitation-only Bank of America dinner hours after a Federal Reserve meeting. She is being investigated over whether this breached the blackout period.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "4d4a1e5639ecc2d5"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n2zc63e5pq2a",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n2zc63e5pq2a"
     }
    ],
    "model": "opus",
