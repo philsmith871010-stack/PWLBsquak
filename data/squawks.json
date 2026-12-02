@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T06:01:19Z",
+ "generated_at": "2026-12-02T06:05:45Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4df6e7032f2f",
+   "ts": "2026-12-02T05:24:58Z",
+   "headline": "Trump's plan to import Russian diesel collapses as the last tanker changes course, FT reports",
+   "detail": "The Financial Times reports that the US president's arrangement with Putin to import Russian diesel, intended to ease a surge in US inflation, has fallen through after the last tanker involved changed course.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "5fe4704fba4678e5"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3nzimrjvf2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n3nzimrjvf2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b3eb325f8e6c",
+   "created_at": "2026-12-02T06:05:45Z"
+  },
   {
    "id": "22594a9f2bb7",
    "ts": "2026-12-02T02:32:01Z",
@@ -4367,27 +4388,6 @@
    "model": "opus",
    "run_id": "3ef717db66eb",
    "created_at": "2026-11-23T15:05:50Z"
-  },
-  {
-   "id": "1762c5b6164c",
-   "ts": "2026-11-23T15:01:08Z",
-   "headline": "EU presents its 22nd package of sanctions on Russia",
-   "detail": "A market news feed reports that the EU has presented its 22nd sanctions package against Russia. No details of the measures were given.",
-   "category": "geopolitics",
-   "importance": 2,
-   "source_event_ids": [
-    "c81cb182688ea31c"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yfimbw762a",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yfimbw762a"
-    }
-   ],
-   "model": "opus",
-   "run_id": "a8a34ba6cd6f",
-   "created_at": "2026-11-23T15:01:15Z"
   }
  ]
 }
