@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T15:35:44Z",
+ "generated_at": "2026-12-02T16:01:14Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "c37229720527",
+   "ts": "2026-12-02T16:00:30Z",
+   "headline": "Most economists in Reuters poll expect the Fed to raise rates on 9 December and again in the first quarter of next year",
+   "detail": "A majority of economists polled by Reuters expect the Federal Reserve to raise its key rate on 9 December and again in the first quarter of next year. That would take the rate higher than the poll expected last month.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "0cbbce432c62f8fe"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3p4z23dqk2d",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3p4z23dqk2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d7c3d057bdf3",
+   "created_at": "2026-12-02T16:01:14Z"
+  },
   {
    "id": "c8c340ba68d6",
    "ts": "2026-12-02T15:35:09Z",
@@ -4217,51 +4238,6 @@
    "model": "opus",
    "run_id": "e0ee05db4d62",
    "created_at": "2026-11-23T17:35:41Z"
-  },
-  {
-   "id": "23af8f8707d6",
-   "ts": "2026-11-23T16:43:05Z",
-   "headline": "US 3-month and 6-month bill auctions clear at higher yields of 4.18% and 4.34%, with weaker cover",
-   "detail": "The US Treasury's 3-month bill sold at a high yield of 4.18%, up from 4.155%, with bid-to-cover of 2.74 against 2.76 previously. The 6-month bill sold at 4.34%, up from 4.31%, with bid-to-cover of 2.6 against 2.83 previously.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "066e6a0c790298f7",
-    "3225100a400b4911",
-    "6eb053a95d8b486c",
-    "c2c0ed86d64d7d39",
-    "c471026f2f553cde"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yl6unyvs2s",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yl6unyvs2s"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yl6vjxhz2f",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yl6vjxhz2f"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yl7madka24",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yl7madka24"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2ylaczcoy24",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2ylaczcoy24"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yladgmpt2w",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yladgmpt2w"
-    }
-   ],
-   "model": "opus",
-   "run_id": "cc8ab67cd219",
-   "created_at": "2026-11-23T16:45:49Z"
   }
  ]
 }
