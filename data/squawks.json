@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T17:10:52Z",
+ "generated_at": "2026-12-02T17:16:10Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "409b70c5edbb",
+   "ts": "2026-12-02T17:15:16Z",
+   "headline": "EU governments and European Parliament agree deal to revise trans-European energy infrastructure rules",
+   "detail": "EU countries and the European Parliament agreed on Wednesday to revise the trans-European energy infrastructure regulation, Reuters reports. Under the deal, grid operators will have to spend part of their congestion income on infrastructure upgrades.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "0c6c3ed21d135f52"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3pb6qbusx2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3pb6qbusx2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "53c8e63afe54",
+   "created_at": "2026-12-02T17:16:10Z"
+  },
   {
    "id": "efe5d1898cb9",
    "ts": "2026-12-02T17:07:22Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "7f9b126540fe",
    "created_at": "2026-11-23T18:45:51Z"
-  },
-  {
-   "id": "22771d1f6f45",
-   "ts": "2026-11-23T18:10:14Z",
-   "headline": "Brazil central bank chief Galipolo says government spending growth in a fully employed economy can add to inflation",
-   "detail": "In unusual remarks on fiscal policy on Monday, Brazil's central bank governor Gabriel Galipolo said changes to the country's fiscal rules are possible and necessary, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "6d8c46bc9b855310"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n2yq2qfc5w2u",
-     "url": "https://bsky.app/profile/reuters.com/post/3n2yq2qfc5w2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "781226829598",
-   "created_at": "2026-11-23T18:10:50Z"
   }
  ]
 }
