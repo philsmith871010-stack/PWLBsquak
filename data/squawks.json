@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T21:15:53Z",
+ "generated_at": "2026-12-02T21:40:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "266483dd7f8a",
+   "ts": "2026-12-02T21:40:18Z",
+   "headline": "ECB chief economist Lane backs a rate hike at the next meeting, saying inflation has not yet peaked",
+   "detail": "ECB chief economist Philip Lane said on Wednesday that the ECB should raise rates at its next meeting. He said inflation has yet to peak and will still be above the 2% target in a year's time, Reuters reports.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "2b45a14efdffbbb6"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ppyo4sus26",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3ppyo4sus26"
+    }
+   ],
+   "model": "opus",
+   "run_id": "079129a928f0",
+   "created_at": "2026-12-02T21:40:50Z"
+  },
   {
    "id": "fbebcf51f10d",
    "ts": "2026-12-02T21:15:18Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "bf0a9e29b716",
    "created_at": "2026-11-24T06:25:42Z"
-  },
-  {
-   "id": "0e07f9249307",
-   "ts": "2026-11-24T05:22:38Z",
-   "headline": "US Defence Secretary Hegseth holds up delivery of anti-ballistic interceptors to Ukraine, FT reports",
-   "detail": "The FT, citing people familiar with the matter, reports that the US had agreed to supply the interceptors and that Kyiv's western allies are paying for them.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "17011095d4f8ff9d"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n2zvn3uqkz2m",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n2zvn3uqkz2m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "98475716bbee",
-   "created_at": "2026-11-24T06:01:12Z"
   }
  ]
 }
