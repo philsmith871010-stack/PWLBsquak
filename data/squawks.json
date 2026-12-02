@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T22:05:53Z",
+ "generated_at": "2026-12-02T22:45:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "87d7785d68b6",
+   "ts": "2026-12-02T22:40:19Z",
+   "headline": "Iran warns it will hit energy infrastructure across the region if its own energy facilities are attacked",
+   "detail": "Iran's armed forces chief of staff, Ali Abdollahi, said on Wednesday that Tehran would strike regional energy infrastructure, including oil terminals, if Iranian energy facilities came under attack, Reuters reports. No market reaction was reported.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "fd02e4d8c5a05665"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ptdy6ysr2t",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3ptdy6ysr2t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "071f3fcf8feb",
+   "created_at": "2026-12-02T22:45:51Z"
+  },
   {
    "id": "4244a217be19",
    "ts": "2026-12-02T22:05:13Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "b868f996d5b5",
    "created_at": "2026-11-24T12:01:19Z"
-  },
-  {
-   "id": "f6c8539009dd",
-   "ts": "2026-11-24T11:25:10Z",
-   "headline": "Japan downgrades its assessment of consumer spending for the first time since 2024",
-   "detail": "Japan's government cut its view on consumer spending in its November assessment, the first downgrade in more than two and a half years, Reuters reports. It said rising prices were weighing on consumer sentiment.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "4a786d910f1396c9"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n32jvdrfjs26",
-     "url": "https://bsky.app/profile/reuters.com/post/3n32jvdrfjs26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8823e9044ed0",
-   "created_at": "2026-11-24T11:25:45Z"
   }
  ]
 }
