@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T08:05:51Z",
+ "generated_at": "2026-12-02T09:01:16Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "c037e1391e63",
+   "ts": "2026-12-02T09:00:31Z",
+   "headline": "Japan may review its joint pledge with the BoJ to beat deflation as the risk recedes, government adviser says",
+   "detail": "Toshihiro Nagahama, a private-sector member of a key Japanese government economic panel, told Reuters the government may consider revising its joint statement with the Bank of Japan on cooperating to overcome deflation.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "8c87b41cc5790123"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ofk2ob5g2u",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3ofk2ob5g2u"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ccca59838bc5",
+   "created_at": "2026-12-02T09:01:16Z"
+  },
   {
    "id": "5a74a4f1e1f8",
    "ts": "2026-12-02T08:05:10Z",
@@ -4241,33 +4262,6 @@
    "model": "opus",
    "run_id": "0ae90dd8998b",
    "created_at": "2026-11-23T15:55:43Z"
-  },
-  {
-   "id": "a50cd7276307",
-   "ts": "2026-11-23T15:47:16Z",
-   "headline": "UK PM Burnham says the EU deal is worth up to 0.5% of the UK economy and both sides will avoid policies that hurt each other's industries",
-   "detail": "UK Prime Minister Burnham put the value of the EU deal at up to 0.5% of the British economy. He also said the UK and the EU will avoid policies that harm each other's industries.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "c5bef8f7cc9d7e84",
-    "f0968fdd206b7352"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yi345ir52b",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yi345ir52b"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yi5apbhb2t",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yi5apbhb2t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "215e440c7fc0",
-   "created_at": "2026-11-23T15:50:52Z"
   }
  ]
 }
