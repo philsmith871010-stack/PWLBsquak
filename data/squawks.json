@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T16:01:14Z",
+ "generated_at": "2026-12-02T16:05:42Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "7a737cef2a8f",
+   "ts": "2026-12-02T16:05:10Z",
+   "headline": "ECB's Kocher says November's inflation fall does not change the outlook and a rate hike may be needed this month",
+   "detail": "ECB policymaker Martin Kocher told Reuters that the larger-than-expected fall in eurozone inflation in November does not fundamentally change the outlook. He said wages, food and energy pose upside risks that may require a rate hike this month.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "9a9b93bc6ce23ca9"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3p5bfnfw522",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3p5bfnfw522"
+    }
+   ],
+   "model": "opus",
+   "run_id": "622fdb0ecb3d",
+   "created_at": "2026-12-02T16:05:42Z"
+  },
   {
    "id": "c37229720527",
    "ts": "2026-12-02T16:00:30Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "8e61b33b9bea",
    "created_at": "2026-11-23T17:40:52Z"
-  },
-  {
-   "id": "6a84316d2024",
-   "ts": "2026-11-23T17:35:10Z",
-   "headline": "China's central bank governor Pan calls for cooperation with the EU as officials discuss exchange rates",
-   "detail": "Chinese and EU officials discussed exchange rates on Monday, and PBOC Governor Pan called for dialogue and cooperation with the bloc, Reuters reports. European officials had raised their concerns about the yuan's value and China's trade surplus with the EU.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "5bef9f04ec69f8b4"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n2yo3zwigc2a",
-     "url": "https://bsky.app/profile/reuters.com/post/3n2yo3zwigc2a"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e0ee05db4d62",
-   "created_at": "2026-11-23T17:35:41Z"
   }
  ]
 }
