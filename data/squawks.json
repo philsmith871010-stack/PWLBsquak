@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T06:45:52Z",
+ "generated_at": "2026-12-02T07:15:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "707dc8c8c813",
+   "ts": "2026-12-02T07:15:12Z",
+   "headline": "Canada sees next month's US-hosted G20 summit as a chance to agree a cut in US tariffs, Globe and Mail reports",
+   "detail": "The Globe and Mail reported on Tuesday, citing sources familiar with the talks, that Canada aims to use the G20 meeting hosted by President Trump next month to reach a deal scaling back US tariffs on key industries. Reuters carried the report.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "cdf90e6e4b11775a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3o7nqmpqs2m",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3o7nqmpqs2m"
+    }
+   ],
+   "model": "opus",
+   "run_id": "78aad7a050e5",
+   "created_at": "2026-12-02T07:15:54Z"
+  },
   {
    "id": "57ddf402a7c4",
    "ts": "2026-12-02T06:45:12Z",
@@ -4253,63 +4274,6 @@
    "model": "opus",
    "run_id": "d0d102f87585",
    "created_at": "2026-11-23T15:45:58Z"
-  },
-  {
-   "id": "a742c05410d3",
-   "ts": "2026-11-23T15:36:08Z",
-   "headline": "UK PM Burnham tells parliament the EU summit deal will bring real benefits and calls for a more constructive EU relationship",
-   "detail": "Prime Minister Andy Burnham made a statement to parliament following the EU-UK summit agreements. He described Friday as a landmark moment and said there is a clear consensus among Britons for closer ties with the EU.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "81b1c15ddd6a56d7",
-    "5ec475068a625a03",
-    "f92dfacb74701502",
-    "e07421b2da8628e8",
-    "83cf65c8a2d2557e",
-    "969975b09ac94065",
-    "f877296e77ae17c5"
-   ],
-   "sources": [
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yhh74khm2p",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yhh74khm2p"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yhlg2fsb2t",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yhlg2fsb2t"
-    },
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n2yhmpcdmc2b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n2yhmpcdmc2b"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yhnjt5qe2d",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yhnjt5qe2d"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yhobicgb2a",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yhobicgb2a"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yhpp3mim2d",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yhpp3mim2d"
-    },
-    {
-     "author": "fintwitter.bsky.social",
-     "uri": "at://did:plc:43fdk46qa5gsokzygzildsaq/app.bsky.feed.post/3n2yhppic5d2f",
-     "url": "https://bsky.app/profile/fintwitter.bsky.social/post/3n2yhppic5d2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b0d2c3b0c8bf",
-   "created_at": "2026-11-23T15:40:59Z"
   }
  ]
 }
