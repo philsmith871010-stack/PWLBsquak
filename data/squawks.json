@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T11:15:51Z",
+ "generated_at": "2026-12-03T12:46:04Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "32c9efc80a01",
+   "ts": "2026-12-03T12:41:59Z",
+   "headline": "BoE staff research finds selling 1% of the gilt market now lifts yields about 5bp, against under 2bp in the late 2010s",
+   "detail": "A Bank of England Bank Underground blog post published on 3 December finds that gilt yields now rise more in response to investor sales of a given share of the market. It puts the effect of selling 1% of the market (about £30 billion) at roughly 5bp, against less than 2bp in the late 2010s.",
+   "category": "supply",
+   "importance": 2,
+   "source_event_ids": [
+    "4e3ff31ca6d22cc7"
+   ],
+   "sources": [
+    {
+     "author": "davidmilliken.bsky.social",
+     "uri": "at://did:plc:cnkav2txgxnskbjf2f564bjl/app.bsky.feed.post/3n3rceyctgc2j",
+     "url": "https://bsky.app/profile/davidmilliken.bsky.social/post/3n3rceyctgc2j"
+    }
+   ],
+   "model": "opus",
+   "run_id": "037387a1d22c",
+   "created_at": "2026-12-03T12:46:04Z"
+  },
   {
    "id": "da4739364fad",
    "ts": "2026-12-03T11:15:14Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "3c04ced91ee7",
    "created_at": "2026-11-24T15:10:55Z"
-  },
-  {
-   "id": "ce3761b52df7",
-   "ts": "2026-11-24T14:25:10Z",
-   "headline": "Brazil's lower house passes a government-backed fiscal package aimed at shoring up public finances",
-   "detail": "Reuters reports that Brazil's lower house of Congress approved the package late on Monday. Investors regard the measures as falling short of what is needed to deal with the country's worsening debt outlook.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "eef02265ac194a99"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n32tx7gsss22",
-     "url": "https://bsky.app/profile/reuters.com/post/3n32tx7gsss22"
-    }
-   ],
-   "model": "opus",
-   "run_id": "bbbcebe93a1e",
-   "created_at": "2026-11-24T14:25:54Z"
   }
  ]
 }
