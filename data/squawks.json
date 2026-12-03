@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T16:10:54Z",
+ "generated_at": "2026-12-03T17:31:08Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "fb144740fabe",
+   "ts": "2026-12-03T17:30:37Z",
+   "headline": "US weekly jobless claims fall to their lowest level in 57-1/2 years",
+   "detail": "Reuters reports that the number of Americans filing new claims for unemployment benefits fell last week to the lowest in 57-1/2 years. It says the drop shows the US labour market is still holding up well.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "cb155eb4c6334039"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3rsj4arc52n",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3rsj4arc52n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e9b1b44ed613",
+   "created_at": "2026-12-03T17:31:08Z"
+  },
   {
    "id": "ae66bd0b5442",
    "ts": "2026-12-03T16:10:12Z",
@@ -4200,27 +4221,6 @@
      "author": "financialtimes.com",
      "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n33bf4qqpg2r",
      "url": "https://bsky.app/profile/financialtimes.com/post/3n33bf4qqpg2r"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6e999b87c618",
-   "created_at": "2026-11-24T18:25:47Z"
-  },
-  {
-   "id": "7d7a3f6e3eef",
-   "ts": "2026-11-24T18:23:23Z",
-   "headline": "European Commission tells France and Belgium to put public finances on a sustainable path and warns Germany of possible extra monitoring",
-   "detail": "The FT reports that the European Commission warned France and Belgium over their public finances. It also told Berlin it could face additional monitoring next year because of excessive public spending.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "704d7663f761e61f"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n33bb6ksg42a",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n33bb6ksg42a"
     }
    ],
    "model": "opus",
