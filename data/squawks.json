@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T13:15:53Z",
+ "generated_at": "2026-12-03T13:41:01Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "8fff1327a82c",
+   "ts": "2026-12-03T13:40:21Z",
+   "headline": "BIS study finds stablecoin demand from outside the US is pushing short-term Treasury yields down and supporting the dollar",
+   "detail": "Research from the Bank for International Settlements finds that demand for dollar-backed stablecoins from outside the United States is strengthening the dollar and pushing down short-term US Treasury yields, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "841716c6bcdc1e9e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3rfnefm472d",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3rfnefm472d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0d5aa19e386d",
+   "created_at": "2026-12-03T13:41:01Z"
+  },
   {
    "id": "98447a615efb",
    "ts": "2026-12-03T13:13:00Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "9080c5300a02",
    "created_at": "2026-11-24T17:55:44Z"
-  },
-  {
-   "id": "68261af47194",
-   "ts": "2026-11-24T16:42:11Z",
-   "headline": "Trump prepares a new round of tariffs on China, the EU, Japan and South Korea, FT reports",
-   "detail": "The Financial Times reports that the US president is preparing new tariffs that are expected to hit China, the EU, Japan and South Korea. The report presents this as Trump doubling down on his trade strategy.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "615b875e0baafb74"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n333m7vg2q2b",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n333m7vg2q2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "7adadb369e44",
-   "created_at": "2026-11-24T16:46:01Z"
   }
  ]
 }
