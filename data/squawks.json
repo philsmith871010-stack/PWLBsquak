@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T12:46:04Z",
+ "generated_at": "2026-12-03T13:05:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "fefe7dd804b2",
+   "ts": "2026-12-03T13:05:10Z",
+   "headline": "Eurozone services growth stays sluggish in November as demand stalls for a second month, PMI shows",
+   "detail": "Reuters reports that a November survey found eurozone services growth was held back by high costs and political uncertainty. Demand for services stalled for a second month in a row.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "34323ca551e032b6"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3rdogvgtg2u",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3rdogvgtg2u"
+    }
+   ],
+   "model": "opus",
+   "run_id": "aaced0548e6d",
+   "created_at": "2026-12-03T13:05:54Z"
+  },
   {
    "id": "32c9efc80a01",
    "ts": "2026-12-03T12:41:59Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "7edef1b66ba0",
    "created_at": "2026-11-24T16:10:53Z"
-  },
-  {
-   "id": "9b2afa5b736f",
-   "ts": "2026-11-24T15:05:44Z",
-   "headline": "Lambeth Council declares a financial emergency and seeks central government support over a write-off of up to £68m",
-   "detail": "Inside Housing reports that Lambeth Council expects to write off up to £68m linked to its housing development company, which it says was mismanaged. The council has asked central government for emergency funding.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "1610e4df3153e349"
-   ],
-   "sources": [
-    {
-     "author": "insidehousing.bsky.social",
-     "uri": "at://did:plc:4crnjat2gafdo4ezfzxgd3gg/app.bsky.feed.post/3n32w7r5uaf2v",
-     "url": "https://bsky.app/profile/insidehousing.bsky.social/post/3n32w7r5uaf2v"
-    }
-   ],
-   "model": "opus",
-   "run_id": "3c04ced91ee7",
-   "created_at": "2026-11-24T15:10:55Z"
   }
  ]
 }
