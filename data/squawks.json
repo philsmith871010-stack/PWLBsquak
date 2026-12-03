@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T22:45:51Z",
+ "generated_at": "2026-12-03T06:01:13Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "053b7f6fd5d5",
+   "ts": "2026-12-02T23:40:17Z",
+   "headline": "Canadian dollar reaches a six-day high as markets raise bets on Bank of Canada rate hikes",
+   "detail": "Reuters reports the Canadian dollar strengthened against the US dollar on Wednesday. It links the move to strong Canadian data and hawkish signals from Bank of Canada Governor Tiff Macklem, which have lifted expectations of rate hikes in recent days.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "d731952e3ed01080"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3pwp6wvzv2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3pwp6wvzv2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "62ce780c2e5d",
+   "created_at": "2026-12-03T06:01:13Z"
+  },
   {
    "id": "87d7785d68b6",
    "ts": "2026-12-02T22:40:19Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "66af603b0f31",
    "created_at": "2026-11-24T12:25:44Z"
-  },
-  {
-   "id": "3d5c5bce8c47",
-   "ts": "2026-11-24T12:00:20Z",
-   "headline": "EU imposes temporary limits on hybrid vehicle imports from China, Japan, Turkey, Britain and other countries",
-   "detail": "Reuters reports that the European Union has set temporary caps on hybrid vehicle imports to protect EU carmakers. For most countries the limits are high enough to cover existing shipments.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "f6b49d180570a660"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n32luafh772b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n32luafh772b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b868f996d5b5",
-   "created_at": "2026-11-24T12:01:19Z"
   }
  ]
 }
