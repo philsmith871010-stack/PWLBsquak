@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T06:05:47Z",
+ "generated_at": "2026-12-03T07:01:19Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "cf49c5ec3519",
+   "ts": "2026-12-03T07:00:33Z",
+   "headline": "PBOC governor says China's central bank will keep an accommodative stance and assess AI's impact on growth and policy",
+   "detail": "Speaking on Thursday, China's central bank governor said the bank will continue to study how artificial intelligence affects economic growth, monetary policy and financial stability, Reuters reports. He also said the bank will keep its policy stance accommodative.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "1a2a207b7ad02d5a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3qpchqsvk2r",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3qpchqsvk2r"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d1a84c20141c",
+   "created_at": "2026-12-03T07:01:19Z"
+  },
   {
    "id": "d25799295722",
    "ts": "2026-12-03T06:05:10Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "374d2c9efa9c",
    "created_at": "2026-11-24T12:50:49Z"
-  },
-  {
-   "id": "6840574cc8c0",
-   "ts": "2026-11-24T12:39:41Z",
-   "headline": "UK sells £3.75bn of index-linked gilts by syndication at a 2.52% real yield, a record for a syndicated linker",
-   "detail": "The UK government sold £3.75 billion of inflation-linked gilts via syndication on 24 November at a real yield of 2.52%. It is the highest real yield on record for a syndicated linker sale and the highest for any linker sale since a 2001 auction.",
-   "category": "supply",
-   "importance": 2,
-   "source_event_ids": [
-    "35221c6d34fa44d4"
-   ],
-   "sources": [
-    {
-     "author": "bruceandy.bsky.social",
-     "uri": "at://did:plc:zpgmsa7eo63jbc57nd5gbr2c/app.bsky.feed.post/3n32o2m3cys2e",
-     "url": "https://bsky.app/profile/bruceandy.bsky.social/post/3n32o2m3cys2e"
-    }
-   ],
-   "model": "opus",
-   "run_id": "7835bd905b96",
-   "created_at": "2026-11-24T12:40:50Z"
   }
  ]
 }
