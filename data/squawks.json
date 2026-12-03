@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T18:05:44Z",
+ "generated_at": "2026-12-03T18:50:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "b699ad0031a6",
+   "ts": "2026-12-03T18:45:57Z",
+   "headline": "Scotland plans a private jet levy it describes as the world's highest, reaching almost £6,000 per passenger",
+   "detail": "The FT reports that the Scottish government has announced a tax on private jet flights, with the charge reaching almost £6,000 per passenger on the largest aircraft.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "aef0525926fe4e8d"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3rwpsmzrx2a",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n3rwpsmzrx2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "311aa522d600",
+   "created_at": "2026-12-03T18:50:50Z"
+  },
   {
    "id": "3219be6ee4cf",
    "ts": "2026-12-03T18:03:18Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "de854388f6de",
    "created_at": "2026-11-24T21:05:44Z"
-  },
-  {
-   "id": "14c4c048172b",
-   "ts": "2026-11-24T19:25:12Z",
-   "headline": "US consumer confidence rises more than forecast in November to its highest in nearly two years",
-   "detail": "Reuters reports that US consumer confidence beat expectations in November and reached its highest level in nearly two years. The report links the rise to optimism about the labour market and the wider economy after this month's midterm elections.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "b33c69df9bdf62eb"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n33eppds4i2s",
-     "url": "https://bsky.app/profile/reuters.com/post/3n33eppds4i2s"
-    }
-   ],
-   "model": "opus",
-   "run_id": "742f7d4ef100",
-   "created_at": "2026-11-24T19:25:42Z"
   }
  ]
 }
