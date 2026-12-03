@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T13:41:01Z",
+ "generated_at": "2026-12-03T14:25:56Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "788ebb4b3872",
+   "ts": "2026-12-03T14:24:56Z",
+   "headline": "French government bonds rally to their lowest yields since September as right-wing candidate Lisnard rises in polls",
+   "detail": "The FT reports that French government bonds rallied, pushing yields to their lowest since September. Investors are hoping that right-wing presidential hopeful Lisnard's rise in the polls means a Le Pen-Mélenchon run-off can be avoided.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "52f21ae93a197aaf"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3ri53g3pr2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n3ri53g3pr2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5dce38b3bd02",
+   "created_at": "2026-12-03T14:25:56Z"
+  },
   {
    "id": "8fff1327a82c",
    "ts": "2026-12-03T13:40:21Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "e0d059b1b5d5",
    "created_at": "2026-11-24T18:10:58Z"
-  },
-  {
-   "id": "38a5b4b3f1d8",
-   "ts": "2026-11-24T17:54:51Z",
-   "headline": "Timms Review of PIP sets out no plan to curb welfare spending and leaves cost questions to the government",
-   "detail": "Reuters reports that the UK government's review of the main disability benefit recommended easier claims for people with the most severe conditions but offered no measures to reduce spending. Decisions on eligibility and cost are left to the government early next year.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "f723736176f7fae3"
-   ],
-   "sources": [
-    {
-     "author": "davidmilliken.bsky.social",
-     "uri": "at://did:plc:cnkav2txgxnskbjf2f564bjl/app.bsky.feed.post/3n337o57rl22c",
-     "url": "https://bsky.app/profile/davidmilliken.bsky.social/post/3n337o57rl22c"
-    }
-   ],
-   "model": "opus",
-   "run_id": "9080c5300a02",
-   "created_at": "2026-11-24T17:55:44Z"
   }
  ]
 }
