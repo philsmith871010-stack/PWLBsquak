@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T17:40:51Z",
+ "generated_at": "2026-12-03T18:05:44Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "3219be6ee4cf",
+   "ts": "2026-12-03T18:03:18Z",
+   "headline": "Moscow steps up its rhetoric over Kaliningrad as Western moves to tighten borders with Russia anger the Kremlin",
+   "detail": "The Financial Times reports that Russia has escalated its rhetoric over Kaliningrad after Western countries moved to restrict its borders with Europe further. The report does not mention any market reaction.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "829562370d040a72"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3rudkmx3f2r",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n3rudkmx3f2r"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b19eb92cf599",
+   "created_at": "2026-12-03T18:05:44Z"
+  },
   {
    "id": "0804448f6ada",
    "ts": "2026-12-03T17:40:35Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "742f7d4ef100",
    "created_at": "2026-11-24T19:25:42Z"
-  },
-  {
-   "id": "e6e7200c9316",
-   "ts": "2026-11-24T19:10:15Z",
-   "headline": "Trump administration is about to publish its excess-capacity probe covering 16 trading partners, with new tariffs expected, Reuters reports",
-   "detail": "Reuters cites three people familiar with the matter as saying the findings of the probe into alleged excess industrial capacity at 16 major US trading partners will be released soon. Import duties on a wide range of goods are expected to follow.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "8169aff2f4948e17"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n33duyaids2h",
-     "url": "https://bsky.app/profile/reuters.com/post/3n33duyaids2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "26dc2ecf4c0c",
-   "created_at": "2026-11-24T19:10:50Z"
   }
  ]
 }
