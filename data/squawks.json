@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T18:50:50Z",
+ "generated_at": "2026-12-03T21:01:13Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "b577e1dfc68f",
+   "ts": "2026-12-03T21:01:00Z",
+   "headline": "Mexico's Sheinbaum expects an interim deal cutting US tariffs on autos and metals before the G20 summit",
+   "detail": "Mexican President Claudia Sheinbaum said on Thursday her government is optimistic about an interim trade deal that would reduce US Section 232 tariffs on autos and metals. She expects it before the G20 leaders' summit, which the US hosts later this month, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "3fac4bef3730b13b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3s6bc3lw326",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3s6bc3lw326"
+    }
+   ],
+   "model": "opus",
+   "run_id": "3c978ea9a75e",
+   "created_at": "2026-12-03T21:01:13Z"
+  },
   {
    "id": "b699ad0031a6",
    "ts": "2026-12-03T18:45:57Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "645256944735",
    "created_at": "2026-11-25T06:01:15Z"
-  },
-  {
-   "id": "92b9dae2961f",
-   "ts": "2026-11-24T21:05:09Z",
-   "headline": "FDIC reports US bank profits dipped slightly in the third quarter but stayed above a year earlier",
-   "detail": "The Federal Deposit Insurance Corporation reported on Tuesday that US banking sector profits fell slightly in the third quarter of 2026. Profits remained above their level in the same quarter last year.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "5c65994da5c47039"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n33kchg3mm2h",
-     "url": "https://bsky.app/profile/reuters.com/post/3n33kchg3mm2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "de854388f6de",
-   "created_at": "2026-11-24T21:05:44Z"
   }
  ]
 }
