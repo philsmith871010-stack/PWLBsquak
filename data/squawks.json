@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T07:01:19Z",
+ "generated_at": "2026-12-03T11:15:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "da4739364fad",
+   "ts": "2026-12-03T11:15:14Z",
+   "headline": "Indian banks build up liquidity buffers as bets grow on a larger-than-usual RBI rate hike on Friday",
+   "detail": "Indian lenders borrowed heavily through the Reserve Bank of India's liquidity-injection operations this week ahead of Friday's policy decision, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "145b0e9e58a9d974"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3r5jug62t2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3r5jug62t2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b4bfb00d7d2d",
+   "created_at": "2026-12-03T11:15:51Z"
+  },
+  {
+   "id": "d18891ece742",
+   "ts": "2026-12-03T10:50:20Z",
+   "headline": "UK private sector cuts jobs in November despite solid growth in activity, S&P Global PMI shows",
+   "detail": "S&P Global's monthly business survey shows UK private sector employment fell in November even as activity grew solidly, after little growth in October. City AM reported the figures.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "13cc49c1578eff45"
+   ],
+   "sources": [
+    {
+     "author": "cityam.com.web.brid.gy",
+     "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n3r5gf6pnfb2",
+     "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n3r5gf6pnfb2"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b4bfb00d7d2d",
+   "created_at": "2026-12-03T11:15:51Z"
+  },
   {
    "id": "cf49c5ec3519",
    "ts": "2026-12-03T07:00:33Z",
@@ -4184,48 +4226,6 @@
    "model": "opus",
    "run_id": "bbbcebe93a1e",
    "created_at": "2026-11-24T14:25:54Z"
-  },
-  {
-   "id": "acfc3deb0b5d",
-   "ts": "2026-11-24T14:13:29Z",
-   "headline": "Timms Review proposes simpler PIP applications now and a longer-term overhaul of the disability benefit",
-   "detail": "The Institute for Fiscal Studies reports that the Timms Review recommends making it easier to apply for Personal Independence Payment in the short term and reforming the benefit in the long term. The IFS says setting the entitlement criteria remains the main challenge.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "62860a9395216f29"
-   ],
-   "sources": [
-    {
-     "author": "theifs.bsky.social",
-     "uri": "at://did:plc:migxim34fyw7yvdbzw5maym5/app.bsky.feed.post/3n32tcdghz72i",
-     "url": "https://bsky.app/profile/theifs.bsky.social/post/3n32tcdghz72i"
-    }
-   ],
-   "model": "opus",
-   "run_id": "bc0c75def844",
-   "created_at": "2026-11-24T14:15:50Z"
-  },
-  {
-   "id": "ba35daf60012",
-   "ts": "2026-11-24T12:50:16Z",
-   "headline": "German Ifo business sentiment rises in November for a seventh month in a row",
-   "detail": "The Ifo survey published on Tuesday showed German business morale up again in November, following a strong PMI reading, Reuters reports. No index level was given in the report.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "8af0d0abc58cbe6f"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n32onjhou52b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n32onjhou52b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "374d2c9efa9c",
-   "created_at": "2026-11-24T12:50:49Z"
   }
  ]
 }
