@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T06:01:13Z",
+ "generated_at": "2026-12-03T06:05:47Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d25799295722",
+   "ts": "2026-12-03T06:05:10Z",
+   "headline": "China's services activity grows faster in November but employment falls for the first time since April, private PMI shows",
+   "detail": "A private-sector survey released on Thursday showed China's services activity expanded at a quicker pace in November. Staffing levels fell for the first time since April.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "09627527c43ad070"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3qm7gekul2u",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3qm7gekul2u"
+    }
+   ],
+   "model": "opus",
+   "run_id": "126265f25221",
+   "created_at": "2026-12-03T06:05:47Z"
+  },
+  {
+   "id": "12eb44a9e4fc",
+   "ts": "2026-12-03T04:50:15Z",
+   "headline": "Dollar climbs to a 21-month high against major currencies on bets of Fed rate rises",
+   "detail": "Reuters reports that the dollar reached a 21-month high against major peers on Thursday, as US inflation and growth fuelled expectations of Federal Reserve rate increases. US jobs data is due on Friday.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "70d6cd3c07440299"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3qhzhtffp2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3qhzhtffp2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "126265f25221",
+   "created_at": "2026-12-03T06:05:47Z"
+  },
   {
    "id": "053b7f6fd5d5",
    "ts": "2026-12-02T23:40:17Z",
@@ -4184,48 +4226,6 @@
    "model": "opus",
    "run_id": "7835bd905b96",
    "created_at": "2026-11-24T12:40:50Z"
-  },
-  {
-   "id": "0dd5f8104349",
-   "ts": "2026-11-24T12:35:09Z",
-   "headline": "Japan's draft budget guideline promises sustainable public finances and respect for BOJ independence",
-   "detail": "Japan's government set out the commitments on Tuesday in a draft guideline for next year's budget, Reuters reports. Reuters says the draft shows the government is sensitive to market nervousness about its large spending plans.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "b1b465742a2bcc58"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n32nsir5tq26",
-     "url": "https://bsky.app/profile/reuters.com/post/3n32nsir5tq26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "204fb8c3b598",
-   "created_at": "2026-11-24T12:35:41Z"
-  },
-  {
-   "id": "b7aa5e5e9779",
-   "ts": "2026-11-24T12:21:09Z",
-   "headline": "EU moves closer to letting UK cars into its Made in Europe subsidy scheme, FT reports",
-   "detail": "The Financial Times reports that the EU is nearing a deal to include UK-made cars in the bloc's Made in Europe subsidy scheme. The FT describes this as a significant diplomatic win for PM Andy Burnham.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "ced8377d48505652"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n32mzhig472z",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n32mzhig472z"
-    }
-   ],
-   "model": "opus",
-   "run_id": "66af603b0f31",
-   "created_at": "2026-11-24T12:25:44Z"
   }
  ]
 }
