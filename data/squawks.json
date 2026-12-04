@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T12:40:51Z",
+ "generated_at": "2026-12-04T12:45:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "8461b18cc7f3",
+   "ts": "2026-12-04T12:45:18Z",
+   "headline": "UK government calls India's tariffs on bulk Scotch unacceptable as Pernod Ricard alleges a breach of the UK-India trade pact",
+   "detail": "Reuters reports that, in a confidential letter, Pernod Ricard accuses India of breaching its trade agreement with the UK by refusing lower tariffs on bulk Scotch whisky and seizing shipments. The British government described the issue as unacceptable.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "0bb48f4ea15803e4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tszu5avd22",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3tszu5avd22"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ce80e8231aeb",
+   "created_at": "2026-12-04T12:45:51Z"
+  },
   {
    "id": "578c1879a4d8",
    "ts": "2026-12-04T12:40:17Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "bf4276274c2b",
    "created_at": "2026-11-25T16:25:43Z"
-  },
-  {
-   "id": "18458b1124e9",
-   "ts": "2026-11-25T14:45:17Z",
-   "headline": "Swiss regulator FINMA says UBS has strengthened its crisis readiness and its resolution strategy is executable in principle",
-   "detail": "FINMA said on Wednesday that UBS had made progress on crisis preparedness and that the regulator's preferred strategy for resolving the bank could in principle be carried out.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "f6252722fe01e683"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n35fk3siji2h",
-     "url": "https://bsky.app/profile/reuters.com/post/3n35fk3siji2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "625e23f24c54",
-   "created_at": "2026-11-25T14:45:55Z"
   }
  ]
 }
