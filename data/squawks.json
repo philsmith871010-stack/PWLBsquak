@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T11:05:43Z",
+ "generated_at": "2026-12-04T11:31:06Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "305ba3b7bab3",
+   "ts": "2026-12-04T11:30:28Z",
+   "headline": "ECB Vice President Vujcic says early AI adoption could lift eurozone productivity sharply in coming years",
+   "detail": "ECB Vice President Boris Vujcic said on Friday that adopting AI early would raise eurozone productivity sharply, while warning that it would leave the bloc at risk of being cut off from technology developed elsewhere, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "cf6c7a1e6a118d65"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3totzwhvq27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3totzwhvq27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "c62e0a9a8763",
+   "created_at": "2026-12-04T11:31:06Z"
+  },
   {
    "id": "9980d6e43f22",
    "ts": "2026-12-04T11:05:10Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "d9ee4bcc4fe6",
    "created_at": "2026-11-25T12:15:51Z"
-  },
-  {
-   "id": "d4e9c3e2a09e",
-   "ts": "2026-11-25T11:45:14Z",
-   "headline": "Resolution Foundation says OBR forecasts put 2020s income growth on course to be the weakest of any decade on record",
-   "detail": "The Resolution Foundation, citing the latest OBR forecasts, said incomes are set to be 1.4% higher in 2030 than in 2020.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "66d5285ac8bc584b"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n353i5t4wq2m",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n353i5t4wq2m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "706bcd564179",
-   "created_at": "2026-11-25T11:45:51Z"
   }
  ]
 }
