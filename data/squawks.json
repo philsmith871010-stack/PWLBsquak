@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T12:15:53Z",
+ "generated_at": "2026-12-04T12:40:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "578c1879a4d8",
+   "ts": "2026-12-04T12:40:17Z",
+   "headline": "UK construction PMI falls to its weakest level since June as the housebuilding slowdown deepens in November",
+   "detail": "A survey published on Friday showed a sharper slowdown among UK housebuilders in November dragged the wider construction sector to its weakest month since June, Reuters reports. No index figure was given in the report.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "650064af0d37039c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tsquke3a2n",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3tsquke3a2n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9b92a3819d14",
+   "created_at": "2026-12-04T12:40:51Z"
+  },
   {
    "id": "bddcfefe34ce",
    "ts": "2026-12-04T12:15:16Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "625e23f24c54",
    "created_at": "2026-11-25T14:45:55Z"
-  },
-  {
-   "id": "593c9987b110",
-   "ts": "2026-11-25T14:21:26Z",
-   "headline": "Ofgem's January price cap rise takes the typical household energy bill to £2,166 a year from 1 January",
-   "detail": "The Institute for Government says Ofgem's new cap level of £2,166 applies from 1 January. It links the rise to higher gas prices caused by the conflicts in Ukraine and Iran.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "525cfc46cdd7def0"
-   ],
-   "sources": [
-    {
-     "author": "instituteforgovernment.org.uk",
-     "uri": "at://did:plc:d656x5rt365ylfpbzpwgpl4i/app.bsky.feed.post/3n35e7hqars27",
-     "url": "https://bsky.app/profile/instituteforgovernment.org.uk/post/3n35e7hqars27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "a441582c7a6f",
-   "created_at": "2026-11-25T14:25:42Z"
   }
  ]
 }
