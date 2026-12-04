@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T18:10:51Z",
+ "generated_at": "2026-12-04T18:15:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a10a2366973b",
+   "ts": "2026-12-04T18:15:15Z",
+   "headline": "EU puts anti-subsidy duties on some Chinese tyre and lightweight thermal paper imports",
+   "detail": "The European Commission said on Friday it had imposed the duties on certain tyre and lightweight thermal paper imports from China. It said the aim was to protect European producers from what it called unfair subsidies.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "3f5c59152d38b90a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ufhu3nmr2d",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3ufhu3nmr2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8452a5d88f0a",
+   "created_at": "2026-12-04T18:15:52Z"
+  },
   {
    "id": "75187c14158e",
    "ts": "2026-12-04T18:10:17Z",
@@ -4200,27 +4221,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n36qtsqoiz2c",
      "url": "https://bsky.app/profile/reuters.com/post/3n36qtsqoiz2c"
-    }
-   ],
-   "model": "opus",
-   "run_id": "640b86aec6cd",
-   "created_at": "2026-11-26T06:01:12Z"
-  },
-  {
-   "id": "e45bcc3a1c52",
-   "ts": "2026-11-26T03:10:12Z",
-   "headline": "Taiwan says it expects to keep its existing 15% US tariff rate after Trump's new tariffs on 14 trading partners",
-   "detail": "Taiwan's government said on Thursday it was confident of keeping the tariff rate it had already agreed with the US, Reuters reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "9e1c3269d47286af"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n36p64titp2i",
-     "url": "https://bsky.app/profile/reuters.com/post/3n36p64titp2i"
     }
    ],
    "model": "opus",
