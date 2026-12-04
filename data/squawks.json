@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T13:31:06Z",
+ "generated_at": "2026-12-04T13:40:57Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "842509b0075e",
+   "ts": "2026-12-04T13:40:21Z",
+   "headline": "US State Department warns UK against extending the BBC licence fee to streaming service users",
+   "detail": "Reuters reports that the US State Department told Britain that applying the levy that funds the BBC to users of streaming services such as Netflix would discriminate against US companies.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "b6c0a9bfbb205723"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tw4buvep2n",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3tw4buvep2n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "798572f7e96b",
+   "created_at": "2026-12-04T13:40:57Z"
+  },
+  {
+   "id": "239e093d0a84",
+   "ts": "2026-12-04T13:37:34Z",
+   "headline": "US payrolls unexpectedly fall by 6,000 in November, ahead of next week's Fed meeting",
+   "detail": "The FT reports that US employers unexpectedly shed 6,000 jobs in November. The figures come before the Federal Reserve's policy meeting next week.",
+   "category": "global_rates",
+   "importance": 3,
+   "source_event_ids": [
+    "2f34a2b41fb5422d"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3tvxcebhn2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n3tvxcebhn2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "798572f7e96b",
+   "created_at": "2026-12-04T13:40:57Z"
+  },
   {
    "id": "00f50f866721",
    "ts": "2026-12-04T13:30:30Z",
@@ -4184,48 +4226,6 @@
    "model": "opus",
    "run_id": "cdf2a047289e",
    "created_at": "2026-11-25T18:40:50Z"
-  },
-  {
-   "id": "651e1541cc45",
-   "ts": "2026-11-25T17:50:17Z",
-   "headline": "US will cap its tariff on Indian imports at 17% if a trade deal is reached, USTR says",
-   "detail": "US Trade Representative Jamieson Greer said on Wednesday that tariffs on goods from India would be capped at 17% if Washington and New Delhi reach a trade deal, Reuters reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "9f9709048cae9d16"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n35puvm2vy23",
-     "url": "https://bsky.app/profile/reuters.com/post/3n35puvm2vy23"
-    }
-   ],
-   "model": "opus",
-   "run_id": "02c998edc7af",
-   "created_at": "2026-11-25T17:50:53Z"
-  },
-  {
-   "id": "7c69df4185e5",
-   "ts": "2026-11-25T17:30:31Z",
-   "headline": "US weekly jobless claims fall by more than expected",
-   "detail": "Reuters reports that new US claims for unemployment benefits fell by more than forecast last week, a sign of steady labour market conditions. No figures were given in the report.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "30cf5552007d0f69"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n35orkvsuv2v",
-     "url": "https://bsky.app/profile/reuters.com/post/3n35orkvsuv2v"
-    }
-   ],
-   "model": "opus",
-   "run_id": "1eebcad470db",
-   "created_at": "2026-11-25T17:31:02Z"
   }
  ]
 }
