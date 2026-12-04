@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T13:01:16Z",
+ "generated_at": "2026-12-04T13:05:45Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "f25975078e00",
+   "ts": "2026-12-04T13:05:12Z",
+   "headline": "Senior PBOC official says the global imbalance debate concentrates too narrowly on current account surpluses",
+   "detail": "A senior Chinese central bank official said on Friday that China's export strength reflects its industrial competitiveness and that the yuan has risen steadily, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "da8f230a4f38b0aa"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tu5gdz7z2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3tu5gdz7z2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5c2c33085267",
+   "created_at": "2026-12-04T13:05:45Z"
+  },
   {
    "id": "9f56c43bb085",
    "ts": "2026-12-04T13:00:55Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "f28df9b0c6c4",
    "created_at": "2026-11-25T17:15:57Z"
-  },
-  {
-   "id": "bc5dc709ea18",
-   "ts": "2026-11-25T16:40:17Z",
-   "headline": "US inflation rises further in October, adding to expectations of a Fed rate hike next month, Reuters reports",
-   "detail": "Reuters reports that US inflation increased again in October and is broadening out. It says this came alongside the upward revision to Q3 growth and is strengthening expectations that the Federal Reserve will raise rates next month and again in early 2027.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "a889f424e4d17993"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n35lxq62kh2g",
-     "url": "https://bsky.app/profile/reuters.com/post/3n35lxq62kh2g"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0df3232dd88a",
-   "created_at": "2026-11-25T16:41:00Z"
   }
  ]
 }
