@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T19:40:57Z",
+ "generated_at": "2026-12-04T20:45:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "2bfb2df8aea3",
+   "ts": "2026-12-04T20:45:17Z",
+   "headline": "US consumer sentiment rises for a second month in early December, though households remain unhappy about living costs",
+   "detail": "A survey published on Friday showed US consumer sentiment improved again in early December, Reuters reports. Households still reported dissatisfaction with the higher cost of living.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "11be6e796996bfa9"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3unu4oyqv2n",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3unu4oyqv2n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "98b07ff2e224",
+   "created_at": "2026-12-04T20:45:54Z"
+  },
   {
    "id": "17a08b5ed7bb",
    "ts": "2026-12-04T19:40:18Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "b55d5f06dd10",
    "created_at": "2026-11-26T06:50:56Z"
-  },
-  {
-   "id": "110c578b1051",
-   "ts": "2026-11-26T06:25:10Z",
-   "headline": "Oil rises in early Asian trade on supply worries after Houthi refinery strike claim and Hormuz mine incidents",
-   "detail": "Reuters reports crude prices rose in early Asian trading on Thursday, adding to gains from the previous session. The move followed a Houthi claim to have hit Saudi Arabia's largest oil refinery and reports that at least two ships struck Iranian mines in the Strait of Hormuz; Reuters gave no percentage move.",
-   "category": "energy",
-   "importance": 2,
-   "source_event_ids": [
-    "e80958edd7792abb"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3722qw4xv2x",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3722qw4xv2x"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c983e89da64c",
-   "created_at": "2026-11-26T06:25:45Z"
   }
  ]
 }
