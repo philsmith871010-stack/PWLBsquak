@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T10:05:43Z",
+ "generated_at": "2026-12-04T10:15:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "c8328e395502",
+   "ts": "2026-12-04T10:12:50Z",
+   "headline": "OECD gives the UK the biggest growth upgrade in the G7 and now expects 1.6% GDP growth this year",
+   "detail": "The OECD's latest forecasts raise its UK growth projection by more than for any other G7 economy and put 2026 GDP growth at 1.6% despite the Iran war, the FT reports.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "e65ab71e32054098"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3tkj77cy52d",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n3tkj77cy52d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "63d31d121003",
+   "created_at": "2026-12-04T10:15:52Z"
+  },
   {
    "id": "92e4686fd249",
    "ts": "2026-12-04T10:02:51Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "c7b69cf20ead",
    "created_at": "2026-11-25T10:05:46Z"
-  },
-  {
-   "id": "d03008ef5385",
-   "ts": "2026-11-25T07:50:16Z",
-   "headline": "Bank Indonesia's budget plan assumes its benchmark rate stays at 6% through 2027, governor says",
-   "detail": "Bank Indonesia's governor told parliament on Wednesday that the central bank's 2027 budget proposal assumes the benchmark rate will be 6% next year, which is where it is now, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "005cd88f25088d5e"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n34odymjcd2x",
-     "url": "https://bsky.app/profile/reuters.com/post/3n34odymjcd2x"
-    }
-   ],
-   "model": "opus",
-   "run_id": "1cf7ea3d0c4a",
-   "created_at": "2026-11-25T07:50:48Z"
   }
  ]
 }
