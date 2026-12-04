@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T20:45:54Z",
+ "generated_at": "2026-12-04T20:50:56Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a7593210d684",
+   "ts": "2026-12-04T20:50:16Z",
+   "headline": "BoE presses lenders to adopt post-quantum cryptography as soon as possible, sources tell Reuters",
+   "detail": "According to two people briefed on the discussion, the Bank of England is pushing banks to speed up their move to post-quantum cryptography. Reuters reports this brings forward earlier demands that had given lenders years to adapt.",
+   "category": "boe",
+   "importance": 1,
+   "source_event_ids": [
+    "30fea5a26f329dd6"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3uo4zpszs2t",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3uo4zpszs2t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "411f42d360db",
+   "created_at": "2026-12-04T20:50:56Z"
+  },
   {
    "id": "2bfb2df8aea3",
    "ts": "2026-12-04T20:45:17Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "d7900dbcad3b",
    "created_at": "2026-11-26T07:15:56Z"
-  },
-  {
-   "id": "ed10268db334",
-   "ts": "2026-11-26T06:50:11Z",
-   "headline": "South Korea plans further talks with the US to protect its interests after new US tariffs",
-   "detail": "South Korea said on Thursday that its manufacturing sector is an integral part of US supply chains and that it will hold more talks with Washington, Reuters reports. The US announced the new tariffs under a probe into unfair trade practices.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "f8029e1df4640a86"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n373hi6t2z23",
-     "url": "https://bsky.app/profile/reuters.com/post/3n373hi6t2z23"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b55d5f06dd10",
-   "created_at": "2026-11-26T06:50:56Z"
   }
  ]
 }
