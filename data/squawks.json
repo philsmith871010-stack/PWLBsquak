@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T17:05:44Z",
+ "generated_at": "2026-12-04T17:35:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "062bdd0efe21",
+   "ts": "2026-12-04T17:31:24Z",
+   "headline": "Russia summons UK and French envoys over an alleged Macron-Burnham call and threatens retaliation",
+   "detail": "The FT reports that Moscow summoned the British and French envoys over what it says is a fake text of the two leaders discussing seizing Russian territory, which has circulated on social media and in Russian state media. Moscow has threatened retaliatory action.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "4f085b15d251c8a8"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3uczgcdlh2b",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n3uczgcdlh2b"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e88d8c3c70e7",
+   "created_at": "2026-12-04T17:35:52Z"
+  },
   {
    "id": "ecb5792d2d4f",
    "ts": "2026-12-04T17:02:05Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "d83e2c197a71",
    "created_at": "2026-11-25T21:35:49Z"
-  },
-  {
-   "id": "3cb7297d5676",
-   "ts": "2026-11-25T21:15:16Z",
-   "headline": "Investors move into safe havens as Trump's latest tariffs add to a sell-off in AI stocks, Reuters reports",
-   "detail": "Reuters reports a sharp rise in market volatility, with investors moving into safe-haven assets as risks from President Trump's latest tariffs add to the rout in AI-related stocks. The report gives no figures for the moves.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "100ed9110a66e5ed"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n363dgyeo32g",
-     "url": "https://bsky.app/profile/reuters.com/post/3n363dgyeo32g"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e8bbf34136ec",
-   "created_at": "2026-11-25T21:15:52Z"
   }
  ]
 }
