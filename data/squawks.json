@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T11:31:06Z",
+ "generated_at": "2026-12-04T11:40:59Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d480814bd355",
+   "ts": "2026-12-04T11:40:14Z",
+   "headline": "RBI Governor Malhotra sees no system-wide stress in India's gold loan market and calls for restraint on pledged-gold auctions",
+   "detail": "Reserve Bank of India Governor Sanjay Malhotra said on Friday that any strain in the gold loan market is limited to pockets. He said lenders should auction pledged gold only as a last resort, Reuters reported.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "987c935fcbb645e1"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tpfirtgg2n",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3tpfirtgg2n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e0cc2bb3895c",
+   "created_at": "2026-12-04T11:40:59Z"
+  },
   {
    "id": "305ba3b7bab3",
    "ts": "2026-12-04T11:30:28Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "0420de8c13d0",
    "created_at": "2026-11-25T14:05:44Z"
-  },
-  {
-   "id": "593d1c185009",
-   "ts": "2026-11-25T12:14:06Z",
-   "headline": "Germany's Merz warns that Russia is escalating its conflict in Europe and in space",
-   "detail": "The German chancellor issued the warning while trying to keep up public support for Ukraine among an increasingly sceptical German population, the FT reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "1c48a2ccc55088c7"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3553rh7s622",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n3553rh7s622"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d9ee4bcc4fe6",
-   "created_at": "2026-11-25T12:15:51Z"
   }
  ]
 }
