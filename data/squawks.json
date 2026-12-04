@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T13:05:45Z",
+ "generated_at": "2026-12-04T13:31:06Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "00f50f866721",
+   "ts": "2026-12-04T13:30:30Z",
+   "headline": "OECD raises its global growth forecasts, saying the world economy has coped with this year's energy shock better than expected",
+   "detail": "In its outlook published on Friday, the OECD said the global economy had been more resilient than expected despite higher oil and gas prices and continuing geopolitical tensions, Reuters reports. The post did not give the revised figures.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "7e5af676dc0a6a81"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tvknoib226",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3tvknoib226"
+    }
+   ],
+   "model": "opus",
+   "run_id": "22234638abf5",
+   "created_at": "2026-12-04T13:31:06Z"
+  },
   {
    "id": "f25975078e00",
    "ts": "2026-12-04T13:05:12Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "1eebcad470db",
    "created_at": "2026-11-25T17:31:02Z"
-  },
-  {
-   "id": "22ae28ee7ca0",
-   "ts": "2026-11-25T17:15:13Z",
-   "headline": "US proposes new tariffs on imports from Brazil, including a 10% duty on finished aircraft",
-   "detail": "Reuters reports that the US proposed the tariffs on Wednesday. Washington says Brasilia has not corrected what it calls unreasonable acts, policies and practices.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "a6d7461c4bac494d"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n35nw7deyo2e",
-     "url": "https://bsky.app/profile/reuters.com/post/3n35nw7deyo2e"
-    }
-   ],
-   "model": "opus",
-   "run_id": "f28df9b0c6c4",
-   "created_at": "2026-11-25T17:15:57Z"
   }
  ]
 }
