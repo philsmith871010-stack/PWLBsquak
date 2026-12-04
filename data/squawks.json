@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T17:45:52Z",
+ "generated_at": "2026-12-04T18:10:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "75187c14158e",
+   "ts": "2026-12-04T18:10:17Z",
+   "headline": "Fed still expected to raise rates next week despite November jobs fall, with two more hikes seen in 2027, Reuters reports",
+   "detail": "A Reuters report says the unexpected fall in US payrolls in November is not expected to stop Fed policymakers raising rates at next week's meeting. The report adds that the jobs data raise some doubt over how far the Fed will go with hikes next year, when two increases are expected.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "be0a7b7d870ee837"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3uf6xa7bx2d",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3uf6xa7bx2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8acb54c5dd2c",
+   "created_at": "2026-12-04T18:10:51Z"
+  },
   {
    "id": "4dfdfbba5ccc",
    "ts": "2026-12-04T17:45:16Z",
@@ -4200,27 +4221,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n36p64titp2i",
      "url": "https://bsky.app/profile/reuters.com/post/3n36p64titp2i"
-    }
-   ],
-   "model": "opus",
-   "run_id": "640b86aec6cd",
-   "created_at": "2026-11-26T06:01:12Z"
-  },
-  {
-   "id": "62404bba72ac",
-   "ts": "2026-11-26T02:07:54Z",
-   "headline": "Bank of Korea raises its benchmark rate to 3.25%, its third quarter-point hike this year",
-   "detail": "The FT reports that the Bank of Korea raised rates amid a boom in AI chips. This is the third quarter-point increase this year.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "aeb8b9654472b7a2"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n36loq5on52j",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n36loq5on52j"
     }
    ],
    "model": "opus",
