@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T12:45:51Z",
+ "generated_at": "2026-12-04T13:01:16Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "9f56c43bb085",
+   "ts": "2026-12-04T13:00:55Z",
+   "headline": "BoE survey shows firms still expect to raise pay by about 3.4% over the next 12 months",
+   "detail": "The Bank of England said on Friday that businesses surveyed between September and November expect pay rises of around 3.4% over the coming year. The figure is unchanged from its previous monthly survey.",
+   "category": "boe",
+   "importance": 2,
+   "source_event_ids": [
+    "90175357871d6a91"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ttvrc3i32b",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3ttvrc3i32b"
+    }
+   ],
+   "model": "opus",
+   "run_id": "253527c645ab",
+   "created_at": "2026-12-04T13:01:16Z"
+  },
   {
    "id": "8461b18cc7f3",
    "ts": "2026-12-04T12:45:18Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "0df3232dd88a",
    "created_at": "2026-11-25T16:41:00Z"
-  },
-  {
-   "id": "9d7b65d8ffd6",
-   "ts": "2026-11-25T16:21:18Z",
-   "headline": "US Q3 GDP growth is revised up to an annualised 4.3% from an initial 3.4%",
-   "detail": "The Bureau of Economic Analysis published the revised third-quarter figure. The FT reports that the upgrade keeps a December Fed rate rise in play.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "00c8c9a05e48dedb"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n35kvrx25y2i",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n35kvrx25y2i"
-    }
-   ],
-   "model": "opus",
-   "run_id": "bf4276274c2b",
-   "created_at": "2026-11-25T16:25:43Z"
   }
  ]
 }
