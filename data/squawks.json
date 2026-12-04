@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T15:15:51Z",
+ "generated_at": "2026-12-04T16:45:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d902ea27fb9c",
+   "ts": "2026-12-04T16:45:21Z",
+   "headline": "US money market fund inflows reach a 6-1/2-year high as investors price in Fed rate hikes",
+   "detail": "Reuters reports a surge in inflows to US money market funds in the week to 2 December. It says investors were weighing the chance of higher Federal Reserve rates and fresh volatility in AI-related technology stocks.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "493cacbf01aa51ca"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3uah3cv6u2b",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3uah3cv6u2b"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0ce053f236e3",
+   "created_at": "2026-12-04T16:45:54Z"
+  },
   {
    "id": "2e54f8bfc48b",
    "ts": "2026-12-04T15:15:21Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "799e73d31f65",
    "created_at": "2026-11-25T21:10:50Z"
-  },
-  {
-   "id": "b4e83c2e46af",
-   "ts": "2026-11-25T20:45:18Z",
-   "headline": "BoE's Bailey says UK inflation may peak lower than forecast if energy prices stay at current levels",
-   "detail": "Bank of England Governor Andrew Bailey said on Wednesday that UK inflation may not rise as high as the Bank forecast earlier this month if international energy prices settle at current levels after recent falls, Reuters reports.",
-   "category": "boe",
-   "importance": 2,
-   "source_event_ids": [
-    "b740a4cb482dc270"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n35znufidu2j",
-     "url": "https://bsky.app/profile/reuters.com/post/3n35znufidu2j"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b088d026d130",
-   "created_at": "2026-11-25T20:45:57Z"
   }
  ]
 }
