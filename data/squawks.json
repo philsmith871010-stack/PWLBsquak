@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T17:35:52Z",
+ "generated_at": "2026-12-04T17:45:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4dfdfbba5ccc",
+   "ts": "2026-12-04T17:45:16Z",
+   "headline": "Canada adds 23,900 jobs in November, its first gain since July, and unemployment falls to 6.4%",
+   "detail": "Statistics released on Friday show Canada's economy added a net 23,900 jobs in November after three months of losses. The unemployment rate fell to 6.4%.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "be6350fe8e1a2265"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3udsa7jpu2b",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3udsa7jpu2b"
+    }
+   ],
+   "model": "opus",
+   "run_id": "278abeba25b2",
+   "created_at": "2026-12-04T17:45:52Z"
+  },
+  {
+   "id": "521697146913",
+   "ts": "2026-12-04T17:44:43Z",
+   "headline": "White House adviser Hassett says he is intrigued by the idea that Fed rate cuts could lower inflation",
+   "detail": "National Economic Council Director Kevin Hassett pointed to an unorthodox argument that lower short-term interest rates could dampen inflation, Bloomberg reports. His remarks come ahead of the Fed's meeting next week.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "09749ca7d0a86c22"
+   ],
+   "sources": [
+    {
+     "author": "iankmsmith.ft.com",
+     "uri": "at://did:plc:xbzge44ocelaiqhwia6sns3l/app.bsky.feed.post/3n3udrahpx22m",
+     "url": "https://bsky.app/profile/iankmsmith.ft.com/post/3n3udrahpx22m"
+    }
+   ],
+   "model": "opus",
+   "run_id": "278abeba25b2",
+   "created_at": "2026-12-04T17:45:52Z"
+  },
   {
    "id": "062bdd0efe21",
    "ts": "2026-12-04T17:31:24Z",
@@ -4184,48 +4226,6 @@
    "model": "opus",
    "run_id": "640b86aec6cd",
    "created_at": "2026-11-26T06:01:12Z"
-  },
-  {
-   "id": "7a3d68d2ce53",
-   "ts": "2026-11-25T23:25:10Z",
-   "headline": "Fed Beige Book shows US growth continuing at a slight to moderate pace, with inflation still sticky",
-   "detail": "The Federal Reserve survey published on Wednesday found growth across most of the US, sticky inflation and rising employment in recent weeks, Reuters reports. It comes two weeks before Fed policymakers decide whether to raise rates.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "7ce786b014b346a3"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n36clpmbly2m",
-     "url": "https://bsky.app/profile/reuters.com/post/3n36clpmbly2m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "640b86aec6cd",
-   "created_at": "2026-11-26T06:01:12Z"
-  },
-  {
-   "id": "0f8170cf75f9",
-   "ts": "2026-11-25T21:35:12Z",
-   "headline": "India denies having structural excess capacity in any sector after the US tariff determination, still seeks an early trade deal",
-   "detail": "India's government responded on Wednesday after the US announced a new round of tariffs on 14 major trading partners. It said it remains committed to concluding a trade deal with the US soon, Reuters reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "e68e6de7242b6a0e"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n364h3zhiy2i",
-     "url": "https://bsky.app/profile/reuters.com/post/3n364h3zhiy2i"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d83e2c197a71",
-   "created_at": "2026-11-25T21:35:49Z"
   }
  ]
 }
