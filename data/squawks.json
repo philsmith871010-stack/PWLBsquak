@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T19:31:11Z",
+ "generated_at": "2026-12-04T19:40:57Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "17a08b5ed7bb",
+   "ts": "2026-12-04T19:40:18Z",
+   "headline": "Reuters poll finds economists expect the Bank of Canada to raise rates by 25bp to 2.75% on 9 December",
+   "detail": "Economists in a Reuters poll expect the Bank of Canada's 9 December increase to be its second hike in a row. They also expect at least one more rise by mid-2027 to tackle inflation that is above target.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "821515665a4936db"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3uk7whbh426",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3uk7whbh426"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e581e551726c",
+   "created_at": "2026-12-04T19:40:57Z"
+  },
   {
    "id": "4a13cf75645f",
    "ts": "2026-12-04T19:30:36Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "c983e89da64c",
    "created_at": "2026-11-26T06:25:45Z"
-  },
-  {
-   "id": "557667b53304",
-   "ts": "2026-11-26T05:20:14Z",
-   "headline": "BoJ board member Tamura says the bank may need to speed up rate hikes if inflation overshoots",
-   "detail": "Bank of Japan board member Naoki Tamura said on Thursday that the bank must respond quickly to signs of an inflation overshoot, including by raising rates faster. Reuters reports that his comments keep a possible December rate rise in play.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "6ed066061b456bde"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n36wgms7e22e",
-     "url": "https://bsky.app/profile/reuters.com/post/3n36wgms7e22e"
-    }
-   ],
-   "model": "opus",
-   "run_id": "363e56e0995d",
-   "created_at": "2026-11-26T06:05:41Z"
   }
  ]
 }
