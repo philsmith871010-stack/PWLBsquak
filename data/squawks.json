@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T06:05:43Z",
+ "generated_at": "2026-12-04T08:51:04Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "834d7025cb5f",
+   "ts": "2026-12-04T08:50:12Z",
+   "headline": "BoJ sees inflation risks rising next year but no wage-price spiral, sources say",
+   "detail": "People familiar with the Bank of Japan's thinking told Reuters it expects price pressures to grow next year because of high producer costs, renewed food inflation, a weak yen and large government spending. They said these risks could lead to more rate hikes than markets are pricing.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "2d60eed06c16b91a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tfvhqkp72u",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3tfvhqkp72u"
+    }
+   ],
+   "model": "opus",
+   "run_id": "745867813555",
+   "created_at": "2026-12-04T08:51:04Z"
+  },
   {
    "id": "8b4bcbe95af4",
    "ts": "2026-12-04T06:00:33Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "5c4949f46f5b",
    "created_at": "2026-11-25T07:31:03Z"
-  },
-  {
-   "id": "8b6463a5083a",
-   "ts": "2026-11-25T06:45:10Z",
-   "headline": "NAO says MoD's £298bn Defence Investment Plan underpins the Strategic Defence Review but cost pressures persist",
-   "detail": "The National Audit Office said the Ministry of Defence's £298bn Defence Investment Plan lays the groundwork for delivering the Strategic Defence Review, though cost pressures remain. It called for close monitoring and transparency as the plan is carried out.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "63bdcbfcc9bec605"
-   ],
-   "sources": [
-    {
-     "author": "nao.org.uk",
-     "uri": "at://did:plc:zl6coddye75giblpxli7r7zr/app.bsky.feed.post/3n34kpo5yck2v",
-     "url": "https://bsky.app/profile/nao.org.uk/post/3n34kpo5yck2v"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0039f1da593f",
-   "created_at": "2026-11-25T06:45:51Z"
   }
  ]
 }
