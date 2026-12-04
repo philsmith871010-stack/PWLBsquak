@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T10:45:51Z",
+ "generated_at": "2026-12-04T10:50:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "73582cf72685",
+   "ts": "2026-12-04T10:50:14Z",
+   "headline": "Ofgem approves 16 long-duration renewable power storage projects",
+   "detail": "The UK energy regulator Ofgem gave approval on Friday to 16 projects that will store renewable electricity for release when it is needed. Reuters reports the projects are intended to reduce Britain's reliance on imported fossil fuels and strengthen energy security.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "d3905bd13f540870"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tmm3dict2n",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3tmm3dict2n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "74145e9ca664",
+   "created_at": "2026-12-04T10:50:54Z"
+  },
   {
    "id": "ecde6ea42d30",
    "ts": "2026-12-04T10:45:14Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "6f6d1cbfae3b",
    "created_at": "2026-11-25T11:35:39Z"
-  },
-  {
-   "id": "55f790cccb47",
-   "ts": "2026-11-25T11:05:10Z",
-   "headline": "Iran's first vice president says Tehran can withstand a US naval blockade and is moving to curb price rises",
-   "detail": "Iran's first vice president said Tehran was not worried about a US naval blockade because cargo through other borders had risen significantly, Reuters reports. He said the government is seeking to limit price increases.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "9f1f1072446ae3ba"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n34zaiop3w23",
-     "url": "https://bsky.app/profile/reuters.com/post/3n34zaiop3w23"
-    }
-   ],
-   "model": "opus",
-   "run_id": "acf4b428340c",
-   "created_at": "2026-11-25T11:05:44Z"
   }
  ]
 }
