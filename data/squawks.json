@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T10:50:54Z",
+ "generated_at": "2026-12-04T11:05:43Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "9980d6e43f22",
+   "ts": "2026-12-04T11:05:10Z",
+   "headline": "RBI Governor Malhotra repeats the aim of keeping India's overnight call money rate in line with the policy rate",
+   "detail": "Reserve Bank of India Governor Sanjay Malhotra said on Friday that the central bank will aim to keep the weighted average overnight interbank call money rate as close as possible to its key policy rate.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "440c817db2d90add"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tngspnnc2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3tngspnnc2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4f9729b27b0d",
+   "created_at": "2026-12-04T11:05:43Z"
+  },
   {
    "id": "73582cf72685",
    "ts": "2026-12-04T10:50:14Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "706bcd564179",
    "created_at": "2026-11-25T11:45:51Z"
-  },
-  {
-   "id": "bae62c800a86",
-   "ts": "2026-11-25T11:35:10Z",
-   "headline": "German GDP growth for Q3 is revised down to 0.1% from a preliminary 0.2%",
-   "detail": "Germany's statistics office said on Wednesday that the economy grew 0.1% quarter on quarter in the third quarter of 2026. The preliminary estimate had shown 0.2%.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "710247be1e5abf05"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n352w5wpws2h",
-     "url": "https://bsky.app/profile/reuters.com/post/3n352w5wpws2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6f6d1cbfae3b",
-   "created_at": "2026-11-25T11:35:39Z"
   }
  ]
 }
