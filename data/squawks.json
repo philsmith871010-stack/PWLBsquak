@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T13:40:57Z",
+ "generated_at": "2026-12-04T15:10:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "602b0ff7c20c",
+   "ts": "2026-12-04T15:10:15Z",
+   "headline": "ECB blog argues Europe must shift resources heavily to protect its AI champions from state-backed Chinese competition",
+   "detail": "A blog post published by the European Central Bank on Friday says Europe needs a large reallocation of resources to defend its few global leaders in AI against state-backed rivals from China, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "664e447c8f4a811b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3u352agc422",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3u352agc422"
+    }
+   ],
+   "model": "opus",
+   "run_id": "429f359cd4c2",
+   "created_at": "2026-12-04T15:10:49Z"
+  },
   {
    "id": "842509b0075e",
    "ts": "2026-12-04T13:40:21Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "ba7f9e372d2a",
    "created_at": "2026-11-25T19:01:17Z"
-  },
-  {
-   "id": "b45636f8d8f0",
-   "ts": "2026-11-25T18:40:20Z",
-   "headline": "RBI bulletin says India's food inflation pressures remain broad-based and shows it was a net dollar buyer in September",
-   "detail": "The Reserve Bank of India's monthly bulletin, reported by Reuters, comes days before its policy review. Reuters says the central bank is widely expected to raise rates for a second meeting in a row.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "85bd6af81c9cb3b3"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n35soffggw2g",
-     "url": "https://bsky.app/profile/reuters.com/post/3n35soffggw2g"
-    }
-   ],
-   "model": "opus",
-   "run_id": "cdf2a047289e",
-   "created_at": "2026-11-25T18:40:50Z"
   }
  ]
 }
