@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T11:40:59Z",
+ "generated_at": "2026-12-04T12:05:48Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a1d3cbd6f143",
+   "ts": "2026-12-04T12:05:09Z",
+   "headline": "Ofgem weighs barring Scottish wind farms from selling into the wholesale market when the grid is expected to be congested",
+   "detail": "An Ofgem director general told Bloomberg News on Friday that the regulator is considering rules to stop Scottish wind farms selling power into the wholesale market when the grid is expected to be too congested to carry it, Reuters reports.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "dd37647e549e932c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tqs2lgif22",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3tqs2lgif22"
+    }
+   ],
+   "model": "opus",
+   "run_id": "3eadd9772f8b",
+   "created_at": "2026-12-04T12:05:48Z"
+  },
   {
    "id": "d480814bd355",
    "ts": "2026-12-04T11:40:14Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "0e59786f8250",
    "created_at": "2026-11-25T14:15:59Z"
-  },
-  {
-   "id": "2975fa3b6c76",
-   "ts": "2026-11-25T14:05:08Z",
-   "headline": "US proposes higher tariffs on China, India and other major trading partners, with the steepest rates on China",
-   "detail": "Reuters reports that Washington has proposed raising duties on several major trading partners. The highest rates would apply to China, which the US blames most for flooding world markets with cheap exports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "9eb3f1571a8e6259"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n35dcd53k52m",
-     "url": "https://bsky.app/profile/reuters.com/post/3n35dcd53k52m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0420de8c13d0",
-   "created_at": "2026-11-25T14:05:44Z"
   }
  ]
 }
