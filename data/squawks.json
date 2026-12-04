@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T18:15:52Z",
+ "generated_at": "2026-12-04T19:31:11Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4a13cf75645f",
+   "ts": "2026-12-04T19:30:36Z",
+   "headline": "Iran's President Pezeshkian says Tehran is ready for dialogue with the US and wants a peaceful end to the conflict",
+   "detail": "Iranian President Masoud Pezeshkian said on Friday that Iran is open to talks with the United States and insists on a peaceful resolution of the conflict, while stressing its right to self-defence, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "149096d45951f450"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ujolj54k2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n3ujolj54k2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "2cf86de0653e",
+   "created_at": "2026-12-04T19:31:11Z"
+  },
   {
    "id": "a10a2366973b",
    "ts": "2026-12-04T18:15:15Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "363e56e0995d",
    "created_at": "2026-11-26T06:05:41Z"
-  },
-  {
-   "id": "94c03742d095",
-   "ts": "2026-11-26T03:40:13Z",
-   "headline": "Vietnam says it is working with the US to finish a trade deal as soon as possible after the new US tariffs",
-   "detail": "Vietnam's trade ministry made the statement hours after the Trump administration announced new tariffs on 14 trading partners over excess factory capacity, Reuters reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "e7f872061d53a0c7"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n36qtsqoiz2c",
-     "url": "https://bsky.app/profile/reuters.com/post/3n36qtsqoiz2c"
-    }
-   ],
-   "model": "opus",
-   "run_id": "640b86aec6cd",
-   "created_at": "2026-11-26T06:01:12Z"
   }
  ]
 }
