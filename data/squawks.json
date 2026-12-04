@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T09:05:44Z",
+ "generated_at": "2026-12-04T10:05:43Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "92e4686fd249",
+   "ts": "2026-12-04T10:02:51Z",
+   "headline": "OECD warns an AI-driven market crash and the Middle East war threaten the world economy",
+   "detail": "The OECD says energy price shocks from the Iran war and a possible stock market crash could reduce global growth, the Guardian reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "214d1fd5ef3445bd"
+   ],
+   "sources": [
+    {
+     "author": "rjpartington.bsky.social",
+     "uri": "at://did:plc:7gxgy7wfvg4tdsspy32rcvvw/app.bsky.feed.post/3n3tjxeasrs2a",
+     "url": "https://bsky.app/profile/rjpartington.bsky.social/post/3n3tjxeasrs2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e6b0c400a708",
+   "created_at": "2026-12-04T10:05:43Z"
+  },
   {
    "id": "36803e23626b",
    "ts": "2026-12-04T09:05:13Z",
@@ -4205,27 +4226,6 @@
    "model": "opus",
    "run_id": "1cf7ea3d0c4a",
    "created_at": "2026-11-25T07:50:48Z"
-  },
-  {
-   "id": "d86bebaa2300",
-   "ts": "2026-11-25T07:33:50Z",
-   "headline": "Resolution Foundation says January's 26% price cap rise puts typical bills £50 above the peak of the last energy crisis",
-   "detail": "The Resolution Foundation said Ofgem's confirmed 26% rise in the energy price cap from January will leave typical family bills £50 higher than at the peak of the previous energy crisis. It added that the government's £100 support payment will miss one in eight of England's poorest families.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "b1b710c25d567620"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n34ngme74v2f",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n34ngme74v2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "23c53d1cd908",
-   "created_at": "2026-11-25T07:35:46Z"
   }
  ]
 }
