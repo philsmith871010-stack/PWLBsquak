@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T21:15:56Z",
+ "generated_at": "2026-12-07T21:35:43Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "c242feaa56e0",
+   "ts": "2026-12-07T21:31:14Z",
+   "headline": "UK calls on India to settle the Scotch whisky tariff dispute without delay",
+   "detail": "The UK has demanded that India immediately resolve the dispute over its tariffs on bulk Scotch, the FT reports. The issue is expected to come up in talks this week between Chancellor John Healey and his Indian counterpart.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "2e6f0150925759fa"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n44bt2q7s72u",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n44bt2q7s72u"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a25f9d397a2a",
+   "created_at": "2026-12-07T21:35:43Z"
+  },
   {
    "id": "75d4e198a113",
    "ts": "2026-12-07T21:15:15Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "f9c7cc40488c",
    "created_at": "2026-11-27T06:01:19Z"
-  },
-  {
-   "id": "4c1ac2d30f63",
-   "ts": "2026-11-26T20:15:13Z",
-   "headline": "Saudi Energy Ministry says aerial strike on Aramco's Jazan refinery halts some operations and kills a worker",
-   "detail": "Saudi Arabia's Energy Ministry said a hostile aerial projectile hit Saudi Aramco's Jazan refinery on Thursday, temporarily halting some operations, killing one worker and wounding several others, Reuters reports. The Houthis had earlier said they struck a Saudi oil refinery.",
-   "category": "energy",
-   "importance": 2,
-   "source_event_ids": [
-    "13da2daacbbbfebf"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3aigygu3e2e",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3aigygu3e2e"
-    }
-   ],
-   "model": "opus",
-   "run_id": "a37ba3e61a19",
-   "created_at": "2026-11-26T20:15:55Z"
   }
  ]
 }
