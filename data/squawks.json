@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T06:31:02Z",
+ "generated_at": "2026-12-07T06:45:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "b0fe6031e805",
+   "ts": "2026-12-07T06:45:14Z",
+   "headline": "China's Politburo commits to a more proactive fiscal policy in 2027 to support the economy",
+   "detail": "The Politburo met on Monday with President Xi Jinping chairing talks on next year's economic work, and pledged a more proactive and effective fiscal policy in 2027 to stabilise growth, Xinhua reported via Reuters.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "798d993a659aa839"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n42qcqynf727",
+     "url": "https://bsky.app/profile/reuters.com/post/3n42qcqynf727"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b74385981f1c",
+   "created_at": "2026-12-07T06:45:49Z"
+  },
   {
    "id": "60d169f8790e",
    "ts": "2026-12-07T05:26:32Z",
@@ -4211,27 +4232,6 @@
    "model": "opus",
    "run_id": "e383c97469b2",
    "created_at": "2026-11-26T12:31:05Z"
-  },
-  {
-   "id": "3177fa0b6fd6",
-   "ts": "2026-11-26T12:10:14Z",
-   "headline": "Rwanda's central bank raises its benchmark rate by 75bp to 9.5%, its fourth hike this year",
-   "detail": "Reuters reports that the National Bank of Rwanda raised its benchmark lending rate on Thursday, with inflation well above its target.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "158a0947893e2e62"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n37ndrjcrx2k",
-     "url": "https://bsky.app/profile/reuters.com/post/3n37ndrjcrx2k"
-    }
-   ],
-   "model": "opus",
-   "run_id": "095f5771b12f",
-   "created_at": "2026-11-26T12:10:48Z"
   }
  ]
 }
