@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T15:11:00Z",
+ "generated_at": "2026-12-07T16:20:58Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "72304d042501",
+   "ts": "2026-12-07T16:18:49Z",
+   "headline": "UK PM Burnham promises Ukraine new missiles as Zelenskyy visits",
+   "detail": "The Financial Times reports that Burnham pledged new missiles to Ukraine during a visit by President Zelenskyy. The pledge comes as supplies of US-made Patriot missiles run low and Russia steps up its bombardment of Kyiv and other cities.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "292721833613e171"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n43qefr7qf2b",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n43qefr7qf2b"
+    }
+   ],
+   "model": "opus",
+   "run_id": "610fb59715a1",
+   "created_at": "2026-12-07T16:20:58Z"
+  },
   {
    "id": "24962e94cab3",
    "ts": "2026-12-07T15:10:18Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "61ff5e46d290",
    "created_at": "2026-11-26T16:35:50Z"
-  },
-  {
-   "id": "0a31900f99de",
-   "ts": "2026-11-26T16:25:10Z",
-   "headline": "ECB accounts show broad support for a rate hike in October, with policymakers delaying to gather more evidence on inflation",
-   "detail": "Accounts of the ECB's 28-29 October meeting, published on Thursday, show policymakers leaned towards raising rates but chose to wait for more evidence on inflation risks, Reuters reports.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "209a0a030acfe585"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3a3lmrlcw23",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3a3lmrlcw23"
-    }
-   ],
-   "model": "opus",
-   "run_id": "f9fddebf7878",
-   "created_at": "2026-11-26T16:25:44Z"
   }
  ]
 }
