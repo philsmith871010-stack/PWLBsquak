@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T22:10:52Z",
+ "generated_at": "2026-12-07T22:45:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ad30bf148467",
+   "ts": "2026-12-07T22:45:15Z",
+   "headline": "US VP Vance says the US is not in major combat operations with Iran after an F-16 is downed near the Strait of Hormuz",
+   "detail": "US Vice President JD Vance said on Monday that Friday's loss of a US Air Force F-16 near the Strait of Hormuz showed activity in the region was accelerating, but that the US was not at a stage of major combat operations, Reuters reports. No market reaction was reported.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "508c6ef4b5c107d9"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n44fxfxeso2n",
+     "url": "https://bsky.app/profile/reuters.com/post/3n44fxfxeso2n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "dbb6b1766470",
+   "created_at": "2026-12-07T22:45:54Z"
+  },
   {
    "id": "779c10f34206",
    "ts": "2026-12-07T22:09:29Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "d1837bc7b86e",
    "created_at": "2026-11-27T06:10:53Z"
-  },
-  {
-   "id": "3c770a79404e",
-   "ts": "2026-11-27T05:20:17Z",
-   "headline": "Iran's foreign minister tells South Korea that foreign military forces in the Gulf would raise tensions",
-   "detail": "Iran's foreign minister told his South Korean counterpart that a foreign military presence in the Gulf would increase tensions rather than support peace, Reuters reports. Seoul is preparing to extend a navy unit's operating area to waters south of the Gulf of Oman.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "76c5b9a449cf9a49"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3bgvntkp42b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3bgvntkp42b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ceabd4c35760",
-   "created_at": "2026-11-27T06:05:51Z"
   }
  ]
 }
