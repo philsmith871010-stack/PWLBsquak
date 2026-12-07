@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T22:01:21Z",
+ "generated_at": "2026-12-07T22:10:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "779c10f34206",
+   "ts": "2026-12-07T22:09:29Z",
+   "headline": "Conservatives pledge to cut stamp duty on share purchases and overhaul Isas",
+   "detail": "The FT reports that Conservative leader Kemi Badenoch and shadow chancellor Andrew Griffith have set out the pledges as they try to regain support in the City of London.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "9749c845cb02bead"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n44dxhebnq2r",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n44dxhebnq2r"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a718da454180",
+   "created_at": "2026-12-07T22:10:52Z"
+  },
   {
    "id": "25f367ee8669",
    "ts": "2026-12-07T22:00:53Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "ceabd4c35760",
    "created_at": "2026-11-27T06:05:51Z"
-  },
-  {
-   "id": "111d8d6f8bad",
-   "ts": "2026-11-27T00:35:10Z",
-   "headline": "Tokyo core inflation rises at its fastest pace in 16 months in November",
-   "detail": "Reuters reports that annual core inflation in Japan's capital picked up in November to its quickest rate in 16 months. The report says this strengthens the case for a Bank of Japan rate hike as early as next month.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "9a59d1f7e41d8dbc"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3awxsufh52w",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3awxsufh52w"
-    }
-   ],
-   "model": "opus",
-   "run_id": "f9c7cc40488c",
-   "created_at": "2026-11-27T06:01:19Z"
   }
  ]
 }
