@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T19:45:59Z",
+ "generated_at": "2026-12-07T20:40:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d8732a4bfa40",
+   "ts": "2026-12-07T20:40:20Z",
+   "headline": "NY Fed survey shows US near-term inflation expectations easing in November as households stay anxious about finances",
+   "detail": "The Federal Reserve Bank of New York's consumer survey, released on Monday, showed near-term inflation expectations falling back in November towards levels seen before the Middle East war disruptions pushed them higher. Households continued to report concern about their finances, access to credit and the job market.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "85c117bc6672435a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n446xzib632m",
+     "url": "https://bsky.app/profile/reuters.com/post/3n446xzib632m"
+    }
+   ],
+   "model": "opus",
+   "run_id": "7023f0fafed6",
+   "created_at": "2026-12-07T20:40:50Z"
+  },
   {
    "id": "f284b4fd28d1",
    "ts": "2026-12-07T19:45:16Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "58f89467d7eb",
    "created_at": "2026-11-26T18:50:56Z"
-  },
-  {
-   "id": "980e3b4018ad",
-   "ts": "2026-11-26T18:25:11Z",
-   "headline": "Hernández de Cos is chosen to succeed Lagarde as ECB president",
-   "detail": "Reuters reports that Pablo Hernández de Cos was picked on Thursday as the next president of the European Central Bank, succeeding Christine Lagarde. Reuters describes him as a career technocrat with a background in monetary policy.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "4a52c652dc8a533e"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3acca2pws2k",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3acca2pws2k"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d5345b91e373",
-   "created_at": "2026-11-26T18:25:44Z"
   }
  ]
 }
