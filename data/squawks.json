@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T12:01:17Z",
+ "generated_at": "2026-12-07T12:35:43Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "bb32afd57b47",
+   "ts": "2026-12-07T12:35:11Z",
+   "headline": "Reuters poll finds most economists expect the RBI to raise rates by 25bp to 6.25% in February after its 50bp hike",
+   "detail": "Most economists in a Reuters poll expect the Reserve Bank of India to raise its key rate for a third and final time in this cycle, to 6.25% in February. The poll follows Friday's surprise 50bp hike and also flags a risk of a further move.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "7609ed803dc3a76e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n43dujvhhs2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n43dujvhhs2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "c0cf1ad2f599",
+   "created_at": "2026-12-07T12:35:43Z"
+  },
   {
    "id": "d58b3b83a034",
    "ts": "2026-12-07T12:00:18Z",
@@ -4206,27 +4227,6 @@
      "author": "cityam.com.web.brid.gy",
      "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n37si7jg2y32",
      "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n37si7jg2y32"
-    }
-   ],
-   "model": "opus",
-   "run_id": "52882eccc56a",
-   "created_at": "2026-11-26T13:45:54Z"
-  },
-  {
-   "id": "ce80a2b9f4fa",
-   "ts": "2026-11-26T12:42:50Z",
-   "headline": "ONS figures show UK young people not in education, employment or training rise as young women leave labour market",
-   "detail": "City AM reports the ONS data show a rise in 16 to 24-year-olds not in education, employment or training, at about one in eight young people. The rise was driven by young women leaving the labour market.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "cc3d4c2042acab29"
-   ],
-   "sources": [
-    {
-     "author": "cityam.com.web.brid.gy",
-     "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n37sip5hy2j2",
-     "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n37sip5hy2j2"
     }
    ],
    "model": "opus",
