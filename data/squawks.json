@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T12:45:56Z",
+ "generated_at": "2026-12-07T12:50:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "f14448119555",
+   "ts": "2026-12-07T12:50:16Z",
+   "headline": "Eurozone investor morale weakens in December, Sentix survey shows",
+   "detail": "Reuters reports that the Sentix survey published on Monday showed eurozone investor sentiment declining in December. No index level was given in the report.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "c65641505e32dc15"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n43epiuhwo2d",
+     "url": "https://bsky.app/profile/reuters.com/post/3n43epiuhwo2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6e23df8acb08",
+   "created_at": "2026-12-07T12:50:51Z"
+  },
   {
    "id": "78716a56e208",
    "ts": "2026-12-07T12:45:16Z",
@@ -4211,27 +4232,6 @@
    "model": "opus",
    "run_id": "ecdf768ab935",
    "created_at": "2026-11-26T13:51:03Z"
-  },
-  {
-   "id": "2554cabe3b37",
-   "ts": "2026-11-26T13:44:47Z",
-   "headline": "Dutch government drops support for Knot, leaving Hernández de Cos to succeed Lagarde as ECB president, FT reports",
-   "detail": "The FT reports that Pablo Hernández de Cos will be the next ECB president after the Dutch government withdrew its backing for rival candidate Klaas Knot.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "fb9a140e70f0d24d"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n37smtavqr2j",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n37smtavqr2j"
-    }
-   ],
-   "model": "opus",
-   "run_id": "52882eccc56a",
-   "created_at": "2026-11-26T13:45:54Z"
   }
  ]
 }
