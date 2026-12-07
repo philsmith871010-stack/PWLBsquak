@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T21:35:43Z",
+ "generated_at": "2026-12-07T21:45:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "970aa9cf93d8",
+   "ts": "2026-12-07T21:45:17Z",
+   "headline": "Iran's Revolutionary Guards say oil tankers hit naval mines and caught fire in the Strait of Hormuz",
+   "detail": "Iranian state media reported on Monday that the Revolutionary Guards navy said oil tankers hit naval mines in the past hour while using unauthorised channels through the Strait of Hormuz. The report gives the number as four in its headline and three in its text. No market reaction is reported.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "80399cece3a1dff4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n44cm6g6bw2k",
+     "url": "https://bsky.app/profile/reuters.com/post/3n44cm6g6bw2k"
+    }
+   ],
+   "model": "opus",
+   "run_id": "887211616109",
+   "created_at": "2026-12-07T21:45:55Z"
+  },
   {
    "id": "c242feaa56e0",
    "ts": "2026-12-07T21:31:14Z",
@@ -4212,27 +4233,6 @@
      "author": "financialtimes.com",
      "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3avolayoe22",
      "url": "https://bsky.app/profile/financialtimes.com/post/3n3avolayoe22"
-    }
-   ],
-   "model": "opus",
-   "run_id": "f9c7cc40488c",
-   "created_at": "2026-11-27T06:01:19Z"
-  },
-  {
-   "id": "ab9fda1224eb",
-   "ts": "2026-11-26T23:25:09Z",
-   "headline": "Merz says EU leaders will try to agree the next long-term EU budget this year but will not meet again on Friday",
-   "detail": "German Chancellor Friedrich Merz said on Thursday evening that EU leaders aim to reach a deal on the bloc's next long-term budget before the end of the year, Reuters reports. He said no new talks will take place on Friday.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "5c5ea9608e6ec77a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3at2mmonc2v",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3at2mmonc2v"
     }
    ],
    "model": "opus",
