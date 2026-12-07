@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T06:45:49Z",
+ "generated_at": "2026-12-07T08:35:47Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "0c73c01ab9c0",
+   "ts": "2026-12-07T08:35:11Z",
+   "headline": "Japan's PM Takaichi says Tokyo and Washington will coordinate closely and urgently on the yen's recent fall",
+   "detail": "Japanese Prime Minister Sanae Takaichi said on Monday that Japan and the US will stay in close contact on currency moves with a high sense of urgency, referring to the yen's recent declines, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "fb10beee974c6c96"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n42whea4zb26",
+     "url": "https://bsky.app/profile/reuters.com/post/3n42whea4zb26"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8ed42c99c474",
+   "created_at": "2026-12-07T08:35:47Z"
+  },
   {
    "id": "b0fe6031e805",
    "ts": "2026-12-07T06:45:14Z",
@@ -4211,27 +4232,6 @@
    "model": "opus",
    "run_id": "bcd916c88035",
    "created_at": "2026-11-26T12:45:49Z"
-  },
-  {
-   "id": "fddcb3815cba",
-   "ts": "2026-11-26T12:30:38Z",
-   "headline": "IFS says the Welsh Government's draft Budget gives an overly optimistic picture of spending, especially capital investment",
-   "detail": "The Institute for Fiscal Studies has published a comment on Welsh Government funding. It says the spending figures in the draft Budget make the outlook for services, and capital investment in particular, look better than it is.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "da3049558e88e51c"
-   ],
-   "sources": [
-    {
-     "author": "theifs.bsky.social",
-     "uri": "at://did:plc:migxim34fyw7yvdbzw5maym5/app.bsky.feed.post/3n37oib3mms2p",
-     "url": "https://bsky.app/profile/theifs.bsky.social/post/3n37oib3mms2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e383c97469b2",
-   "created_at": "2026-11-26T12:31:05Z"
   }
  ]
 }
