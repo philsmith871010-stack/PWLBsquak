@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T06:25:48Z",
+ "generated_at": "2026-12-07T06:31:02Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "60d169f8790e",
+   "ts": "2026-12-07T05:26:32Z",
+   "headline": "FT poll finds economists expect the Fed to raise rates at back-to-back meetings",
+   "detail": "A Financial Times poll published ahead of this week's Federal Reserve meeting shows economists expect consecutive rate rises. The FT reports that persistently high inflation is expected to outweigh stock market volatility in policymakers' thinking.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "73e2d6a9737a97b2"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n42lvzsyuh2e",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n42lvzsyuh2e"
+    }
+   ],
+   "model": "opus",
+   "run_id": "176dff3f69e3",
+   "created_at": "2026-12-07T06:31:02Z"
+  },
   {
    "id": "06e1818da28b",
    "ts": "2026-12-07T01:10:13Z",
@@ -4211,27 +4232,6 @@
    "model": "opus",
    "run_id": "095f5771b12f",
    "created_at": "2026-11-26T12:10:48Z"
-  },
-  {
-   "id": "c51ed6f367f3",
-   "ts": "2026-11-26T11:45:14Z",
-   "headline": "European shares rise more than 1% on signs that planned US tariffs on the EU may be milder than feared",
-   "detail": "Reuters reports that European stocks gained more than 1% on Thursday, led by a rebound in banks and technology, as investors took comfort from signs that the planned US tariffs on the European Union may be less severe than expected.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "191ee31057910851"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n37lx37ntg23",
-     "url": "https://bsky.app/profile/reuters.com/post/3n37lx37ntg23"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e610f1eadfd0",
-   "created_at": "2026-11-26T11:46:22Z"
   }
  ]
 }
