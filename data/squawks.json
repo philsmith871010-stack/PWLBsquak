@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T21:01:22Z",
+ "generated_at": "2026-12-07T21:15:56Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "75d4e198a113",
+   "ts": "2026-12-07T21:15:15Z",
+   "headline": "ECB is reviewing banks' plans for handling cyber risks from the most advanced AI models",
+   "detail": "The chair of the ECB's supervisory board said on Monday that the ECB is reviewing plans banks have submitted on cybersecurity risks from frontier AI models, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "f7289e474be28260"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n44awi4bkf26",
+     "url": "https://bsky.app/profile/reuters.com/post/3n44awi4bkf26"
+    }
+   ],
+   "model": "opus",
+   "run_id": "13699b9bae9b",
+   "created_at": "2026-12-07T21:15:56Z"
+  },
   {
    "id": "1fa3c749e296",
    "ts": "2026-12-07T21:01:05Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "a37ba3e61a19",
    "created_at": "2026-11-26T20:15:55Z"
-  },
-  {
-   "id": "6d133ae483a3",
-   "ts": "2026-11-26T19:45:13Z",
-   "headline": "Germany's IG Metall agrees a pay deal with metal and electrical industry employers",
-   "detail": "Reuters reports that the German trade union IG Metall reached a pay agreement with employers in the struggling metal and electrical industry on Thursday, after a fourth round of talks that lasted 26 hours. The report gives no pay figures.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "cacfba6dc5633397"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3agrdq6v32h",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3agrdq6v32h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8e7dae01d9a4",
-   "created_at": "2026-11-26T19:45:57Z"
   }
  ]
 }
