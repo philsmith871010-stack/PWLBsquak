@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T16:20:58Z",
+ "generated_at": "2026-12-07T16:35:57Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "06dcc5bca165",
+   "ts": "2026-12-07T16:35:12Z",
+   "headline": "BIS calls the recent AI market selloff healthy but flags tech borrowing that could compete with governments for capital",
+   "detail": "The Bank for International Settlements said on Monday the multi-trillion dollar selloff in AI-linked markets was a healthy development. It added that rising debt demand from hyperscalers and chipmakers could eventually compete with government borrowing for investor funds.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "cb2af14bed8977bb"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n43rbpeon72t",
+     "url": "https://bsky.app/profile/reuters.com/post/3n43rbpeon72t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e95c43d8db89",
+   "created_at": "2026-12-07T16:35:57Z"
+  },
   {
    "id": "72304d042501",
    "ts": "2026-12-07T16:18:49Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "29d5b8afb17b",
    "created_at": "2026-11-26T17:31:02Z"
-  },
-  {
-   "id": "8056a859c4cd",
-   "ts": "2026-11-26T16:32:25Z",
-   "headline": "Resolution Foundation says UK has had five years of inflation equal to 13 years at a normal pace",
-   "detail": "The Resolution Foundation says the UK has seen inflation over five years equivalent to 13 years of normal inflation. It also says the cost of living crisis hit the UK harder than other countries.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "4c1eec406b111ba9"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n3a3ylmeby2m",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n3a3ylmeby2m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "61ff5e46d290",
-   "created_at": "2026-11-26T16:35:50Z"
   }
  ]
 }
