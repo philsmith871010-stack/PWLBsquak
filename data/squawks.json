@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T16:35:57Z",
+ "generated_at": "2026-12-07T19:45:59Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "f284b4fd28d1",
+   "ts": "2026-12-07T19:45:16Z",
+   "headline": "ECB presidency nominee de Cos says inflation faces opposing forces, citing less efficient trade and AI",
+   "detail": "Pablo Hernandez de Cos, nominated as the next ECB President, said on Monday that forces such as less efficient trade and artificial intelligence are pushing inflation in different directions, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "dd8da90a6900f5f3"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n443vkp3in26",
+     "url": "https://bsky.app/profile/reuters.com/post/3n443vkp3in26"
+    }
+   ],
+   "model": "opus",
+   "run_id": "eea76a18e397",
+   "created_at": "2026-12-07T19:45:59Z"
+  },
   {
    "id": "06dcc5bca165",
    "ts": "2026-12-07T16:35:12Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "d5345b91e373",
    "created_at": "2026-11-26T18:25:44Z"
-  },
-  {
-   "id": "ef45ff8430c7",
-   "ts": "2026-11-26T17:29:56Z",
-   "headline": "BoE's Bailey says AI models not yet released have raised concerns about encryption",
-   "detail": "The FT reports the Bank of England Governor's remarks, which follow breakthroughs in mathematics that have raised fears about the security of data across financial systems.",
-   "category": "boe",
-   "importance": 1,
-   "source_event_ids": [
-    "fdd7dab06dc3a4d0"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3a77h564f22",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n3a77h564f22"
-    }
-   ],
-   "model": "opus",
-   "run_id": "29d5b8afb17b",
-   "created_at": "2026-11-26T17:31:02Z"
   }
  ]
 }
