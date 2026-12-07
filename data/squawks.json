@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T09:50:52Z",
+ "generated_at": "2026-12-07T12:01:17Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d58b3b83a034",
+   "ts": "2026-12-07T12:00:18Z",
+   "headline": "Tatneft becomes the latest Russian oil company to cap fuel sales nationwide as Ukrainian strikes hit refinery output",
+   "detail": "Reuters reports that Russian oil major Tatneft is limiting customers to 50 litres of gasoline per visit across the country. The move follows Ukrainian attacks on oil refineries that have disrupted fuel production.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "54af4fa835bcfcbd"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n43bw4yetr2r",
+     "url": "https://bsky.app/profile/reuters.com/post/3n43bw4yetr2r"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8101d031a12a",
+   "created_at": "2026-12-07T12:01:17Z"
+  },
   {
    "id": "c07c966bf19c",
    "ts": "2026-12-07T09:50:14Z",
@@ -4211,27 +4232,6 @@
    "model": "opus",
    "run_id": "52882eccc56a",
    "created_at": "2026-11-26T13:45:54Z"
-  },
-  {
-   "id": "e309cf4c922b",
-   "ts": "2026-11-26T13:33:56Z",
-   "headline": "Hernández de Cos is set to succeed Lagarde as ECB president after most eurozone countries back him, FT reports",
-   "detail": "The Financial Times reports that a majority of eurozone countries have endorsed Pablo Hernández de Cos to become the next president of the European Central Bank, succeeding Christine Lagarde.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "c31d953bf233e703"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n37rzgkcaa2j",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n37rzgkcaa2j"
-    }
-   ],
-   "model": "opus",
-   "run_id": "83f43589665c",
-   "created_at": "2026-11-26T13:35:40Z"
   }
  ]
 }
