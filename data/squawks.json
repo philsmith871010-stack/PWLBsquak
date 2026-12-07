@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T21:45:55Z",
+ "generated_at": "2026-12-07T22:01:21Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "25f367ee8669",
+   "ts": "2026-12-07T22:00:53Z",
+   "headline": "Italy's economy minister likens big-tech debt issuance to the run-up to the 2008 financial crisis",
+   "detail": "On Monday, Italy's economy minister compared heavy borrowing by large technology companies to earlier waves of crisis that began in the United States, referring to the subprime mortgage collapse, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "115427d3ceb75c7a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n44di2wysh27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n44di2wysh27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "aee4d6e31e1d",
+   "created_at": "2026-12-07T22:01:21Z"
+  },
   {
    "id": "970aa9cf93d8",
    "ts": "2026-12-07T21:45:17Z",
@@ -4212,27 +4233,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3awxsufh52w",
      "url": "https://bsky.app/profile/reuters.com/post/3n3awxsufh52w"
-    }
-   ],
-   "model": "opus",
-   "run_id": "f9c7cc40488c",
-   "created_at": "2026-11-27T06:01:19Z"
-  },
-  {
-   "id": "fa2f69f829a5",
-   "ts": "2026-11-27T00:12:06Z",
-   "headline": "UK cabinet minister Douglas Alexander will call the EU deal a floor, not a ceiling, for the Brexit reset",
-   "detail": "The FT reports that Douglas Alexander will say the prime minister will reject warnings from opposition parties and press ahead with plans to rebuild ties with Brussels.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "f5769a6ddf29a78c"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3avolayoe22",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n3avolayoe22"
     }
    ],
    "model": "opus",
