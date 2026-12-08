@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T06:05:45Z",
+ "generated_at": "2026-12-08T06:50:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "8dd43e6720d8",
+   "ts": "2026-12-08T06:50:14Z",
+   "headline": "China's crude imports climb back to prewar levels in November as Middle East supply recovers",
+   "detail": "Official Chinese data published on Tuesday show November crude imports at their highest daily rate since February, with Middle East supplies at their strongest since mid last year, Reuters reports. Onshore stocks rose after months of drawdowns.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "db78183c1f0f6adb"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n45b2n5mz22t",
+     "url": "https://bsky.app/profile/reuters.com/post/3n45b2n5mz22t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0c43b991bcb2",
+   "created_at": "2026-12-08T06:50:52Z"
+  },
   {
    "id": "14bde458e086",
    "ts": "2026-12-08T06:05:12Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "1f0c21b9c3da",
    "created_at": "2026-11-27T11:31:16Z"
-  },
-  {
-   "id": "1e7374a11347",
-   "ts": "2026-11-27T10:40:13Z",
-   "headline": "Spain's EU-harmonised inflation slows to 4.1% in November from 4.9% in October",
-   "detail": "Spain's National Statistics Institute (INE) published preliminary figures on Friday showing the EU-harmonised annual inflation rate fell to 4.1% in November, down from 4.9% in October.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "aa7ca3e551e791ff"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3byrq7ddf2h",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3byrq7ddf2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "32137da91bec",
-   "created_at": "2026-11-27T10:40:53Z"
   }
  ]
 }
