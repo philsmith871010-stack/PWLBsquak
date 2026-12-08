@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T21:05:49Z",
+ "generated_at": "2026-12-08T21:16:02Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "885b91f7ed0a",
+   "ts": "2026-12-08T21:15:14Z",
+   "headline": "US House to vote on Wednesday on a bill extending government funding ahead of Friday's shutdown deadline",
+   "detail": "House Speaker Mike Johnson said on Tuesday that the Republican-controlled House will vote on legislation to extend federal funding past the midnight Friday deadline, Reuters reports. It was unclear whether lawmakers would settle their differences and avoid a shutdown.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "463762cc4469c227"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n46rfejfnt22",
+     "url": "https://bsky.app/profile/reuters.com/post/3n46rfejfnt22"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a45a757b8ccc",
+   "created_at": "2026-12-08T21:16:02Z"
+  },
   {
    "id": "ab8d56bbcfa1",
    "ts": "2026-12-08T21:05:05Z",
@@ -4236,27 +4257,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ihspbdwu24",
      "url": "https://bsky.app/profile/reuters.com/post/3n3ihspbdwu24"
-    }
-   ],
-   "model": "opus",
-   "run_id": "9897ec33fe30",
-   "created_at": "2026-11-30T06:25:42Z"
-  },
-  {
-   "id": "0b95a588454a",
-   "ts": "2026-11-30T00:15:47Z",
-   "headline": "Zoopla says UK house prices relative to disposable income are on course for their lowest level since 2002",
-   "detail": "Zoopla says weak house price growth means the ratio of UK house prices to disposable income is on track to fall to its lowest level since 2002, the FT reports.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "057da42b318ba5a7"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3ihbw2sc72f",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n3ihbw2sc72f"
     }
    ],
    "model": "opus",
