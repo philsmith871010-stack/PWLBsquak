@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T15:31:12Z",
+ "generated_at": "2026-12-08T15:45:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "5e09f544bf5b",
+   "ts": "2026-12-08T15:45:13Z",
+   "headline": "Resolution Foundation says higher energy bills raised inflation more for the poorest UK households than the richest",
+   "detail": "The Resolution Foundation says higher bills added 0.9 percentage points to inflation for the poorest households between June and September. For the richest households the figure was 0.5 percentage points.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "3b848de71d59e2f3"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n466xamgdb2t",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n466xamgdb2t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "11a31b34c9af",
+   "created_at": "2026-12-08T15:45:51Z"
+  },
   {
    "id": "cd9a746d924d",
    "ts": "2026-12-08T15:30:26Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "5688fc8f92ac",
    "created_at": "2026-11-27T17:01:15Z"
-  },
-  {
-   "id": "553a193ed6ac",
-   "ts": "2026-11-27T16:50:17Z",
-   "headline": "RBI lowers minimum daily cash reserve ratio maintenance requirement to 90% from 99%",
-   "detail": "The Reserve Bank of India said on Friday that the cut to the minimum daily maintenance of the cash reserve ratio takes effect from the fortnight beginning 1 December.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "48b668f61530b523"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3cnhhtla42i",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3cnhhtla42i"
-    }
-   ],
-   "model": "opus",
-   "run_id": "aff59de9e26d",
-   "created_at": "2026-11-27T16:50:57Z"
   }
  ]
 }
