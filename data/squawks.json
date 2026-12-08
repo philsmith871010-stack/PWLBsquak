@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T10:10:49Z",
+ "generated_at": "2026-12-08T10:25:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d38111bd0dc3",
+   "ts": "2026-12-08T10:25:08Z",
+   "headline": "Bank of Korea governor defends higher interest rates as the AI boom continues",
+   "detail": "The FT reports that the Bank of Korea governor defended its rate increases. The bank has raised borrowing costs three times since July, as it aims to spread the gains from the chip boom across the economy.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "2386725317b0f1d2"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n45n2uws5t2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n45n2uws5t2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9b67dc7fa0d0",
+   "created_at": "2026-12-08T10:25:49Z"
+  },
   {
    "id": "da65a35609c2",
    "ts": "2026-12-08T10:10:08Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "4c4facf5e225",
    "created_at": "2026-11-27T13:45:55Z"
-  },
-  {
-   "id": "bfa97c25b856",
-   "ts": "2026-11-27T13:10:16Z",
-   "headline": "Zambia's central bank holds its benchmark lending rate and expects inflation to stay within target",
-   "detail": "Reuters reports that the Bank of Zambia left its key lending rate unchanged on Friday. The bank said it forecasts inflation to remain within its target band.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "29a6bd046c483def"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3cb627d3s2m",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3cb627d3s2m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "426ffaa4bdae",
-   "created_at": "2026-11-27T13:10:52Z"
   }
  ]
 }
