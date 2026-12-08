@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T11:45:59Z",
+ "generated_at": "2026-12-08T12:05:44Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ae8e627b5f4c",
+   "ts": "2026-12-08T12:05:06Z",
+   "headline": "ECB's Lane says the bank would step into bond markets to support France only if investors panic",
+   "detail": "In an interview published on Tuesday, ECB chief economist Philip Lane said the ECB would not intervene just because investors were questioning France's public finances, Reuters reports.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "a8646abd907da913"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n45snn3zs42r",
+     "url": "https://bsky.app/profile/reuters.com/post/3n45snn3zs42r"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a3164c324449",
+   "created_at": "2026-12-08T12:05:44Z"
+  },
   {
    "id": "2d1dc05c272a",
    "ts": "2026-12-08T11:45:11Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "44b734015344",
    "created_at": "2026-11-27T15:05:50Z"
-  },
-  {
-   "id": "b00b1e276471",
-   "ts": "2026-11-27T14:10:12Z",
-   "headline": "Trump backs Iraqi prime minister's push to assert state control, including a halt to Iraqi oil smuggling",
-   "detail": "US President Donald Trump on Friday backed the Iraqi leader's efforts to strengthen state authority, including measures to stop Iraqi oil smuggling, Reuters reports. The moves put Baghdad in direct confrontation with Iran's militia allies and Kurdish authorities.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "23f67c01ff1d186a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ceja2b6v2w",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3ceja2b6v2w"
-    }
-   ],
-   "model": "opus",
-   "run_id": "704cf829964a",
-   "created_at": "2026-11-27T14:10:57Z"
   }
  ]
 }
