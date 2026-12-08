@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T06:50:52Z",
+ "generated_at": "2026-12-08T07:40:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "eaf793be10c1",
+   "ts": "2026-12-08T07:40:08Z",
+   "headline": "India eases financial conditions for releasing bulk Scotch shipments held up in its tariff dispute with the UK",
+   "detail": "Reuters reports that India's government on Tuesday relaxed the financial terms it had set for companies including Pernod Ricard and Diageo to release bulk Scotch imports caught in the UK-India tariff dispute.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "917393abc3da919c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n45dtteobk22",
+     "url": "https://bsky.app/profile/reuters.com/post/3n45dtteobk22"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8d71d528d72f",
+   "created_at": "2026-12-08T07:40:54Z"
+  },
   {
    "id": "8dd43e6720d8",
    "ts": "2026-12-08T06:50:14Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "ad6fb4b1414f",
    "created_at": "2026-11-27T11:45:49Z"
-  },
-  {
-   "id": "6b1c6478a418",
-   "ts": "2026-11-27T11:29:09Z",
-   "headline": "ONS data show UK's poorest households faced 4.1% average inflation in September, against 3.6% for the richest",
-   "detail": "The Resolution Foundation highlighted new ONS figures on household inflation. They show an average inflation rate of 4.1% in September for the poorest fifth of households and 3.6% for the richest.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "26973b926c87f837"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n3c3j7rcac24",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n3c3j7rcac24"
-    }
-   ],
-   "model": "opus",
-   "run_id": "1f0c21b9c3da",
-   "created_at": "2026-11-27T11:31:16Z"
   }
  ]
 }
