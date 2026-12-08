@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T15:10:52Z",
+ "generated_at": "2026-12-08T15:31:12Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "cd9a746d924d",
+   "ts": "2026-12-08T15:30:26Z",
+   "headline": "Russia's seaborne crude exports are set to rise in December as drone strikes cut refining capacity, traders tell Reuters",
+   "detail": "Three trading sources told Reuters that Russian crude exports from Baltic and Black Sea ports are expected to increase in December. They said drone attacks have taken out a large share of Russia's refining capacity, leaving more crude available to export.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "fe149b4cd0432793"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4664sfz2p2r",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4664sfz2p2r"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8f940fd5dab9",
+   "created_at": "2026-12-08T15:31:12Z"
+  },
   {
    "id": "190e7b1b4c31",
    "ts": "2026-12-08T15:10:11Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "aff59de9e26d",
    "created_at": "2026-11-27T16:50:57Z"
-  },
-  {
-   "id": "b3dde65daa69",
-   "ts": "2026-11-27T16:45:15Z",
-   "headline": "US goods trade deficit widens further as imports hit a record high, with AI-related goods contributing",
-   "detail": "Commerce Department data show US imports at a record high. Reuters reports that the rise was driven in part by AI-related goods and also included motor vehicles, industrial supplies and consumer goods.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "582fad156525ddbb"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3cn6hpbiv2g",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3cn6hpbiv2g"
-    }
-   ],
-   "model": "opus",
-   "run_id": "9295dda05c2c",
-   "created_at": "2026-11-27T16:46:03Z"
   }
  ]
 }
