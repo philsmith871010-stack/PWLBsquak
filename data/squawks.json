@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T12:05:44Z",
+ "generated_at": "2026-12-08T14:15:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ad32658ac4fc",
+   "ts": "2026-12-08T14:15:08Z",
+   "headline": "Riksbank business survey finds large Swedish firms see a strong economy and plan to raise prices",
+   "detail": "The Swedish central bank's regular survey of large companies, published on Tuesday, found that firms see themselves as resilient and household purchasing power as relatively good, Reuters reports. Companies in the survey said they plan price increases.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "39eec444ad40a00d"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n45zw5v32w27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n45zw5v32w27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d56ecafd73fe",
+   "created_at": "2026-12-08T14:15:54Z"
+  },
   {
    "id": "ae8e627b5f4c",
    "ts": "2026-12-08T12:05:06Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "6e153875f361",
    "created_at": "2026-11-27T16:01:17Z"
-  },
-  {
-   "id": "4fe8226137b4",
-   "ts": "2026-11-27T15:05:12Z",
-   "headline": "Iraq says it treats any oil exports that bypass state marketer SOMO as smuggling",
-   "detail": "An Iraqi government spokesman told the state news agency on Friday that oil exports outside SOMO count as smuggling because the money does not reach the state treasury, Reuters reports.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "e558bc5118072888"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3chlkvrys2b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3chlkvrys2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "44b734015344",
-   "created_at": "2026-11-27T15:05:50Z"
   }
  ]
 }
