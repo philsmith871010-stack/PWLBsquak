@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T10:25:49Z",
+ "generated_at": "2026-12-08T10:45:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "5e5586c8a061",
+   "ts": "2026-12-08T10:45:09Z",
+   "headline": "China approves its first gallium shipment to the US since imposing export controls in 2023, sources tell Reuters",
+   "detail": "Reuters reports, citing three people familiar with the matter, that Chinese authorities have cleared the first gallium export to the US since export controls on the strategic metal were introduced in 2023.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "0dabed15ab7bb951"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n45o6oy4v32y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n45o6oy4v32y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "868a040669b9",
+   "created_at": "2026-12-08T10:45:51Z"
+  },
   {
    "id": "d38111bd0dc3",
    "ts": "2026-12-08T10:25:08Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "3695511501da",
    "created_at": "2026-11-27T13:50:54Z"
-  },
-  {
-   "id": "2e6c99aa2e70",
-   "ts": "2026-11-27T13:45:13Z",
-   "headline": "Russia's Novak says the energy ministry is in contact with the US over its diesel supply deal",
-   "detail": "Russian Deputy Prime Minister Alexander Novak said on Friday that the energy ministry is in contact with the United States about its deal to supply diesel, Reuters reports. No further details were given.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "33b58dc425bdb3c6"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3cd4jsrlb2i",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3cd4jsrlb2i"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4c4facf5e225",
-   "created_at": "2026-11-27T13:45:55Z"
   }
  ]
 }
