@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T15:45:51Z",
+ "generated_at": "2026-12-08T16:25:45Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "190f5b0d4995",
+   "ts": "2026-12-08T16:25:08Z",
+   "headline": "Macron announces plans for eight more French nuclear reactors, due to begin operating from 2050",
+   "detail": "French President Emmanuel Macron on Tuesday set out plans for eight new nuclear reactors to strengthen France's energy independence, Reuters reports. The plans go ahead despite concerns over cost and climate.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "41cfe5e3ecea46db"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n46b6n2r6n27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n46b6n2r6n27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a292b80b1a42",
+   "created_at": "2026-12-08T16:25:45Z"
+  },
   {
    "id": "5e09f544bf5b",
    "ts": "2026-12-08T15:45:13Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "b32ace6cdd91",
    "created_at": "2026-11-27T20:15:53Z"
-  },
-  {
-   "id": "be185e966f20",
-   "ts": "2026-11-27T17:00:57Z",
-   "headline": "ECB's Nagel says further rate hikes may be needed as soon as next month, with eurozone inflation set to stay above 3%",
-   "detail": "ECB policymaker Joachim Nagel said on Friday that the ECB may have to raise interest rates again as early as next month, as he expects eurozone inflation to stay above 3% for some time next year, Reuters reports.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "c7c2c520afbfc063"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3co2kdw4b2h",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3co2kdw4b2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5688fc8f92ac",
-   "created_at": "2026-11-27T17:01:15Z"
   }
  ]
 }
