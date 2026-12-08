@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T19:40:51Z",
+ "generated_at": "2026-12-08T21:05:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ab8d56bbcfa1",
+   "ts": "2026-12-08T21:05:05Z",
+   "headline": "US House publishes a bill to extend federal government funding through March 2027",
+   "detail": "Reuters reports that the US House of Representatives released a stopgap bill on Tuesday that would keep the government funded through March 2027.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "dd4e37e148c5cb2c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n46qt74ov726",
+     "url": "https://bsky.app/profile/reuters.com/post/3n46qt74ov726"
+    }
+   ],
+   "model": "opus",
+   "run_id": "17f7d8874879",
+   "created_at": "2026-12-08T21:05:49Z"
+  },
   {
    "id": "f5453f1de292",
    "ts": "2026-12-08T19:40:13Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "9897ec33fe30",
    "created_at": "2026-11-30T06:25:42Z"
-  },
-  {
-   "id": "70ebe34769a6",
-   "ts": "2026-11-29T22:25:09Z",
-   "headline": "Former BoJ executive Maeda says a December rate hike is likely and borrowing costs could reach 2.25% next year",
-   "detail": "Eiji Maeda, a former Bank of Japan executive, told Reuters the BoJ is likely to raise rates in December unless there is a severe stock market pullback. He said rates could go as high as 2.25% next year.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "2a0ec83103ce8835"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ib43hoid2b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3ib43hoid2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "42232e0f33f9",
-   "created_at": "2026-11-30T06:20:47Z"
   }
  ]
 }
