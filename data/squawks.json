@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T16:25:45Z",
+ "generated_at": "2026-12-08T17:05:44Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "3df0977df44f",
+   "ts": "2026-12-08T17:05:05Z",
+   "headline": "US trade deficit widens sharply in October as imports reach a record high on AI-related capital goods demand",
+   "detail": "Reuters reports that the US trade deficit widened sharply in October. Imports hit a record high, driven by demand for capital goods for the AI infrastructure buildout, and Reuters says trade could remain a drag on growth in the fourth quarter.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "46305ed1c30e27c3"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n46dg2f4cp2b",
+     "url": "https://bsky.app/profile/reuters.com/post/3n46dg2f4cp2b"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ee6e719afbe4",
+   "created_at": "2026-12-08T17:05:44Z"
+  },
   {
    "id": "190f5b0d4995",
    "ts": "2026-12-08T16:25:08Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "76de4df31d79",
    "created_at": "2026-11-27T20:45:48Z"
-  },
-  {
-   "id": "3940f5c24239",
-   "ts": "2026-11-27T20:15:16Z",
-   "headline": "German Bundestag approves €556bn 2027 budget with higher defence spending and heavy new borrowing",
-   "detail": "Reuters reports that Germany's lower house of parliament passed the €556bn ($610bn) 2027 budget on Friday. The budget includes higher defence spending, heavy investment and the second-highest level of new borrowing since the Second World War.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "81182ee603f6a21d"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3cyvzcpjq2h",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3cyvzcpjq2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b32ace6cdd91",
-   "created_at": "2026-11-27T20:15:53Z"
   }
  ]
 }
