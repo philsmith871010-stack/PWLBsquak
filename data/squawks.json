@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T19:10:51Z",
+ "generated_at": "2026-12-09T19:15:53Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "43600ae88912",
+   "ts": "2026-12-09T19:11:12Z",
+   "headline": "Fed signals further US rate rises in 2027 after its quarter-point hike",
+   "detail": "Reuters reports the Federal Reserve raised rates by a quarter of a percentage point and indicated borrowing costs will go up further in 2027. Policymakers went ahead despite President Trump calling for a cut.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "63b0589086d89e1c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4b2wigyes27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4b2wigyes27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "174f3483f4db",
+   "created_at": "2026-12-09T19:15:53Z"
+  },
   {
    "id": "38a1355f07c2",
    "ts": "2026-12-09T19:07:18Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "420b7bcd0f1a",
    "created_at": "2026-11-30T20:40:52Z"
-  },
-  {
-   "id": "945e5e599a69",
-   "ts": "2026-11-30T20:35:10Z",
-   "headline": "US Strategic Petroleum Reserve falls to 270.5 million barrels, its lowest level since 1982",
-   "detail": "US Department of Energy data show crude stocks in the Strategic Petroleum Reserve fell to 270.5 million barrels last week, the lowest since August 1982, Reuters reports.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "e0cc3e2940e21737"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3klgdnmvg2d",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3klgdnmvg2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "fe5d2ce56793",
-   "created_at": "2026-11-30T20:35:54Z"
   }
  ]
 }
