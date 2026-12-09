@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T21:45:52Z",
+ "generated_at": "2026-12-09T22:40:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "924d85dac4bc",
+   "ts": "2026-12-09T22:40:11Z",
+   "headline": "US Treasury yields fall back after the Fed's unanimous quarter-point rate rise",
+   "detail": "Reuters reports that Treasury yields eased after the Federal Reserve raised rates by a quarter point on Wednesday and signalled further increases in 2027. The report gives no yield levels.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "62808c1d1a09b0fb"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4bgm6qin52d",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4bgm6qin52d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "827000b6c6ab",
+   "created_at": "2026-12-09T22:40:55Z"
+  },
   {
    "id": "949298facf2f",
    "ts": "2026-12-09T21:45:11Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "449622f0517e",
    "created_at": "2026-12-01T06:05:47Z"
-  },
-  {
-   "id": "b7a4986f8fec",
-   "ts": "2026-12-01T04:30:27Z",
-   "headline": "Japan's manufacturing growth picks up in November, PMI shows",
-   "detail": "A business survey published on Tuesday shows Japan's manufacturing sector grew faster in November, with output and new orders stronger on a surge in export demand.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "76fda171c6160aa2"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3lfyabwop2d",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3lfyabwop2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0f9a781a62e5",
-   "created_at": "2026-12-01T06:01:18Z"
   }
  ]
 }
