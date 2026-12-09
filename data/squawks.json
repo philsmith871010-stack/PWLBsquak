@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T15:25:58Z",
+ "generated_at": "2026-12-09T15:35:45Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "8d29b0dae397",
+   "ts": "2026-12-09T15:35:05Z",
+   "headline": "Fed nears a key debate on its balance sheet as it may need to add reserves to keep short-term rates on target, Reuters reports",
+   "detail": "Reuters reports that the Federal Reserve may soon need to add money to the financial system through its balance sheet to hold short-term rates at target. Policymakers are also starting to consider a wider effort to reduce the overall size of the Fed's holdings.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "4501090cd5cd038b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4aou25sx72n",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4aou25sx72n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "87ace3b98cb4",
+   "created_at": "2026-12-09T15:35:45Z"
+  },
+  {
+   "id": "f6fd86687a2e",
+   "ts": "2026-12-09T15:32:28Z",
+   "headline": "US Congress adds AI chip export controls aimed at China to the defence bill",
+   "detail": "Semafor reports that Congress has put export controls on AI chips into the defence bill, moving closer to passing broad legislation that would restrict the flow of AI chips from the US to China.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "829efae99551e1cc"
+   ],
+   "sources": [
+    {
+     "author": "semafor.com",
+     "uri": "at://did:plc:2jwxoziacifmtqa5felhqms6/app.bsky.feed.post/3n4aopekv7a2d",
+     "url": "https://bsky.app/profile/semafor.com/post/3n4aopekv7a2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "87ace3b98cb4",
+   "created_at": "2026-12-09T15:35:45Z"
+  },
   {
    "id": "c15818e12db8",
    "ts": "2026-12-09T15:25:05Z",
@@ -4220,48 +4262,6 @@
    "model": "opus",
    "run_id": "6d64bc7ed327",
    "created_at": "2026-11-30T15:40:53Z"
-  },
-  {
-   "id": "774bcdfa15b1",
-   "ts": "2026-11-30T14:50:12Z",
-   "headline": "Iraq weighs suspending or quitting OPEC membership after a clash with Saudi Arabia over capacity review, Reuters reports",
-   "detail": "Three people with knowledge of the matter told Reuters on Monday that Iraq is considering suspending its OPEC membership or leaving the group entirely. They said this follows a clash with Saudi Arabia over a production capacity review.",
-   "category": "energy",
-   "importance": 2,
-   "source_event_ids": [
-    "ae4bc50500d1d5e4"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3jy5ipws226",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3jy5ipws226"
-    }
-   ],
-   "model": "opus",
-   "run_id": "485afd0639f8",
-   "created_at": "2026-11-30T14:50:49Z"
-  },
-  {
-   "id": "8074941850b0",
-   "ts": "2026-11-30T14:33:02Z",
-   "headline": "Senior Trump officials fear Israel may strike Iran on its own in the coming weeks, Semafor reports",
-   "detail": "Semafor reports that worries about a possible unilateral Israeli strike on Iran have split the White House on how to respond. The report says it is not clear whether President Trump would support further Israeli strikes.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "d0768fc738340fa9"
-   ],
-   "sources": [
-    {
-     "author": "semafor.com",
-     "uri": "at://did:plc:2jwxoziacifmtqa5felhqms6/app.bsky.feed.post/3n3jx6ssljb2q",
-     "url": "https://bsky.app/profile/semafor.com/post/3n3jx6ssljb2q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "25fc79e115e5",
-   "created_at": "2026-11-30T14:35:45Z"
   }
  ]
 }
