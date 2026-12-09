@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T19:50:50Z",
+ "generated_at": "2026-12-09T20:50:53Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "2e22aa8c5678",
+   "ts": "2026-12-09T20:50:02Z",
+   "headline": "Fed's quarter-point rate rise is unanimous, despite Trump pressing for cuts, Semafor reports",
+   "detail": "Semafor reports that Federal Reserve policymakers voted unanimously for the quarter-point increase. The report says this went against public and private calls from President Trump to cut rates.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "ad66d7d2165b59ce"
+   ],
+   "sources": [
+    {
+     "author": "semafor.com",
+     "uri": "at://did:plc:2jwxoziacifmtqa5felhqms6/app.bsky.feed.post/3n4bah7yvdl2c",
+     "url": "https://bsky.app/profile/semafor.com/post/3n4bah7yvdl2c"
+    }
+   ],
+   "model": "opus",
+   "run_id": "62dbdd9e344b",
+   "created_at": "2026-12-09T20:50:53Z"
+  },
   {
    "id": "92534c6f695b",
    "ts": "2026-12-09T19:50:10Z",
@@ -4236,27 +4257,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3l6pinogk2l",
      "url": "https://bsky.app/profile/reuters.com/post/3n3l6pinogk2l"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0f9a781a62e5",
-   "created_at": "2026-12-01T06:01:18Z"
-  },
-  {
-   "id": "613881763471",
-   "ts": "2026-12-01T00:40:15Z",
-   "headline": "ECB warns Italy that planned bank tax rises could curb lending and hurt investor confidence",
-   "detail": "The European Central Bank told the Italian government that higher taxes on banks could lead them to tighten lending to households and businesses and could weaken investor confidence, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "2291cb072377ecac"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3kz4lkt5m2f",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3kz4lkt5m2f"
     }
    ],
    "model": "opus",
