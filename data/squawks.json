@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T20:50:53Z",
+ "generated_at": "2026-12-09T21:01:16Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "be6deb9b9769",
+   "ts": "2026-12-09T21:00:24Z",
+   "headline": "US asks traders and shipowners to move more crude through the Strait of Hormuz despite Iranian attacks, FT reports",
+   "detail": "The Financial Times reports that US officials are asking companies to send larger volumes of oil through the waterway even though Iran has carried out attacks there. The report does not mention any market reaction.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "5f7617b39f82b562"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4bazqn4il2e",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4bazqn4il2e"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0140dcb108f1",
+   "created_at": "2026-12-09T21:01:16Z"
+  },
   {
    "id": "2e22aa8c5678",
    "ts": "2026-12-09T20:50:02Z",
@@ -4236,27 +4257,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3l7t7svyr2f",
      "url": "https://bsky.app/profile/reuters.com/post/3n3l7t7svyr2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0f9a781a62e5",
-   "created_at": "2026-12-01T06:01:18Z"
-  },
-  {
-   "id": "e62be945a2f9",
-   "ts": "2026-12-01T02:20:18Z",
-   "headline": "UK arm of sanctioned Iranian lender Bank Sepah is to seek administration",
-   "detail": "UK authorities said on Monday that Bank Sepah International Plc, the UK subsidiary of an Iranian bank under UN sanctions, will urgently petition the court to enter administration because it is on the point of failure.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "d77e460ebb61c6cc"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3l6pinogk2l",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3l6pinogk2l"
     }
    ],
    "model": "opus",
