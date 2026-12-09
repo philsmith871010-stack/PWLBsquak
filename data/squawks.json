@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T19:45:56Z",
+ "generated_at": "2026-12-09T19:50:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "92534c6f695b",
+   "ts": "2026-12-09T19:50:10Z",
+   "headline": "Mexico's Sheinbaum says her G20 meeting with Trump depends on agreeing an interim deal to ease US tariffs",
+   "detail": "Mexican President Claudia Sheinbaum said on Wednesday that a meeting with US President Donald Trump at next week's G20 summit in Florida depends on reaching an interim trade agreement to ease tariffs on Mexican exports, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "66bc2d9e01d49526"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4b546rwh22y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4b546rwh22y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "78132662f8bb",
+   "created_at": "2026-12-09T19:50:50Z"
+  },
   {
    "id": "6afa29123945",
    "ts": "2026-12-09T19:41:57Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "0f9a781a62e5",
    "created_at": "2026-12-01T06:01:18Z"
-  },
-  {
-   "id": "3272d241dcfe",
-   "ts": "2026-11-30T22:35:10Z",
-   "headline": "EU joins the Netherlands in urging the US not to pass a law forcing allies to tighten export controls on China",
-   "detail": "The European Union said on Monday that Washington should agree export controls with its allies rather than impose them, Reuters reports. It was responding to a proposed US law that would require allies to adopt tougher controls towards China.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "e78fcb8123d8706d"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ks4w6khi2u",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3ks4w6khi2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d8be71361c3d",
-   "created_at": "2026-11-30T22:35:45Z"
   }
  ]
 }
