@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T17:10:53Z",
+ "generated_at": "2026-12-09T17:40:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "f5a6c429bf18",
+   "ts": "2026-12-09T17:40:11Z",
+   "headline": "PM Burnham says a new BBC funding plan is due next week as MPs warn against adding the licence fee to council tax bills",
+   "detail": "According to the FT, MPs have warned the prime minister against collecting the BBC licence fee through council tax bills. He defended the broadcaster and said the new funding plan would be set out next week.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "3aca6c9f5f6164a5"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4avtq7b442d",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4avtq7b442d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "c99d4781f143",
+   "created_at": "2026-12-09T17:40:55Z"
+  },
   {
    "id": "bc5bc2da135c",
    "ts": "2026-12-09T17:10:09Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "8f0a6ee32e22",
    "created_at": "2026-11-30T19:25:46Z"
-  },
-  {
-   "id": "782d3c3b0431",
-   "ts": "2026-11-30T18:25:11Z",
-   "headline": "German inflation slows slightly to 2.7% in November, in line with forecasts",
-   "detail": "Preliminary data from Germany's federal statistics office show annual inflation easing to 2.7% in November, as expected, with energy price growth slowing for a second month in a row, Reuters reports.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "7a9f6af42b63da1c"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ke5wb2rp2e",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3ke5wb2rp2e"
-    }
-   ],
-   "model": "opus",
-   "run_id": "1140b0f00cec",
-   "created_at": "2026-11-30T18:25:44Z"
   }
  ]
 }
