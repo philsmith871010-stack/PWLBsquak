@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T21:01:16Z",
+ "generated_at": "2026-12-09T21:45:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "949298facf2f",
+   "ts": "2026-12-09T21:45:11Z",
+   "headline": "Fed chair Warsh tells press conference US inflation is still too high and submits no projections of his own",
+   "detail": "Reuters reports that Fed Chairman Kevin Warsh said at his press conference that inflation remains too high. He did not submit projections, after the Fed raised rates by a quarter of a percentage point and signalled further rises in 2027.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "1edbca4201c59b73"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4bdjt3v6m2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4bdjt3v6m2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "343232e96fe2",
+   "created_at": "2026-12-09T21:45:52Z"
+  },
   {
    "id": "be6deb9b9769",
    "ts": "2026-12-09T21:00:24Z",
@@ -4236,27 +4257,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3lfyabwop2d",
      "url": "https://bsky.app/profile/reuters.com/post/3n3lfyabwop2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0f9a781a62e5",
-   "created_at": "2026-12-01T06:01:18Z"
-  },
-  {
-   "id": "805b6dd900e3",
-   "ts": "2026-12-01T02:40:17Z",
-   "headline": "US banks draw nearly $65bn from the Fed's Standing Repo Facility over month-end",
-   "detail": "Federal Reserve data show banks used close to $65 billion from the Standing Repo Facility on Friday and Monday, Reuters reports, pointing to modest month-end funding strain.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "051199acdfd899bf"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3l7t7svyr2f",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3l7t7svyr2f"
     }
    ],
    "model": "opus",
