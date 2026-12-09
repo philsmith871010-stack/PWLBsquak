@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T09:15:51Z",
+ "generated_at": "2026-12-09T09:50:58Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "1666ebd548f7",
+   "ts": "2026-12-09T09:50:07Z",
+   "headline": "UK commits £2.5bn over four years to expand offensive cyber capabilities",
+   "detail": "The UK government said on Wednesday it will invest £2.5bn over four years in offensive cyber capabilities to counter adversaries and make attacks on the country more costly, Reuters reports.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "cac7de255ad73b97"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4a3l7lf6z27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4a3l7lf6z27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "415a9cf04a93",
+   "created_at": "2026-12-09T09:50:58Z"
+  },
   {
    "id": "e49c34f55c52",
    "ts": "2026-12-09T09:15:06Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "af7f687773df",
    "created_at": "2026-11-30T10:55:44Z"
-  },
-  {
-   "id": "129bb72ed151",
-   "ts": "2026-11-30T10:05:10Z",
-   "headline": "Riksbank says risks to Sweden's financial system remain elevated, citing geopolitics, AI and cyber threats",
-   "detail": "Sweden's central bank said on Monday that geopolitics, AI and cyber threats are adding to risks to the Swedish financial system, but that the system is well placed to handle disruptions, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "b7ffeb36b5398370"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ji7st7wy2u",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3ji7st7wy2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "27c58358d566",
-   "created_at": "2026-11-30T10:05:50Z"
   }
  ]
 }
