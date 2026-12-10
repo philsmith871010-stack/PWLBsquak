@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T10:50:54Z",
+ "generated_at": "2026-12-10T11:40:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "29d393613be1",
+   "ts": "2026-12-10T11:40:09Z",
+   "headline": "Rubio says India and US are unlikely to announce a trade deal at the Miami G20 summit, though the two sides are close",
+   "detail": "US Secretary of State Marco Rubio said India and the United States had made significant progress towards a trade agreement and were close to a deal, but were unlikely to announce one at the G20 summit in Miami, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "6b3f23ab3e21072b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4cs6ux2vl2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4cs6ux2vl2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ad33868585f7",
+   "created_at": "2026-12-10T11:40:51Z"
+  },
   {
    "id": "a41d52e92d1b",
    "ts": "2026-12-10T10:50:07Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "0abb4f701993",
    "created_at": "2026-12-01T12:10:55Z"
-  },
-  {
-   "id": "15841625c620",
-   "ts": "2026-12-01T11:15:14Z",
-   "headline": "Resolution Foundation says UK has seen the equivalent of 13 years of normal inflation in five years",
-   "detail": "The Resolution Foundation says prices in the UK have risen over five years by as much as they normally would over 13 years. It also says the UK has been hit harder by the cost of living crisis than other countries.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "8de425273bff6365"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n3m4lzgvjk22",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n3m4lzgvjk22"
-    }
-   ],
-   "model": "opus",
-   "run_id": "11d603b9d282",
-   "created_at": "2026-12-01T11:15:59Z"
   }
  ]
 }
