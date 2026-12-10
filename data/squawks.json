@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T15:01:29Z",
+ "generated_at": "2026-12-10T16:01:19Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "53284d92351d",
+   "ts": "2026-12-10T16:00:58Z",
+   "headline": "Fed expected to finalise rule changes cutting capital requirements for big US banks on Thursday, Reuters reports",
+   "detail": "Reuters reports that US regulators appointed by President Trump are expected on Thursday to adopt broad rules lowering capital requirements for large Wall Street banks. The move would close a long-running dispute between regulators and the industry.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "617fd8dde809104c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4darahssv2d",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4darahssv2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8f5acf4a014c",
+   "created_at": "2026-12-10T16:01:19Z"
+  },
   {
    "id": "14fd244d54f9",
    "ts": "2026-12-10T14:59:35Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "d8048ab51650",
    "created_at": "2026-12-01T15:40:58Z"
-  },
-  {
-   "id": "829ef91e2438",
-   "ts": "2026-12-01T15:05:04Z",
-   "headline": "Iran says three oil tankers strike naval mines near the Strait of Hormuz, causing explosions and fires",
-   "detail": "Iran's Revolutionary Guards navy said three oil tankers hit mines on Tuesday as they tried to leave the Strait of Hormuz, Reuters reports. The posts report no market reaction.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "cd2e70047e3370f9"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3mjgyszjp22",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3mjgyszjp22"
-    }
-   ],
-   "model": "opus",
-   "run_id": "02b915d20147",
-   "created_at": "2026-12-01T15:05:49Z"
   }
  ]
 }
