@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T16:20:51Z",
+ "generated_at": "2026-12-10T17:10:53Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "1ec48e19c4f0",
+   "ts": "2026-12-10T17:10:12Z",
+   "headline": "Chancellor Healey says the UK-India trade deal must cover all Scotch whisky exports, including bulk shipments",
+   "detail": "Speaking to reporters in New Delhi on Thursday, Chancellor John Healey said the India-Britain trade pact must fully cover UK whisky exports, Reuters reports. His remarks follow a recent disagreement between the two countries over how bulk Scotch shipments are classified.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "9b0443a5b84eec1f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4den24fi52k",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4den24fi52k"
+    }
+   ],
+   "model": "opus",
+   "run_id": "23f4f4d0b82d",
+   "created_at": "2026-12-10T17:10:53Z"
+  },
   {
    "id": "65bb6602b5f1",
    "ts": "2026-12-10T16:20:24Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "fed7bdf36b23",
    "created_at": "2026-12-01T16:45:53Z"
-  },
-  {
-   "id": "7720c034e7cb",
-   "ts": "2026-12-01T15:45:29Z",
-   "headline": "Treasury asks pay review bodies for 2.4% public sector pay growth in 2027/28",
-   "detail": "The Resolution Foundation says the Treasury's submission to the independent pay review bodies proposes 2.4% pay growth in 2027/28, below the Bank of England's forecast of 4% CPI inflation in 2027. A union has described below-inflation public sector pay as a disgrace.",
-   "category": "fiscal",
-   "importance": 2,
-   "source_event_ids": [
-    "0f8035b2ce121ecc"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n3mlpcoc2o24",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n3mlpcoc2o24"
-    }
-   ],
-   "model": "opus",
-   "run_id": "3361704a3b72",
-   "created_at": "2026-12-01T15:45:53Z"
   }
  ]
 }
