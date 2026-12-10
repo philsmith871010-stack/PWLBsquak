@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T18:35:46Z",
+ "generated_at": "2026-12-10T19:01:13Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a9ced83c1b6e",
+   "ts": "2026-12-10T19:00:59Z",
+   "headline": "US consumer prices fall month on month in November as petrol prices drop, Reuters reports",
+   "detail": "Reuters reports that monthly US consumer prices declined in November because gasoline prices fell. It adds that inflation remains high enough for the Federal Reserve to raise rates again in early 2027.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "8075153423c717e2"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4dkt5n5my2u",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4dkt5n5my2u"
+    }
+   ],
+   "model": "opus",
+   "run_id": "7c43f4dc5df1",
+   "created_at": "2026-12-10T19:01:13Z"
+  },
   {
    "id": "432a944edfb2",
    "ts": "2026-12-10T18:35:07Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "4f449da43ad8",
    "created_at": "2026-12-01T20:05:53Z"
-  },
-  {
-   "id": "b3bc2a29b244",
-   "ts": "2026-12-01T18:25:10Z",
-   "headline": "China says the US advisory on business risks in China distorts the facts and urges an end to unilateral restrictions",
-   "detail": "China's commerce ministry responded on Tuesday to the US advisory warning American companies of business risks in China, Reuters reports. The ministry called on Washington to stop bringing in unilateral restrictive measures against China.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "c1299f24fcf48d21"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3mumswp2k2t",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3mumswp2k2t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8449a1bea568",
-   "created_at": "2026-12-01T18:25:44Z"
   }
  ]
 }
