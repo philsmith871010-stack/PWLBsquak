@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T10:41:04Z",
+ "generated_at": "2026-12-10T10:50:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a41d52e92d1b",
+   "ts": "2026-12-10T10:50:07Z",
+   "headline": "German inflation eases to 2.7% in November, final data confirm",
+   "detail": "Germany's federal statistics office said on Thursday that annual inflation eased to 2.7% in November, confirming the preliminary figure.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "7335a217d55fccaf"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4cpfg6rcf27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4cpfg6rcf27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "03554f971a2c",
+   "created_at": "2026-12-10T10:50:54Z"
+  },
   {
    "id": "975db36f4b91",
    "ts": "2026-12-10T10:40:08Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "11d603b9d282",
    "created_at": "2026-12-01T11:15:59Z"
-  },
-  {
-   "id": "17e72ff522b7",
-   "ts": "2026-12-01T10:40:08Z",
-   "headline": "Nationwide says UK house prices are flat in the 12 months to November, the weakest annual reading since January 2024",
-   "detail": "Nationwide Building Society reported on Tuesday that UK house prices showed no change over the 12 months to November. It is the weakest annual performance since January 2024.",
-   "category": "data",
-   "importance": 2,
-   "source_event_ids": [
-    "551bd0e5b0ef66f7"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3m2nbolge2u",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3m2nbolge2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "7f989df338bc",
-   "created_at": "2026-12-01T10:40:55Z"
   }
  ]
 }
