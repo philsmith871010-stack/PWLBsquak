@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T22:10:54Z",
+ "generated_at": "2026-12-10T22:15:57Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "e18836fff662",
+   "ts": "2026-12-10T22:15:11Z",
+   "headline": "Fed approves bank capital rule changes on a split vote, with Democrats opposing the final rules",
+   "detail": "Reuters reports that US regulators appointed under President Trump gave Wall Street banks regulatory relief on Thursday. Democrats opposed the final rules, which could lead a future administration to reverse them.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "d13187a0273f8ea4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4dvofzknz2u",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4dvofzknz2u"
+    }
+   ],
+   "model": "opus",
+   "run_id": "901e7fea7306",
+   "created_at": "2026-12-10T22:15:57Z"
+  },
   {
    "id": "06d436b7dad9",
    "ts": "2026-12-10T22:10:10Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "e544739cce14",
    "created_at": "2026-12-02T06:15:50Z"
-  },
-  {
-   "id": "4df6e7032f2f",
-   "ts": "2026-12-02T05:24:58Z",
-   "headline": "Trump's plan to import Russian diesel collapses as the last tanker changes course, FT reports",
-   "detail": "The Financial Times reports that the US president's arrangement with Putin to import Russian diesel, intended to ease a surge in US inflation, has fallen through after the last tanker involved changed course.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "5fe4704fba4678e5"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3nzimrjvf2h",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n3nzimrjvf2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b3eb325f8e6c",
-   "created_at": "2026-12-02T06:05:45Z"
   }
  ]
 }
