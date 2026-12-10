@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T20:05:44Z",
+ "generated_at": "2026-12-10T20:15:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "29279a06e57b",
+   "ts": "2026-12-10T20:15:10Z",
+   "headline": "Canada's PM Carney says US-Canada trade talks have made no progress since the leaders met last month",
+   "detail": "Canadian Prime Minister Mark Carney told reporters on Thursday that there has been no progress towards a possible US-Canada trade deal since he met the US president last month, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "f5c616fe6c52e1fa"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4doxslx4k2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4doxslx4k2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "3cb52045e9f2",
+   "created_at": "2026-12-10T20:15:51Z"
+  },
   {
    "id": "6d5b91fe904b",
    "ts": "2026-12-10T20:05:06Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "65c65fc663e7",
    "created_at": "2026-12-02T06:01:19Z"
-  },
-  {
-   "id": "97f56c9b301e",
-   "ts": "2026-12-01T21:45:18Z",
-   "headline": "US House advances bill to overhaul federal permitting of large energy and infrastructure projects",
-   "detail": "Reuters reports that the US House of Representatives voted on Tuesday to advance the permitting reform bill, which brings it closer to becoming law.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "1a988a1c99379e12"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3n7so5pwu2r",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3n7so5pwu2r"
-    }
-   ],
-   "model": "opus",
-   "run_id": "bf78017f3b5d",
-   "created_at": "2026-12-01T21:45:55Z"
   }
  ]
 }
