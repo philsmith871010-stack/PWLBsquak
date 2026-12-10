@@ -1,8 +1,35 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T12:01:54Z",
+ "generated_at": "2026-12-10T13:45:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "6fc3c65e902e",
+   "ts": "2026-12-10T13:40:55Z",
+   "headline": "US annual inflation stays at 3.7% in November",
+   "detail": "The FT reports that US consumer price inflation was unchanged at 3.7% in November. It describes the figure as a sign of persistent price pressures despite the Federal Reserve's tightening.",
+   "category": "global_rates",
+   "importance": 3,
+   "source_event_ids": [
+    "59a380ffc293d73f",
+    "3c28988432f95259"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4cywudwlt2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4cywudwlt2h"
+    },
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4cz2tx2vk2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4cz2tx2vk2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "89f0c8e3a27e",
+   "created_at": "2026-12-10T13:45:54Z"
+  },
   {
    "id": "03479e80fc1d",
    "ts": "2026-12-10T11:57:23Z",
@@ -4253,27 +4280,6 @@
    "model": "opus",
    "run_id": "ba527fe98b92",
    "created_at": "2026-12-01T14:05:48Z"
-  },
-  {
-   "id": "bf662f0eb9dc",
-   "ts": "2026-12-01T13:50:08Z",
-   "headline": "UK manufacturing PMI shows fastest growth since May in November, with strong cost pressures",
-   "detail": "Reuters reports that a survey published on Tuesday showed British manufacturers' growth accelerated last month to its strongest since May. The survey also showed strong cost pressures.",
-   "category": "data",
-   "importance": 2,
-   "source_event_ids": [
-    "12f6e9630ea32116"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3mfazcoex2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3mfazcoex2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "633aea81fc28",
-   "created_at": "2026-12-01T13:50:52Z"
   }
  ]
 }
