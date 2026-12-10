@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T07:15:59Z",
+ "generated_at": "2026-12-10T08:01:14Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "5b7a8d5a446b",
+   "ts": "2026-12-10T08:00:21Z",
+   "headline": "US consumer prices likely fell month on month in November on cheaper petrol, Reuters preview says",
+   "detail": "A Reuters preview of the US November CPI report says lower gasoline prices probably pulled monthly consumer prices down. It adds that inflation probably stayed too high to stop the Fed from raising rates again in early 2027.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "ca91188871bb0a10"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4cfvtfhtp27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4cfvtfhtp27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "bee481782fbd",
+   "created_at": "2026-12-10T08:01:14Z"
+  },
   {
    "id": "1030d7208fb0",
    "ts": "2026-12-10T07:15:06Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "6a896bfa483f",
    "created_at": "2026-12-01T10:25:43Z"
-  },
-  {
-   "id": "d48cf6320d25",
-   "ts": "2026-12-01T10:10:05Z",
-   "headline": "Canada imposes new sanctions on Russia's missile programme",
-   "detail": "Reuters reports that the Canadian government announced new sanctions on Tuesday aimed at Russia's missile programme.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "614f64644f9891ac"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3lyxk5yaw2k",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3lyxk5yaw2k"
-    }
-   ],
-   "model": "opus",
-   "run_id": "7a0f97de15cd",
-   "created_at": "2026-12-01T10:10:51Z"
   }
  ]
 }
