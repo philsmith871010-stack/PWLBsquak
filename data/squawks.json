@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T08:01:14Z",
+ "generated_at": "2026-12-10T10:41:04Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "975db36f4b91",
+   "ts": "2026-12-10T10:40:08Z",
+   "headline": "Nationwide expects UK house prices to rise by about 1% in 2027",
+   "detail": "Mortgage lender Nationwide said on Thursday that it expects UK house prices to rise by around 1% in 2027, with the housing market gradually improving, Reuters reports.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "601b4d17fbfc7e57"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4cotjzsgm2k",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4cotjzsgm2k"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4e58ae0f347f",
+   "created_at": "2026-12-10T10:41:04Z"
+  },
   {
    "id": "5b7a8d5a446b",
    "ts": "2026-12-10T08:00:21Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "7f989df338bc",
    "created_at": "2026-12-01T10:40:55Z"
-  },
-  {
-   "id": "715a3e6d1a94",
-   "ts": "2026-12-01T10:25:03Z",
-   "headline": "RBI partly eases FX curbs, letting state oil refiners buy half their dollar needs in the market again",
-   "detail": "Reuters, citing a person familiar with the matter, reports that India's central bank has told state-run oil refiners to resume sourcing half of their US dollar requirements from the foreign exchange market. The move partly reverses measures brought in to support the rupee.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "22db29da0f2f357e"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3lzscexvf2m",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3lzscexvf2m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6a896bfa483f",
-   "created_at": "2026-12-01T10:25:43Z"
   }
  ]
 }
