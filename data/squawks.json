@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T06:25:41Z",
+ "generated_at": "2026-12-10T07:01:14Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "86f79f1edca5",
+   "ts": "2026-12-10T07:00:36Z",
+   "headline": "Dollar strengthens towards a 21-month high after the Fed's rate rise and signal of more tightening next year",
+   "detail": "Reuters reports the dollar strengthened against major currencies on Thursday and moved back towards a 21-month peak after the Federal Reserve raised rates overnight and signalled further tightening next year. Reuters also reports that weakness in the yen is making traders cautious.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "0fbe8df25981fb34"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4cckycic427",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4cckycic427"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d1d368975ef3",
+   "created_at": "2026-12-10T07:01:14Z"
+  },
   {
    "id": "382c7b859aae",
    "ts": "2026-12-10T06:25:08Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "7a0f97de15cd",
    "created_at": "2026-12-01T10:10:51Z"
-  },
-  {
-   "id": "3bdf4a839cf5",
-   "ts": "2026-12-01T09:30:07Z",
-   "headline": "Resolution Foundation says higher energy bills raised inflation more for the poorest UK households than the richest",
-   "detail": "The Resolution Foundation says that between June and September, higher energy bills added 0.9 percentage points to inflation for the poorest households and 0.5 percentage points for the richest.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "573dc6db3084ac3b"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n3lwq32ac52b",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n3lwq32ac52b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ebf25a6bd783",
-   "created_at": "2026-12-01T09:31:07Z"
   }
  ]
 }
