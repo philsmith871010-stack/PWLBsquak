@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T19:25:44Z",
+ "generated_at": "2026-12-10T20:05:44Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "6d5b91fe904b",
+   "ts": "2026-12-10T20:05:06Z",
+   "headline": "Trump says Fed chair Warsh lacks the courage to push his Board colleagues towards rate cuts",
+   "detail": "Reuters reports that President Trump criticised Federal Reserve chair Kevin Warsh for not leading his colleagues to cut rates. Reuters describes it as his most direct criticism yet of his chosen Fed chair, coming after the Fed's quarter-point rate rise.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "b91475b5bd578748"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4dofryqmu26",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4dofryqmu26"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ebb97f3c9b43",
+   "created_at": "2026-12-10T20:05:44Z"
+  },
   {
    "id": "154724a72dae",
    "ts": "2026-12-10T19:25:06Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "bf78017f3b5d",
    "created_at": "2026-12-01T21:45:55Z"
-  },
-  {
-   "id": "41c6ce0433c4",
-   "ts": "2026-12-01T21:35:13Z",
-   "headline": "Trump says the US is not seeking an agreement with Iran and wants a lasting end to the war",
-   "detail": "US President Donald Trump said on Tuesday that Washington is not looking for a deal with Iran and is aiming for a long-term rather than a short-term end to the war, Reuters reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "1090b45851d08fe3"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3n7anygrm2r",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3n7anygrm2r"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8933ef2f7a6b",
-   "created_at": "2026-12-01T21:35:47Z"
   }
  ]
 }
