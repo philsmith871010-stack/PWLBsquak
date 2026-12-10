@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T22:01:20Z",
+ "generated_at": "2026-12-10T22:10:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "06d436b7dad9",
+   "ts": "2026-12-10T22:10:10Z",
+   "headline": "Canadian dollar falls to a 20-month low against the US dollar as US inflation data supports bets on more Fed hikes",
+   "detail": "Reuters reports the Canadian dollar weakened to a 20-month low against the US dollar on Thursday. It says US inflation data supported bets on further Federal Reserve rate rises and lifted the US dollar broadly.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "50e4b693224fe239"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4dvfh2eac2k",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4dvfh2eac2k"
+    }
+   ],
+   "model": "opus",
+   "run_id": "24d82238959e",
+   "created_at": "2026-12-10T22:10:54Z"
+  },
   {
    "id": "463d3d276953",
    "ts": "2026-12-10T21:59:24Z",
@@ -4253,33 +4274,6 @@
    "model": "opus",
    "run_id": "b3eb325f8e6c",
    "created_at": "2026-12-02T06:05:45Z"
-  },
-  {
-   "id": "22594a9f2bb7",
-   "ts": "2026-12-02T02:32:01Z",
-   "headline": "US Congress gives final approval to sweeping energy permitting overhaul as House passes the bill",
-   "detail": "The US House of Representatives passed a major permitting bill on Tuesday to speed approvals for power plants, transmission lines, data centres and other large infrastructure, completing congressional passage, Reuters and Semafor report. The bill covers both clean energy and fossil fuel projects and caps a four-year effort in Congress.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "1ad87592717071ae",
-    "e6f0290efc94b325"
-   ],
-   "sources": [
-    {
-     "author": "semafor.com",
-     "uri": "at://did:plc:2jwxoziacifmtqa5felhqms6/app.bsky.feed.post/3n3nptfcj6f2j",
-     "url": "https://bsky.app/profile/semafor.com/post/3n3nptfcj6f2j"
-    },
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3nqc4dlse2k",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3nqc4dlse2k"
-    }
-   ],
-   "model": "opus",
-   "run_id": "65c65fc663e7",
-   "created_at": "2026-12-02T06:01:19Z"
   }
  ]
 }
