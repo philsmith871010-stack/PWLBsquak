@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T11:40:51Z",
+ "generated_at": "2026-12-10T12:01:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "03479e80fc1d",
+   "ts": "2026-12-10T11:57:23Z",
+   "headline": "Putin pledges to widen the Crimea land corridor and strengthen Kaliningrad, and makes a veiled nuclear threat to Europe",
+   "detail": "The Financial Times reports that the Russian president vowed to expand the Crimea corridor and fortify Kaliningrad, and made a veiled nuclear threat to European countries. He also raised a fake call between UK prime minister Andy Burnham and French president Emmanuel Macron.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "3618778575df843b"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4ct5oebgc2e",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4ct5oebgc2e"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6a8d477872db",
+   "created_at": "2026-12-10T12:01:54Z"
+  },
   {
    "id": "29d393613be1",
    "ts": "2026-12-10T11:40:09Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "633aea81fc28",
    "created_at": "2026-12-01T13:50:52Z"
-  },
-  {
-   "id": "ad341c2dd6a9",
-   "ts": "2026-12-01T12:10:07Z",
-   "headline": "Gulf stock markets fall as the Saudi-Houthi conflict widens and naval attacks continue",
-   "detail": "Reuters reports that major Gulf stock markets fell in early trading on Tuesday. Traders cut positions as the conflict between Saudi Arabia and the Houthis widened and naval attacks continued.",
-   "category": "geopolitics",
-   "importance": 2,
-   "source_event_ids": [
-    "cf9ff9f0c8de7cf0"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3m7o6dj2j27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3m7o6dj2j27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0abb4f701993",
-   "created_at": "2026-12-01T12:10:55Z"
   }
  ]
 }
