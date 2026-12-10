@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T06:05:47Z",
+ "generated_at": "2026-12-10T06:25:41Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "382c7b859aae",
+   "ts": "2026-12-10T06:25:08Z",
+   "headline": "EU Council and European Parliament agree legal framework for the digital euro, including caps on holdings",
+   "detail": "The Council of the EU said on Thursday it had reached a deal with the European Parliament on legislation for a digital euro and on protecting cash. The deal includes limits on how many digital euros a user can hold in a wallet at any one time, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "8ea8e2b79226ef81"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4callbzg62k",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4callbzg62k"
+    }
+   ],
+   "model": "opus",
+   "run_id": "327d495b89de",
+   "created_at": "2026-12-10T06:25:41Z"
+  },
   {
    "id": "74c43ae0a452",
    "ts": "2026-12-10T06:05:04Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "ebf25a6bd783",
    "created_at": "2026-12-01T09:31:07Z"
-  },
-  {
-   "id": "3e8bdf1cf3dd",
-   "ts": "2026-12-01T09:00:19Z",
-   "headline": "EU governments and European Parliament provisionally agree to widen and tighten the carbon border levy",
-   "detail": "Reuters reports that on Tuesday EU countries reached a provisional deal with the European Parliament to strengthen the carbon border adjustment mechanism. The mechanism charges an emissions fee on imports of steel, cement, aluminium, fertilisers, electricity and hydrogen.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "8222b72aa81eedc4"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3lv2rcxgg27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3lv2rcxgg27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "65ca59be14b6",
-   "created_at": "2026-12-01T09:01:19Z"
   }
  ]
 }
