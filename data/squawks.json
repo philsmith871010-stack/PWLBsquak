@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T22:15:57Z",
+ "generated_at": "2026-12-10T22:45:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "09a55a23f6c7",
+   "ts": "2026-12-10T22:45:10Z",
+   "headline": "US budget deficit reaches $587bn in the first two months of fiscal 2027, up 28% on a year earlier",
+   "detail": "The US Treasury Department said on Thursday that the deficit widened by $129bn from the same period of fiscal 2026. It said tariff revenue fell sharply while spending on the military, healthcare and debt interest rose, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "cab2c5739db66d3a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4dxdzamfz27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4dxdzamfz27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "864935e34f2a",
+   "created_at": "2026-12-10T22:45:51Z"
+  },
   {
    "id": "e18836fff662",
    "ts": "2026-12-10T22:15:11Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "11f77cce8953",
    "created_at": "2026-12-02T06:35:45Z"
-  },
-  {
-   "id": "8ca9e3552aaa",
-   "ts": "2026-12-02T06:15:13Z",
-   "headline": "Oil extends gains on Wednesday after jumping more than $4 a barrel on Strait of Hormuz shipping attacks",
-   "detail": "Reuters reports that oil prices rose further on Wednesday after climbing more than $4 a barrel in the previous session. Attacks on shipping in the Strait of Hormuz raised concerns about supply.",
-   "category": "energy",
-   "importance": 2,
-   "source_event_ids": [
-    "beead12e2c6ca5c2"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3o4chyi3s27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3o4chyi3s27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e544739cce14",
-   "created_at": "2026-12-02T06:15:50Z"
   }
  ]
 }
