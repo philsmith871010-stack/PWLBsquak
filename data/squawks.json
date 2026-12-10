@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T17:10:53Z",
+ "generated_at": "2026-12-10T18:05:44Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "35cefde16a90",
+   "ts": "2026-12-10T18:05:05Z",
+   "headline": "US weekly jobless claims rise moderately, Reuters reports",
+   "detail": "Reuters says new US claims for unemployment benefits rose moderately last week. The report follows an unexpected fall in nonfarm payrolls in November.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "1193be35ebf65d29"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4dhp6j6vi27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4dhp6j6vi27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6f56f67bdfdf",
+   "created_at": "2026-12-10T18:05:44Z"
+  },
   {
    "id": "1ec48e19c4f0",
    "ts": "2026-12-10T17:10:12Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "33ba26f00e58",
    "created_at": "2026-12-01T17:05:47Z"
-  },
-  {
-   "id": "0864f1ea7749",
-   "ts": "2026-12-01T16:45:10Z",
-   "headline": "Wall Street brokerages expect at least one Fed rate hike in 2027, most as early as January, Reuters reports",
-   "detail": "Reuters reports that global brokerages expect the US Federal Reserve to raise rates by at least 25bp in 2027, with most forecasting a move as early as January. They cite inflation remaining above the Fed's target.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "0c3d820376948042"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3mozyfunk2n",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3mozyfunk2n"
-    }
-   ],
-   "model": "opus",
-   "run_id": "fed7bdf36b23",
-   "created_at": "2026-12-01T16:45:53Z"
   }
  ]
 }
