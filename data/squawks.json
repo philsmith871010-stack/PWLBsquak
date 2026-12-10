@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T14:51:02Z",
+ "generated_at": "2026-12-10T15:01:29Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "14fd244d54f9",
+   "ts": "2026-12-10T14:59:35Z",
+   "headline": "Trump says the US and China will extend their trade truce ahead of his meeting with Xi next week",
+   "detail": "The FT reports that US President Trump said the trade truce between the US and China will be extended. The decision comes before his meeting with Chinese President Xi Jinping next week.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "b27b071c51b10ba4"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4d5diku4l2d",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4d5diku4l2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4882d1d4c7d7",
+   "created_at": "2026-12-10T15:01:29Z"
+  },
   {
    "id": "458b967a5dcd",
    "ts": "2026-12-10T14:48:28Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "02b915d20147",
    "created_at": "2026-12-01T15:05:49Z"
-  },
-  {
-   "id": "de9212d6b440",
-   "ts": "2026-12-01T14:43:49Z",
-   "headline": "US is set to overhaul how energy infrastructure is developed, FT reports",
-   "detail": "The Financial Times reports that the US is close to major reforms to energy infrastructure development, which could release billions in investment. Environmental groups are divided because the reforms weaken some protections.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "dafd3a44ef9f6485"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3miayijue2o",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n3miayijue2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4a1d8e0a1ca2",
-   "created_at": "2026-12-01T14:45:51Z"
   }
  ]
 }
