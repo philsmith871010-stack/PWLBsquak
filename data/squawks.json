@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T20:15:51Z",
+ "generated_at": "2026-12-10T22:01:20Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "463d3d276953",
+   "ts": "2026-12-10T21:59:24Z",
+   "headline": "US Senate Republicans and Democrats move towards a narrow stopgap bill to avoid a weekend government shutdown",
+   "detail": "Reuters reports that on Thursday senators from both parties appeared to be converging on legislation that would extend federal funding beyond Friday's midnight deadline. The plan replaces efforts to agree a broader package, which have failed to win bipartisan support.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "cdfeded5b81f5294"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4dus6pxsk2c",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4dus6pxsk2c"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0dcacebf8df7",
+   "created_at": "2026-12-10T22:01:20Z"
+  },
   {
    "id": "29279a06e57b",
    "ts": "2026-12-10T20:15:10Z",
@@ -4254,27 +4275,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3nqc4dlse2k",
      "url": "https://bsky.app/profile/reuters.com/post/3n3nqc4dlse2k"
-    }
-   ],
-   "model": "opus",
-   "run_id": "65c65fc663e7",
-   "created_at": "2026-12-02T06:01:19Z"
-  },
-  {
-   "id": "a2df698db7a2",
-   "ts": "2026-12-01T23:43:35Z",
-   "headline": "Economists urge parliamentary inquiry to broaden experience on the BoE's Monetary Policy Committee",
-   "detail": "Submissions to a parliamentary inquiry call for an overhaul of the Bank of England's rate-setting committee, including a wider range of experience among members, the FT reports.",
-   "category": "boe",
-   "importance": 1,
-   "source_event_ids": [
-    "51af9968ecb3c23d"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3ngg6hrlo2l",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n3ngg6hrlo2l"
     }
    ],
    "model": "opus",
