@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T17:05:42Z",
+ "generated_at": "2026-12-11T17:31:05Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "563f9bd7f18e",
+   "ts": "2026-12-11T17:30:28Z",
+   "headline": "Reuters poll majority now expects BoE to raise Bank Rate to 4.25% on 17 December, reversing Thursday's narrow hold consensus",
+   "detail": "An updated Reuters poll shows a slim but growing majority of economists now expect the Bank of England to raise rates for a second meeting running on 17 December, taking Bank Rate to 4.25%. The poll published on Thursday had shown an equally narrow majority expecting a hold.",
+   "category": "boe",
+   "importance": 2,
+   "source_event_ids": [
+    "4ed5383644bba6dd"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4fwa7rwbv2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4fwa7rwbv2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f11c2954f9e1",
+   "created_at": "2026-12-11T17:31:05Z"
+  },
   {
    "id": "63f3d96e2952",
    "ts": "2026-12-11T17:05:08Z",
@@ -4272,27 +4293,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3r5jug62t2y",
      "url": "https://bsky.app/profile/reuters.com/post/3n3r5jug62t2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b4bfb00d7d2d",
-   "created_at": "2026-12-03T11:15:51Z"
-  },
-  {
-   "id": "d18891ece742",
-   "ts": "2026-12-03T10:50:20Z",
-   "headline": "UK private sector cuts jobs in November despite solid growth in activity, S&P Global PMI shows",
-   "detail": "S&P Global's monthly business survey shows UK private sector employment fell in November even as activity grew solidly, after little growth in October. City AM reported the figures.",
-   "category": "data",
-   "importance": 2,
-   "source_event_ids": [
-    "13cc49c1578eff45"
-   ],
-   "sources": [
-    {
-     "author": "cityam.com.web.brid.gy",
-     "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n3r5gf6pnfb2",
-     "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n3r5gf6pnfb2"
     }
    ],
    "model": "opus",
