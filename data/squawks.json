@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T06:05:46Z",
+ "generated_at": "2026-12-11T06:10:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "0a5513d6f778",
+   "ts": "2026-12-11T06:10:06Z",
+   "headline": "RBNZ's Williams says the weak New Zealand dollar is likely to add to inflation, with the scale depending on its drivers",
+   "detail": "Rebecca Williams, a member of the Reserve Bank of New Zealand's Monetary Policy Committee, told Reuters on Friday that the currency's weakness is likely to put some upward pressure on inflation. She said how large and lasting the effect is will depend on what is behind the decline.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "974fa14490e83af8"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4eq7mlyop2u",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4eq7mlyop2u"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f7ec710ce9c8",
+   "created_at": "2026-12-11T06:10:49Z"
+  },
   {
    "id": "3c3faa5afd50",
    "ts": "2026-12-11T06:05:05Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "098bf0ef40ff",
    "created_at": "2026-12-02T10:10:53Z"
-  },
-  {
-   "id": "c63ca3f0b540",
-   "ts": "2026-12-02T09:10:11Z",
-   "headline": "BoJ comes under pressure over its messaging and rate-hike plans as a hawkish Fed and strong dollar weigh on the yen, Reuters reports",
-   "detail": "Reuters reports that a hawkish Federal Reserve and a stronger dollar are increasing pressure on the Bank of Japan to take a firmer line in its communication and rate-hike plans to support the yen.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "24764b7f3c41a7f5"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3og3e5ahh2r",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3og3e5ahh2r"
-    }
-   ],
-   "model": "opus",
-   "run_id": "19d291504a17",
-   "created_at": "2026-12-02T09:10:51Z"
   }
  ]
 }
