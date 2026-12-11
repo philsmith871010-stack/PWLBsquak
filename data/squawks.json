@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T11:40:52Z",
+ "generated_at": "2026-12-11T12:40:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "0f3bf971ac89",
+   "ts": "2026-12-11T12:40:11Z",
+   "headline": "IEA data show Russian oil output down almost 9% between October and November, with refining at post-Soviet lows after Ukrainian strikes",
+   "detail": "Data from the International Energy Agency published on Friday show Russia's oil output fell by almost 9% from October to November. Ukrainian attacks pushed refining activity at the world's third-largest oil producer to its lowest level since the Soviet era, Reuters reports.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "2342df72bdcd9770"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ffz5jnw52b",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ffz5jnw52b"
+    }
+   ],
+   "model": "opus",
+   "run_id": "842ca4995e52",
+   "created_at": "2026-12-11T12:40:49Z"
+  },
   {
    "id": "fda93a3b3e42",
    "ts": "2026-12-11T11:40:11Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "5d771e743338",
    "created_at": "2026-12-02T21:55:42Z"
-  },
-  {
-   "id": "266483dd7f8a",
-   "ts": "2026-12-02T21:40:18Z",
-   "headline": "ECB chief economist Lane backs a rate hike at the next meeting, saying inflation has not yet peaked",
-   "detail": "ECB chief economist Philip Lane said on Wednesday that the ECB should raise rates at its next meeting. He said inflation has yet to peak and will still be above the 2% target in a year's time, Reuters reports.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "2b45a14efdffbbb6"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ppyo4sus26",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3ppyo4sus26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "079129a928f0",
-   "created_at": "2026-12-02T21:40:50Z"
   }
  ]
 }
