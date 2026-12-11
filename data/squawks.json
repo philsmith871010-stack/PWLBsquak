@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T08:01:12Z",
+ "generated_at": "2026-12-11T08:45:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a7da41251561",
+   "ts": "2026-12-11T08:45:14Z",
+   "headline": "Resolution Foundation says government's fiscal devolution plans could raise mayors' funding by a quarter",
+   "detail": "In new research on the government's fiscal devolution plans, the Resolution Foundation estimates that mayors' funding could rise by a quarter. It also says the plans would weaken the Treasury's control over spending.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "ed8fba403d245892"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4eyuz3b6b2t",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4eyuz3b6b2t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "24c90e233856",
+   "created_at": "2026-12-11T08:45:51Z"
+  },
+  {
+   "id": "eae72d88c753",
+   "ts": "2026-12-11T08:45:08Z",
+   "headline": "Standard Chartered now expects the BoE to raise rates next week, bringing forward its earlier call of a February 2027 hike",
+   "detail": "Standard Chartered has changed its Bank of England forecast and now expects a rate rise at next week's meeting rather than in February 2027, Reuters reports. The bank points to market pricing of an imminent hike and to resilient domestic activity.",
+   "category": "boe",
+   "importance": 2,
+   "source_event_ids": [
+    "1d4cd37121ecd90a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4eyutyr7f2r",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4eyutyr7f2r"
+    }
+   ],
+   "model": "opus",
+   "run_id": "24c90e233856",
+   "created_at": "2026-12-11T08:45:51Z"
+  },
   {
    "id": "b0dece2edc0a",
    "ts": "2026-12-11T08:00:24Z",
@@ -4256,48 +4298,6 @@
    "model": "opus",
    "run_id": "dced86c63a41",
    "created_at": "2026-12-02T17:10:52Z"
-  },
-  {
-   "id": "7a737cef2a8f",
-   "ts": "2026-12-02T16:05:10Z",
-   "headline": "ECB's Kocher says November's inflation fall does not change the outlook and a rate hike may be needed this month",
-   "detail": "ECB policymaker Martin Kocher told Reuters that the larger-than-expected fall in eurozone inflation in November does not fundamentally change the outlook. He said wages, food and energy pose upside risks that may require a rate hike this month.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "9a9b93bc6ce23ca9"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3p5bfnfw522",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3p5bfnfw522"
-    }
-   ],
-   "model": "opus",
-   "run_id": "622fdb0ecb3d",
-   "created_at": "2026-12-02T16:05:42Z"
-  },
-  {
-   "id": "c37229720527",
-   "ts": "2026-12-02T16:00:30Z",
-   "headline": "Most economists in Reuters poll expect the Fed to raise rates on 9 December and again in the first quarter of next year",
-   "detail": "A majority of economists polled by Reuters expect the Federal Reserve to raise its key rate on 9 December and again in the first quarter of next year. That would take the rate higher than the poll expected last month.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "0cbbce432c62f8fe"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3p4z23dqk2d",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3p4z23dqk2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d7c3d057bdf3",
-   "created_at": "2026-12-02T16:01:14Z"
   }
  ]
 }
