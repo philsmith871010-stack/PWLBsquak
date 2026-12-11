@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T13:01:16Z",
+ "generated_at": "2026-12-11T13:05:41Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "aec9e186d6a9",
+   "ts": "2026-12-11T13:03:15Z",
+   "headline": "Resolution Foundation says OBR forecasts make the 2020s the weakest decade for income growth on record",
+   "detail": "The Resolution Foundation, citing the latest OBR forecasts, says incomes will end the decade only 1.4% higher in 2030 than in 2020, the worst for any decade on record.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "2f40a45f90b51e7b"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4fhcfcnxs22",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4fhcfcnxs22"
+    }
+   ],
+   "model": "opus",
+   "run_id": "2bfbeb0ec399",
+   "created_at": "2026-12-11T13:05:41Z"
+  },
   {
    "id": "a27309d94ba3",
    "ts": "2026-12-11T13:01:10Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "071f3fcf8feb",
    "created_at": "2026-12-02T22:45:51Z"
-  },
-  {
-   "id": "4244a217be19",
-   "ts": "2026-12-02T22:05:13Z",
-   "headline": "ECB policymaker Moulin calls for an EU joint Treasury to issue common debt and create a benchmark European asset",
-   "detail": "French ECB policymaker Emmanuel Moulin said on Wednesday that the EU should set up a joint Treasury to issue debt that funds common projects and creates a benchmark European financial asset, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "f95c1c2475577a39"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3prf7hcve2r",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3prf7hcve2r"
-    }
-   ],
-   "model": "opus",
-   "run_id": "a24d07c1c245",
-   "created_at": "2026-12-02T22:05:53Z"
   }
  ]
 }
