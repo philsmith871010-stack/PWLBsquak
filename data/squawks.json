@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T09:31:04Z",
+ "generated_at": "2026-12-11T10:01:12Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "3780484e3826",
+   "ts": "2026-12-11T09:59:43Z",
+   "headline": "Yen loses almost all its intervention-driven gains and US Treasury buybacks fail to support Treasuries, FT reports",
+   "detail": "The Financial Times reports that the market effect of US Treasury Secretary Bessent's interventions is fading. It says the yen has given back nearly all the gains from intervention and that buybacks have not lifted US Treasuries.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "7fc247acd51ac980"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4f527c7cf2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4f527c7cf2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "eff99deab36a",
+   "created_at": "2026-12-11T10:01:12Z"
+  },
   {
    "id": "da82413e4648",
    "ts": "2026-12-11T09:28:17Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "246fbe8615b0",
    "created_at": "2026-12-02T17:50:52Z"
-  },
-  {
-   "id": "c00931598aed",
-   "ts": "2026-12-02T17:25:11Z",
-   "headline": "US Treasury moves to cut off UAE branches of Pakistan's United Bank Limited from dollar access over Iran sanctions evasion",
-   "detail": "Reuters reports that the US Treasury acted on Wednesday to cut the UAE branches of United Bank Limited off from US correspondent banking and dollar access. The Treasury says the branches helped move hundreds of millions of dollars in transactions to help Iran evade sanctions.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "9fb6676e23ee9a9a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3pbqhwi222b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3pbqhwi222b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "dea8d3ec8618",
-   "created_at": "2026-12-02T17:25:42Z"
   }
  ]
 }
