@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T07:15:48Z",
+ "generated_at": "2026-12-11T07:46:11Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ab33b5af0105",
+   "ts": "2026-12-11T07:44:40Z",
+   "headline": "Oil prices fall sharply as bets on further US rate rises push global markets lower on Friday",
+   "detail": "The FT reports that global markets fell on Friday as expectations of continued US rate rises prompted a sell-off in technology and AI-related stocks and sent oil prices sharply lower. The report gives no figures for the oil move.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "7f5354f457394000"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4eviqgh3n2j",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4eviqgh3n2j"
+    }
+   ],
+   "model": "opus",
+   "run_id": "fa5e969e3446",
+   "created_at": "2026-12-11T07:46:11Z"
+  },
   {
    "id": "da0f6cb916cb",
    "ts": "2026-12-11T07:13:29Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "10df1714c6cf",
    "created_at": "2026-12-02T15:35:44Z"
-  },
-  {
-   "id": "3164a52d8326",
-   "ts": "2026-12-02T14:50:13Z",
-   "headline": "US Treasury Secretary Bessent says sanctions campaign against Iran has stopped its oil trade and driven its currency to a record low",
-   "detail": "US Treasury Secretary Scott Bessent said the campaign to isolate Iran's economy is working. He said it has halted Iran's oil trade, pushed its currency to an all-time low and cut off its access to the networks it uses to move money, Reuters reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "a624e8c3083fc299"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3oz3eug4a2d",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3oz3eug4a2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c01030337b0d",
-   "created_at": "2026-12-02T14:50:48Z"
   }
  ]
 }
