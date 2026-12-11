@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T09:01:14Z",
+ "generated_at": "2026-12-11T09:31:04Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "da82413e4648",
+   "ts": "2026-12-11T09:28:17Z",
+   "headline": "UK nears final plans to raise tariffs on electric vehicles imported from China, FT reports",
+   "detail": "The Financial Times reports that the UK government is close to finalising plans for higher tariffs on Chinese electric vehicles. The report says the move would very likely mean higher prices for buyers of Chinese cars.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "f434a8544e228b4c"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4f3bytac32l",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4f3bytac32l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "3316402d3153",
+   "created_at": "2026-12-11T09:31:04Z"
+  },
   {
    "id": "5f3ad4cd61ee",
    "ts": "2026-12-11T09:00:28Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "dea8d3ec8618",
    "created_at": "2026-12-02T17:25:42Z"
-  },
-  {
-   "id": "409b70c5edbb",
-   "ts": "2026-12-02T17:15:16Z",
-   "headline": "EU governments and European Parliament agree deal to revise trans-European energy infrastructure rules",
-   "detail": "EU countries and the European Parliament agreed on Wednesday to revise the trans-European energy infrastructure regulation, Reuters reports. Under the deal, grid operators will have to spend part of their congestion income on infrastructure upgrades.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "0c6c3ed21d135f52"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3pb6qbusx2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3pb6qbusx2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "53c8e63afe54",
-   "created_at": "2026-12-02T17:16:10Z"
   }
  ]
 }
