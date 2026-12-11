@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T18:40:56Z",
+ "generated_at": "2026-12-11T18:45:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "06d6fe19ab93",
+   "ts": "2026-12-11T18:45:09Z",
+   "headline": "Houthis tell people to evacuate Saudi port of Jeddah and Riyadh financial district towers ahead of planned attacks",
+   "detail": "Reuters reports that Yemen's Iran-aligned Houthis on Friday told people to leave Saudi Arabia's Red Sea port of Jeddah and towers in Riyadh's financial district straight away. The group says it is planning military operations there. The report gives no market reaction.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "7b97f294ea93372a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4g2fqwmox22",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4g2fqwmox22"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1545502da55e",
+   "created_at": "2026-12-11T18:45:55Z"
+  },
   {
    "id": "285976909450",
    "ts": "2026-12-11T18:39:03Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "0d5aa19e386d",
    "created_at": "2026-12-03T13:41:01Z"
-  },
-  {
-   "id": "98447a615efb",
-   "ts": "2026-12-03T13:13:00Z",
-   "headline": "French bond spread narrows as oil prices ease, while CFTC data show euro short positions at levels last seen in 2011/12",
-   "detail": "An economist and market commentator reports that the French spread is falling sharply as lower oil prices feed through with a lag, while the euro keeps weakening. He says speculative euro shorts in CFTC data are back at the levels of the 2011/12 sovereign debt crisis.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "78ec85fb9c7a6426"
-   ],
-   "sources": [
-    {
-     "author": "robin-j-brooks.bsky.social",
-     "uri": "at://did:plc:ud2qlpa2iyw2yamklvfl246q/app.bsky.feed.post/3n3re4h3llk2g",
-     "url": "https://bsky.app/profile/robin-j-brooks.bsky.social/post/3n3re4h3llk2g"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6fea8e66702d",
-   "created_at": "2026-12-03T13:15:53Z"
   }
  ]
 }
