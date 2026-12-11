@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T13:31:11Z",
+ "generated_at": "2026-12-11T13:50:59Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "1e6e8842c523",
+   "ts": "2026-12-11T13:50:08Z",
+   "headline": "UK public inflation expectations rise in November, BoE/Savanta quarterly survey shows",
+   "detail": "The Bank of England's quarterly inflation attitudes survey, published on Friday, showed the public's inflation expectations increased in November. Reuters reports that rising energy prices and interest rates added to pressure on households.",
+   "category": "boe",
+   "importance": 2,
+   "source_event_ids": [
+    "0f007c421bdef668"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4fjw7rjps2y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4fjw7rjps2y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "08cc3a320615",
+   "created_at": "2026-12-11T13:50:59Z"
+  },
   {
    "id": "309bac656046",
    "ts": "2026-12-11T13:30:40Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "126265f25221",
    "created_at": "2026-12-03T06:05:47Z"
-  },
-  {
-   "id": "053b7f6fd5d5",
-   "ts": "2026-12-02T23:40:17Z",
-   "headline": "Canadian dollar reaches a six-day high as markets raise bets on Bank of Canada rate hikes",
-   "detail": "Reuters reports the Canadian dollar strengthened against the US dollar on Wednesday. It links the move to strong Canadian data and hawkish signals from Bank of Canada Governor Tiff Macklem, which have lifted expectations of rate hikes in recent days.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "d731952e3ed01080"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3pwp6wvzv2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3pwp6wvzv2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "62ce780c2e5d",
-   "created_at": "2026-12-03T06:01:13Z"
   }
  ]
 }
