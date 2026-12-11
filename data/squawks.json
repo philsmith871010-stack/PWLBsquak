@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T20:35:42Z",
+ "generated_at": "2026-12-11T20:50:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "9ca75a86dadd",
+   "ts": "2026-12-11T20:50:09Z",
+   "headline": "German lower house approves a fuel price cap alongside care and housing benefit reforms",
+   "detail": "Reuters reports that on Friday the Bundestag passed a fuel price cap, a long-term care reform and an overhaul of housing benefit, among other measures.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "5484b46b691b5604"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4gbfazvlz2r",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4gbfazvlz2r"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d52c6a3e8775",
+   "created_at": "2026-12-11T20:50:51Z"
+  },
   {
    "id": "8b387a6bb992",
    "ts": "2026-12-11T20:35:05Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "880233785b27",
    "created_at": "2026-12-03T17:40:51Z"
-  },
-  {
-   "id": "fb144740fabe",
-   "ts": "2026-12-03T17:30:37Z",
-   "headline": "US weekly jobless claims fall to their lowest level in 57-1/2 years",
-   "detail": "Reuters reports that the number of Americans filing new claims for unemployment benefits fell last week to the lowest in 57-1/2 years. It says the drop shows the US labour market is still holding up well.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "cb155eb4c6334039"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3rsj4arc52n",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3rsj4arc52n"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e9b1b44ed613",
-   "created_at": "2026-12-03T17:31:08Z"
   }
  ]
 }
