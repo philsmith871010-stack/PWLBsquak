@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T19:25:48Z",
+ "generated_at": "2026-12-11T19:45:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "f7407d76d998",
+   "ts": "2026-12-11T19:45:10Z",
+   "headline": "French PM Lecornu uses special constitutional power to push 2027 budget's tax section through lower house without a vote",
+   "detail": "Reuters reports that French Prime Minister Sebastien Lecornu used the constitutional power on Friday to pass the taxation part of the 2027 state budget bill through the divided National Assembly without a vote.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "073b82de2e0eea2b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4g5r2mlgm22",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4g5r2mlgm22"
+    }
+   ],
+   "model": "opus",
+   "run_id": "417941417949",
+   "created_at": "2026-12-11T19:45:49Z"
+  },
   {
    "id": "72a0713a2a62",
    "ts": "2026-12-11T19:25:04Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "266205d6847f",
    "created_at": "2026-12-03T16:10:54Z"
-  },
-  {
-   "id": "788ebb4b3872",
-   "ts": "2026-12-03T14:24:56Z",
-   "headline": "French government bonds rally to their lowest yields since September as right-wing candidate Lisnard rises in polls",
-   "detail": "The FT reports that French government bonds rallied, pushing yields to their lowest since September. Investors are hoping that right-wing presidential hopeful Lisnard's rise in the polls means a Le Pen-Mélenchon run-off can be avoided.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "52f21ae93a197aaf"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3ri53g3pr2h",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n3ri53g3pr2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5dce38b3bd02",
-   "created_at": "2026-12-03T14:25:56Z"
   }
  ]
 }
