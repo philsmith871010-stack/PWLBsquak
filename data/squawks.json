@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T11:35:44Z",
+ "generated_at": "2026-12-11T11:40:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "fda93a3b3e42",
+   "ts": "2026-12-11T11:40:11Z",
+   "headline": "Sinopec research unit says China's oil consumption fell in 2026, confirming last year as the peak for demand",
+   "detail": "Reuters reports a Sinopec research unit as saying that high prices caused by the Iran war sped up a fall in spending on petrol and diesel in China, the world's largest oil importer. The unit says this confirms last year as China's peak for oil demand.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "1295a1a6fa14bd7c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4fcntuvqx2d",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4fcntuvqx2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "213f82d4edf1",
+   "created_at": "2026-12-11T11:40:52Z"
+  },
   {
    "id": "4605ff5dbc25",
    "ts": "2026-12-11T11:35:06Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "079129a928f0",
    "created_at": "2026-12-02T21:40:50Z"
-  },
-  {
-   "id": "fbebcf51f10d",
-   "ts": "2026-12-02T21:15:18Z",
-   "headline": "Japan's finance minister Katayama to hold online talks with US Treasury Secretary Bessent on yen weakness, TV Asahi reports",
-   "detail": "Japanese broadcaster TV Asahi reported on Wednesday that Finance Minister Satsuki Katayama will meet US Treasury Secretary Scott Bessent online on Thursday to discuss the yen's recent weakness.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "bb15d1b5cf72db14"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3polxpio627",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3polxpio627"
-    }
-   ],
-   "model": "opus",
-   "run_id": "def738605c45",
-   "created_at": "2026-12-02T21:15:53Z"
   }
  ]
 }
