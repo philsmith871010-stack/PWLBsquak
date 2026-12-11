@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T10:01:12Z",
+ "generated_at": "2026-12-11T10:10:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "85250bc63083",
+   "ts": "2026-12-11T10:08:52Z",
+   "headline": "IFS says limiting revenue-sharing to basic rate income tax would likely leave London mayor's funding behind other mayors' over time",
+   "detail": "The Institute for Fiscal Studies has published a comment on who gains and loses under the government's current fiscal devolution plans. It says that restricting revenue-sharing to the basic rate of income tax would likely cause the Mayor of London's funding to fall behind that of other mayors over time.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "8cea221b1a49e30b"
+   ],
+   "sources": [
+    {
+     "author": "theifs.bsky.social",
+     "uri": "at://did:plc:migxim34fyw7yvdbzw5maym5/app.bsky.feed.post/3n4f5kl7hxn25",
+     "url": "https://bsky.app/profile/theifs.bsky.social/post/3n4f5kl7hxn25"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e28b934d7388",
+   "created_at": "2026-12-11T10:10:50Z"
+  },
   {
    "id": "3780484e3826",
    "ts": "2026-12-11T09:59:43Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "5cf7be5c87f0",
    "created_at": "2026-12-02T18:01:43Z"
-  },
-  {
-   "id": "ad1169cb2ce8",
-   "ts": "2026-12-02T17:48:45Z",
-   "headline": "Canada's chief US trade negotiator says Ottawa takes Trump's threat of new tariffs on Canadian goods seriously",
-   "detail": "Reuters reports that Canada's chief negotiator on US trade said on Wednesday that Ottawa is treating President Trump's threat of new tariffs seriously as it tries to reach a trade deal.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "250ea7359ef7a045"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3pd2mjcls2b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3pd2mjcls2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "246fbe8615b0",
-   "created_at": "2026-12-02T17:50:52Z"
   }
  ]
 }
