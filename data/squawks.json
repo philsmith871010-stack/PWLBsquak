@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T12:40:49Z",
+ "generated_at": "2026-12-11T13:01:16Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a27309d94ba3",
+   "ts": "2026-12-11T13:01:10Z",
+   "headline": "Dollar-yen moves back above 160 as higher US rates weigh on the yen",
+   "detail": "A market economist reports that USD/JPY has returned above 160, linking the move to rising US interest rates. This follows the yen giving up almost all of its intervention-driven gains.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "be4b4f718bec7604"
+   ],
+   "sources": [
+    {
+     "author": "robin-j-brooks.bsky.social",
+     "uri": "at://did:plc:ud2qlpa2iyw2yamklvfl246q/app.bsky.feed.post/3n4fh6nihkc2p",
+     "url": "https://bsky.app/profile/robin-j-brooks.bsky.social/post/3n4fh6nihkc2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d9a0fa83a89f",
+   "created_at": "2026-12-11T13:01:16Z"
+  },
   {
    "id": "0f3bf971ac89",
    "ts": "2026-12-11T12:40:11Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "a24d07c1c245",
    "created_at": "2026-12-02T22:05:53Z"
-  },
-  {
-   "id": "ba4047088711",
-   "ts": "2026-12-02T21:52:58Z",
-   "headline": "Prime Minister Burnham plans 150 small cost-of-living measures to ease pressure on households, FT reports",
-   "detail": "The Financial Times reports that the prime minister has stressed his commitment to everyday fixes aimed at easing household economic pressures. The report does not give costings or a timetable.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "f32dfa906e713204"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3pqpckasd2b",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n3pqpckasd2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5d771e743338",
-   "created_at": "2026-12-02T21:55:42Z"
   }
  ]
 }
