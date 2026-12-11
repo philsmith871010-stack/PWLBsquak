@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T18:16:02Z",
+ "generated_at": "2026-12-11T18:40:56Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "285976909450",
+   "ts": "2026-12-11T18:39:03Z",
+   "headline": "Healey pledges close scrutiny of UK fuel retailers after CMA finds higher pump prices where competition is weaker",
+   "detail": "A Competition and Markets Authority report shows drivers paying up to 12 pence a litre more in areas with less competition among fuel retailers, the FT reports. John Healey said the government would watch the sector closely.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "af6fa8eafd9bb3f1"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4g22to22u2b",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4g22to22u2b"
+    }
+   ],
+   "model": "opus",
+   "run_id": "109a0509d6a5",
+   "created_at": "2026-12-11T18:40:56Z"
+  },
   {
    "id": "f9c3f14b9b2b",
    "ts": "2026-12-11T18:13:02Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "6fea8e66702d",
    "created_at": "2026-12-03T13:15:53Z"
-  },
-  {
-   "id": "fefe7dd804b2",
-   "ts": "2026-12-03T13:05:10Z",
-   "headline": "Eurozone services growth stays sluggish in November as demand stalls for a second month, PMI shows",
-   "detail": "Reuters reports that a November survey found eurozone services growth was held back by high costs and political uncertainty. Demand for services stalled for a second month in a row.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "34323ca551e032b6"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3rdogvgtg2u",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3rdogvgtg2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "aaced0548e6d",
-   "created_at": "2026-12-03T13:05:54Z"
   }
  ]
 }
