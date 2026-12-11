@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T17:31:05Z",
+ "generated_at": "2026-12-11T17:35:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "489eeebbb69f",
+   "ts": "2026-12-11T17:31:35Z",
+   "headline": "Trump says Putin has agreed to a holiday ceasefire in Ukraine after a phone call",
+   "detail": "The US president said Russia's leader agreed to pause fighting in Ukraine over the holiday period following what he described as a productive phone call, the FT reports. No market reaction was reported.",
+   "category": "geopolitics",
+   "importance": 2,
+   "source_event_ids": [
+    "10bc00e7f61f0939"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4fwc7e7cp2r",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4fwc7e7cp2r"
+    }
+   ],
+   "model": "opus",
+   "run_id": "49b699cab2f3",
+   "created_at": "2026-12-11T17:35:50Z"
+  },
   {
    "id": "563f9bd7f18e",
    "ts": "2026-12-11T17:30:28Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "037387a1d22c",
    "created_at": "2026-12-03T12:46:04Z"
-  },
-  {
-   "id": "da4739364fad",
-   "ts": "2026-12-03T11:15:14Z",
-   "headline": "Indian banks build up liquidity buffers as bets grow on a larger-than-usual RBI rate hike on Friday",
-   "detail": "Indian lenders borrowed heavily through the Reserve Bank of India's liquidity-injection operations this week ahead of Friday's policy decision, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "145b0e9e58a9d974"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3r5jug62t2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3r5jug62t2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b4bfb00d7d2d",
-   "created_at": "2026-12-03T11:15:51Z"
   }
  ]
 }
