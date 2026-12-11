@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T19:45:49Z",
+ "generated_at": "2026-12-11T20:35:42Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "8b387a6bb992",
+   "ts": "2026-12-11T20:35:05Z",
+   "headline": "Fed's Goolsbee says the Fed may need to tighten further if inflation worsens, pointing to a rise in services prices",
+   "detail": "Chicago Fed President Austan Goolsbee said on Friday that a worrying rise in services prices, and signs that inflation is not cooling and may be picking up, could mean the Fed has to do more, Reuters reports.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "1f9d7d2ad405bb04"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4gakcy7hp27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4gakcy7hp27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "c7c0aeb18998",
+   "created_at": "2026-12-11T20:35:42Z"
+  },
   {
    "id": "f7407d76d998",
    "ts": "2026-12-11T19:45:10Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "e9b1b44ed613",
    "created_at": "2026-12-03T17:31:08Z"
-  },
-  {
-   "id": "ae66bd0b5442",
-   "ts": "2026-12-03T16:10:12Z",
-   "headline": "BoE allots a record £154.230 billion in its weekly short-term repo operation",
-   "detail": "The Bank of England said on Thursday it allotted £154.230 billion in seven-day funds at its weekly short-term repo operation. That beats last week's previous record of £146.887 billion.",
-   "category": "boe",
-   "importance": 2,
-   "source_event_ids": [
-    "679f9550db05eab1"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3rnzde7w32u",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3rnzde7w32u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "266205d6847f",
-   "created_at": "2026-12-03T16:10:54Z"
   }
  ]
 }
