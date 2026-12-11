@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T20:50:51Z",
+ "generated_at": "2026-12-11T21:31:07Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "375075b642f9",
+   "ts": "2026-12-11T21:30:32Z",
+   "headline": "Two incoming FOMC voters warn inflation may rise further, keeping Fed focus on price risks after Thursday's selloff",
+   "detail": "Reuters reports that two Fed policymakers who become voting members of the rate-setting committee next year pointed on Friday to strong demand and firms' plans to pass on wider cost pressures as reasons inflation could climb further. The remarks came despite Thursday's sharp market selloff.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "5f8069632f64871f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4gdnigwd727",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4gdnigwd727"
+    }
+   ],
+   "model": "opus",
+   "run_id": "956325ca3b03",
+   "created_at": "2026-12-11T21:31:07Z"
+  },
   {
    "id": "9ca75a86dadd",
    "ts": "2026-12-11T20:50:09Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "b19eb92cf599",
    "created_at": "2026-12-03T18:05:44Z"
-  },
-  {
-   "id": "0804448f6ada",
-   "ts": "2026-12-03T17:40:35Z",
-   "headline": "IFS says Scottish Budget 2027-28 reduces health and social care spending and weakens transparency",
-   "detail": "The Institute for Fiscal Studies has published its response to the Scottish Government's 2027-28 Budget. It says the Budget cuts spending on health and social care and is a step back on transparency.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "03b0d6ca8475ece4"
-   ],
-   "sources": [
-    {
-     "author": "theifs.bsky.social",
-     "uri": "at://did:plc:migxim34fyw7yvdbzw5maym5/app.bsky.feed.post/3n3rt2w56vn2l",
-     "url": "https://bsky.app/profile/theifs.bsky.social/post/3n3rt2w56vn2l"
-    }
-   ],
-   "model": "opus",
-   "run_id": "880233785b27",
-   "created_at": "2026-12-03T17:40:51Z"
   }
  ]
 }
