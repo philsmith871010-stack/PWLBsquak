@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T07:01:20Z",
+ "generated_at": "2026-12-11T07:15:48Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "da0f6cb916cb",
+   "ts": "2026-12-11T07:13:29Z",
+   "headline": "UK economy unexpectedly fails to grow in October",
+   "detail": "The FT reports that UK GDP did not grow in October, which was unexpected. The figure comes after several months of resilient activity.",
+   "category": "data",
+   "importance": 3,
+   "source_event_ids": [
+    "8ce56f018f686418"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4etqws4pe2a",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4etqws4pe2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a0d874e1e5e9",
+   "created_at": "2026-12-11T07:15:48Z"
+  },
   {
    "id": "8fc7f6c9ff4f",
    "ts": "2026-12-11T07:00:32Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "c01030337b0d",
    "created_at": "2026-12-02T14:50:48Z"
-  },
-  {
-   "id": "bb02b73151e7",
-   "ts": "2026-12-02T10:06:21Z",
-   "headline": "US Secretary of State Rubio says the Ukraine war risks spreading to other countries",
-   "detail": "Rubio made the remarks as NATO foreign ministers met in Brussels to discuss how to respond to Russian attacks on European soil, the FT reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "11e7aa1dd380eae1"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3oj7ri27j2u",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n3oj7ri27j2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "098bf0ef40ff",
-   "created_at": "2026-12-02T10:10:53Z"
   }
  ]
 }
