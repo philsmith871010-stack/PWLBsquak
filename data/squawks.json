@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T10:10:50Z",
+ "generated_at": "2026-12-11T11:35:44Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4605ff5dbc25",
+   "ts": "2026-12-11T11:35:06Z",
+   "headline": "French November inflation revised down to 3.1% on the EU-harmonised measure",
+   "detail": "French statistics office INSEE said on Friday that EU-harmonised consumer prices rose 3.1% year on year in November. That is 0.1 points lower than the preliminary estimate.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "6a62bce233bb006e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4fceqxqn42y",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4fceqxqn42y"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ac859c2dec0c",
+   "created_at": "2026-12-11T11:35:44Z"
+  },
+  {
+   "id": "2f2d63330990",
+   "ts": "2026-12-11T11:32:01Z",
+   "headline": "Brent falls more than 5% to a four-month low on hopes of Iran peace after Netanyahu's removal as Israeli PM",
+   "detail": "The FT reports that Brent crude fell more than 5% to a four-month low. The drop followed Netanyahu's removal as Israeli prime minister and a US House resolution to withdraw troops.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "f6e69276bd0efeb9"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4fc7auqjc2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4fc7auqjc2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ac859c2dec0c",
+   "created_at": "2026-12-11T11:35:44Z"
+  },
   {
    "id": "85250bc63083",
    "ts": "2026-12-11T10:08:52Z",
@@ -4256,48 +4298,6 @@
    "model": "opus",
    "run_id": "def738605c45",
    "created_at": "2026-12-02T21:15:53Z"
-  },
-  {
-   "id": "16d1d69901ab",
-   "ts": "2026-12-02T18:10:19Z",
-   "headline": "Trump to sign the energy permitting overhaul bill into law on Thursday, White House official says",
-   "detail": "A White House official told Reuters that President Trump will sign the bill on Thursday at the Interior Department. The bill, which has passed the House, aims to speed approvals for power plants, transmission lines, data centres and other large infrastructure projects.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "9d0b8481c18d7add"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3peb6d3ek2d",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3peb6d3ek2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d5838aeb9b8e",
-   "created_at": "2026-12-02T18:10:54Z"
-  },
-  {
-   "id": "224184f01591",
-   "ts": "2026-12-02T18:00:29Z",
-   "headline": "Citigroup now expects a 25bp Fed hike in January as well as a likely increase next week",
-   "detail": "Citigroup said on Wednesday it had added a January Fed hike of 25bp to its forecast, citing strong US economic data and steadier equity markets, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "67ce9e3c54b0d660"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3pdplousx2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3pdplousx2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5cf7be5c87f0",
-   "created_at": "2026-12-02T18:01:43Z"
   }
  ]
 }
