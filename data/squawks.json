@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T22:25:45Z",
+ "generated_at": "2026-12-11T22:46:01Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "0c4293f6589f",
+   "ts": "2026-12-11T22:45:09Z",
+   "headline": "Fed Governor Cook says more rate rises are needed to cool persistent inflation after backing this week's hike",
+   "detail": "Federal Reserve Governor Lisa Cook said on Friday that high and persistent inflation was why she supported this week's rate rise, and that further action is needed. She described the US job market as fairly stable, Reuters reports.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "50f4e3fa3201126d"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ghsvydzg2k",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ghsvydzg2k"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b711686e7444",
+   "created_at": "2026-12-11T22:46:01Z"
+  },
   {
    "id": "7d98f3a93991",
    "ts": "2026-12-11T22:24:04Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "f7dee465a158",
    "created_at": "2026-12-03T22:10:54Z"
-  },
-  {
-   "id": "b577e1dfc68f",
-   "ts": "2026-12-03T21:01:00Z",
-   "headline": "Mexico's Sheinbaum expects an interim deal cutting US tariffs on autos and metals before the G20 summit",
-   "detail": "Mexican President Claudia Sheinbaum said on Thursday her government is optimistic about an interim trade deal that would reduce US Section 232 tariffs on autos and metals. She expects it before the G20 leaders' summit, which the US hosts later this month, Reuters reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "3fac4bef3730b13b"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3s6bc3lw326",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3s6bc3lw326"
-    }
-   ],
-   "model": "opus",
-   "run_id": "3c978ea9a75e",
-   "created_at": "2026-12-03T21:01:13Z"
   }
  ]
 }
