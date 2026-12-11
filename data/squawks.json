@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T07:46:11Z",
+ "generated_at": "2026-12-11T08:01:12Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "b0dece2edc0a",
+   "ts": "2026-12-11T08:00:24Z",
+   "headline": "ECB expected to close the year with another rate rise at next week's meeting, Reuters preview says",
+   "detail": "Reuters says the European Central Bank meets next Thursday and is expected to raise interest rates again to end the year.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "71f9a07d9eb91dbf"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ewetpgnq27",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ewetpgnq27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "bd2b6f017c74",
+   "created_at": "2026-12-11T08:01:12Z"
+  },
   {
    "id": "ab33b5af0105",
    "ts": "2026-12-11T07:44:40Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "d7c3d057bdf3",
    "created_at": "2026-12-02T16:01:14Z"
-  },
-  {
-   "id": "c8c340ba68d6",
-   "ts": "2026-12-02T15:35:09Z",
-   "headline": "Sterling stays just above a 20-month low against the dollar ahead of BoE and Fed rate decisions this month",
-   "detail": "Reuters reports sterling held near a 20-month low against the dollar on Wednesday. This came a day after a Bank of England policymaker took a measured tone on further rate hikes, while strong US data supported the dollar.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "52977654c9b0a1ba"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3p3lptsin27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3p3lptsin27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "10df1714c6cf",
-   "created_at": "2026-12-02T15:35:44Z"
   }
  ]
 }
