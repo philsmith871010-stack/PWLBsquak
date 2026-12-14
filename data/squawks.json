@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T17:55:45Z",
+ "generated_at": "2026-12-14T19:25:42Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "b8545205bda1",
+   "ts": "2026-12-14T19:25:04Z",
+   "headline": "White House adviser says Fed Governor Cook is not under Justice Department investigation over her mortgage documents",
+   "detail": "Reuters reports that the committee President Trump appointed to judge whether there is cause to remove Fed Governor Lisa Cook has told her the Department of Justice is not actively investigating her alleged false statements on mortgage documents. Those allegations are central to Trump's attempt to fire her.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "f9680fb18811b939"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4nnzvjppw2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4nnzvjppw2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d36ee5d91f2a",
+   "created_at": "2026-12-14T19:25:42Z"
+  },
   {
    "id": "adb1fb4a6ad3",
    "ts": "2026-12-14T17:50:58Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "2cf86de0653e",
    "created_at": "2026-12-04T19:31:11Z"
-  },
-  {
-   "id": "a10a2366973b",
-   "ts": "2026-12-04T18:15:15Z",
-   "headline": "EU puts anti-subsidy duties on some Chinese tyre and lightweight thermal paper imports",
-   "detail": "The European Commission said on Friday it had imposed the duties on certain tyre and lightweight thermal paper imports from China. It said the aim was to protect European producers from what it called unfair subsidies.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "3f5c59152d38b90a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3ufhu3nmr2d",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3ufhu3nmr2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8452a5d88f0a",
-   "created_at": "2026-12-04T18:15:52Z"
   }
  ]
 }
