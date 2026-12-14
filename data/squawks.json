@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T16:35:43Z",
+ "generated_at": "2026-12-14T16:50:53Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "363ed2ab01b6",
+   "ts": "2026-12-14T16:50:13Z",
+   "headline": "Sterling slips against the dollar as markets look ahead to this week's Bank of England decision",
+   "detail": "Reuters reports sterling edged lower against the dollar on Monday, with the US currency close to a 21-month high, ahead of a week of central bank rate decisions that includes the Bank of England.",
+   "category": "boe",
+   "importance": 1,
+   "source_event_ids": [
+    "51a5ec3ba31b5f66"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4nfey5nop2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4nfey5nop2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "11f746066b01",
+   "created_at": "2026-12-14T16:50:53Z"
+  },
   {
    "id": "faf9e041232b",
    "ts": "2026-12-14T16:31:24Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "55f50a26e989",
    "created_at": "2026-12-04T15:15:51Z"
-  },
-  {
-   "id": "602b0ff7c20c",
-   "ts": "2026-12-04T15:10:15Z",
-   "headline": "ECB blog argues Europe must shift resources heavily to protect its AI champions from state-backed Chinese competition",
-   "detail": "A blog post published by the European Central Bank on Friday says Europe needs a large reallocation of resources to defend its few global leaders in AI against state-backed rivals from China, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "664e447c8f4a811b"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3u352agc422",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3u352agc422"
-    }
-   ],
-   "model": "opus",
-   "run_id": "429f359cd4c2",
-   "created_at": "2026-12-04T15:10:49Z"
   }
  ]
 }
