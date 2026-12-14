@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T08:50:49Z",
+ "generated_at": "2026-12-14T10:01:11Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d96ed280043c",
+   "ts": "2026-12-14T10:00:24Z",
+   "headline": "Burnham sets out new UK sanctions on Russia over cyber attack on the UK energy sector",
+   "detail": "Reuters reports that Prime Minister Andy Burnham said the UK is almost certain Russia carried out the cyber attack on the energy sector and announced new sanctions in response. The report gives no details of the measures.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "4255ef95f94b32a7"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4moi7b7l226",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4moi7b7l226"
+    }
+   ],
+   "model": "opus",
+   "run_id": "be8ff22bc01e",
+   "created_at": "2026-12-14T10:01:11Z"
+  },
   {
    "id": "16e44237f439",
    "ts": "2026-12-14T08:49:02Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "e0cc2bb3895c",
    "created_at": "2026-12-04T11:40:59Z"
-  },
-  {
-   "id": "305ba3b7bab3",
-   "ts": "2026-12-04T11:30:28Z",
-   "headline": "ECB Vice President Vujcic says early AI adoption could lift eurozone productivity sharply in coming years",
-   "detail": "ECB Vice President Boris Vujcic said on Friday that adopting AI early would raise eurozone productivity sharply, while warning that it would leave the bloc at risk of being cut off from technology developed elsewhere, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "cf6c7a1e6a118d65"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3totzwhvq27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3totzwhvq27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c62e0a9a8763",
-   "created_at": "2026-12-04T11:31:06Z"
   }
  ]
 }
