@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T17:10:56Z",
+ "generated_at": "2026-12-14T17:15:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "e8f0c6b3e3d1",
+   "ts": "2026-12-14T17:15:11Z",
+   "headline": "China says it will protect its interests after new US export controls on quantum and chip technology",
+   "detail": "China's commerce ministry said on Monday it would assess the impact of new US export controls on quantum and semiconductor technologies. It also said it would take the measures needed to protect its rights and interests.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "e874917414cb9e01"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ngrnd7ep2a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ngrnd7ep2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "32c050f7d793",
+   "created_at": "2026-12-14T17:15:50Z"
+  },
   {
    "id": "48d794940f12",
    "ts": "2026-12-14T17:10:08Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "e88d8c3c70e7",
    "created_at": "2026-12-04T17:35:52Z"
-  },
-  {
-   "id": "ecb5792d2d4f",
-   "ts": "2026-12-04T17:02:05Z",
-   "headline": "Resolution Foundation says OBR forecasts point to the weakest decade of income growth on record in the 2020s",
-   "detail": "The Resolution Foundation, citing the latest OBR forecasts, says incomes will be only 1.4% higher in 2030 than in 2020.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "1d93fa27e135f9ff"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n3ubezbl4z2f",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n3ubezbl4z2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ce5d7ddd8954",
-   "created_at": "2026-12-04T17:05:44Z"
   }
  ]
 }
