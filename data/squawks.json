@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T16:50:53Z",
+ "generated_at": "2026-12-14T17:05:45Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "418c1c23745c",
+   "ts": "2026-12-14T17:05:04Z",
+   "headline": "Canada's annual inflation slows to 2.4% in November from 3.1% in October as gasoline prices fall",
+   "detail": "Canadian data published on Monday show annual consumer price inflation eased to 2.4% in November from 3.1% in October, Reuters reports. The slowdown was driven by lower gasoline prices.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "dab102fc1bd5eeee"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ng7kmgqa2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ng7kmgqa2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "23e707eaf9ae",
+   "created_at": "2026-12-14T17:05:45Z"
+  },
   {
    "id": "363ed2ab01b6",
    "ts": "2026-12-14T16:50:13Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "0ce053f236e3",
    "created_at": "2026-12-04T16:45:54Z"
-  },
-  {
-   "id": "2e54f8bfc48b",
-   "ts": "2026-12-04T15:15:21Z",
-   "headline": "RBI proposes letting Indian banks issue general-purpose bonds to raise funds and manage liquidity",
-   "detail": "Reuters reports that the Reserve Bank of India on Friday proposed allowing lenders to issue general-purpose bonds. The aim is to give banks more flexibility to raise funds while deposit growth trails demand for credit.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "43f752a53989f063"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3u3g64pni2b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3u3g64pni2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "55f50a26e989",
-   "created_at": "2026-12-04T15:15:51Z"
   }
  ]
 }
