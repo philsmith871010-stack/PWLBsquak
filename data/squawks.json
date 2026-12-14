@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T10:01:11Z",
+ "generated_at": "2026-12-14T12:01:13Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "1695617f98f6",
+   "ts": "2026-12-14T12:00:25Z",
+   "headline": "IFS says Chancellor Healey must choose between public service cuts and higher spending totals at next year's Spending Review",
+   "detail": "The Institute for Fiscal Studies says the spending plans Chancellor John Healey took over from Rachel Reeves look harder and harder to deliver. The analysis appeared in Civil Service World.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "adf568f884488006"
+   ],
+   "sources": [
+    {
+     "author": "theifs.bsky.social",
+     "uri": "at://did:plc:migxim34fyw7yvdbzw5maym5/app.bsky.feed.post/3n4mv6sx7yn2d",
+     "url": "https://bsky.app/profile/theifs.bsky.social/post/3n4mv6sx7yn2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "42cb1d2ff3fa",
+   "created_at": "2026-12-14T12:01:13Z"
+  },
   {
    "id": "d96ed280043c",
    "ts": "2026-12-14T10:00:24Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "3eadd9772f8b",
    "created_at": "2026-12-04T12:05:48Z"
-  },
-  {
-   "id": "d480814bd355",
-   "ts": "2026-12-04T11:40:14Z",
-   "headline": "RBI Governor Malhotra sees no system-wide stress in India's gold loan market and calls for restraint on pledged-gold auctions",
-   "detail": "Reserve Bank of India Governor Sanjay Malhotra said on Friday that any strain in the gold loan market is limited to pockets. He said lenders should auction pledged gold only as a last resort, Reuters reported.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "987c935fcbb645e1"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tpfirtgg2n",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3tpfirtgg2n"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e0cc2bb3895c",
-   "created_at": "2026-12-04T11:40:59Z"
   }
  ]
 }
