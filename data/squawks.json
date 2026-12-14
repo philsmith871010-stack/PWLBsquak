@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T17:35:50Z",
+ "generated_at": "2026-12-14T17:41:02Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "518f9aded9a3",
+   "ts": "2026-12-14T17:40:13Z",
+   "headline": "OPEC report shows Saudi Arabia cut oil output by more than 10% in November amid tanker attacks around Hormuz",
+   "detail": "An OPEC report published on Monday shows Saudi Arabia, the top oil exporter, cut its production by more than 10% in November, Reuters reports. Attacks on tankers around the Strait of Hormuz continued for a second month during that period.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "e5105d8332325aeb"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ni6fvkge2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ni6fvkge2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e5125a753131",
+   "created_at": "2026-12-14T17:41:02Z"
+  },
   {
    "id": "be1934ec8d05",
    "ts": "2026-12-14T17:31:02Z",
@@ -4278,27 +4299,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3udsa7jpu2b",
      "url": "https://bsky.app/profile/reuters.com/post/3n3udsa7jpu2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "278abeba25b2",
-   "created_at": "2026-12-04T17:45:52Z"
-  },
-  {
-   "id": "521697146913",
-   "ts": "2026-12-04T17:44:43Z",
-   "headline": "White House adviser Hassett says he is intrigued by the idea that Fed rate cuts could lower inflation",
-   "detail": "National Economic Council Director Kevin Hassett pointed to an unorthodox argument that lower short-term interest rates could dampen inflation, Bloomberg reports. His remarks come ahead of the Fed's meeting next week.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "09749ca7d0a86c22"
-   ],
-   "sources": [
-    {
-     "author": "iankmsmith.ft.com",
-     "uri": "at://did:plc:xbzge44ocelaiqhwia6sns3l/app.bsky.feed.post/3n3udrahpx22m",
-     "url": "https://bsky.app/profile/iankmsmith.ft.com/post/3n3udrahpx22m"
     }
    ],
    "model": "opus",
