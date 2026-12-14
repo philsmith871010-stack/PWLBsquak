@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T08:40:46Z",
+ "generated_at": "2026-12-14T08:50:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "16e44237f439",
+   "ts": "2026-12-14T08:49:02Z",
+   "headline": "Trump says the US could launch further offensive operations against Iran to end the war",
+   "detail": "The US President spoke beside Saudi Defence Minister Prince Khalid bin Salman ahead of the G20 summit in Doral, Florida, Reuters reports. No market reaction was reported.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "7178b8a4d8c70f9e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4mkil3ais2n",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4mkil3ais2n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "3351d32743f7",
+   "created_at": "2026-12-14T08:50:49Z"
+  },
   {
    "id": "4289f9261ae6",
    "ts": "2026-12-14T08:40:05Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "c62e0a9a8763",
    "created_at": "2026-12-04T11:31:06Z"
-  },
-  {
-   "id": "9980d6e43f22",
-   "ts": "2026-12-04T11:05:10Z",
-   "headline": "RBI Governor Malhotra repeats the aim of keeping India's overnight call money rate in line with the policy rate",
-   "detail": "Reserve Bank of India Governor Sanjay Malhotra said on Friday that the central bank will aim to keep the weighted average overnight interbank call money rate as close as possible to its key policy rate.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "440c817db2d90add"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tngspnnc2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3tngspnnc2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4f9729b27b0d",
-   "created_at": "2026-12-04T11:05:43Z"
   }
  ]
 }
