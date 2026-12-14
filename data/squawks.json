@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T07:25:45Z",
+ "generated_at": "2026-12-14T07:31:03Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "98af74d186ca",
+   "ts": "2026-12-14T07:26:07Z",
+   "headline": "Burnham says Russian intelligence ran a cyber attack on the UK energy sector this summer",
+   "detail": "The FT reports Burnham as saying the cyber operation was linked to Russia's FSB security service. The FT says it marks a step up in Moscow's hybrid warfare campaign against Britain.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "4474d2ba755c8460"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4mfucesce2m",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4mfucesce2m"
+    }
+   ],
+   "model": "opus",
+   "run_id": "c080f2fb5a70",
+   "created_at": "2026-12-14T07:31:03Z"
+  },
   {
    "id": "c5e9acaad797",
    "ts": "2026-12-14T07:25:04Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "a7179db48c90",
    "created_at": "2026-12-04T10:45:51Z"
-  },
-  {
-   "id": "c8328e395502",
-   "ts": "2026-12-04T10:12:50Z",
-   "headline": "OECD gives the UK the biggest growth upgrade in the G7 and now expects 1.6% GDP growth this year",
-   "detail": "The OECD's latest forecasts raise its UK growth projection by more than for any other G7 economy and put 2026 GDP growth at 1.6% despite the Iran war, the FT reports.",
-   "category": "data",
-   "importance": 2,
-   "source_event_ids": [
-    "e65ab71e32054098"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n3tkj77cy52d",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n3tkj77cy52d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "63d31d121003",
-   "created_at": "2026-12-04T10:15:52Z"
   }
  ]
 }
