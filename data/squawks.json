@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T08:31:03Z",
+ "generated_at": "2026-12-14T08:40:46Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4289f9261ae6",
+   "ts": "2026-12-14T08:40:05Z",
+   "headline": "BoE looks set for a second rate rise in just over a month this week as Iran war threatens inflation, Reuters preview says",
+   "detail": "A Reuters preview says the Bank of England looks likely to raise interest rates this week, its second rise in just over a month. It adds that it is unclear whether the move will be enough to contain inflation risks from the Iran war.",
+   "category": "boe",
+   "importance": 1,
+   "source_event_ids": [
+    "285317142cb9fdf9"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4mjylaxfo2r",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4mjylaxfo2r"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8f840ab6ae92",
+   "created_at": "2026-12-14T08:40:46Z"
+  },
   {
    "id": "cb450594cbc0",
    "ts": "2026-12-14T08:30:33Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "4f9729b27b0d",
    "created_at": "2026-12-04T11:05:43Z"
-  },
-  {
-   "id": "73582cf72685",
-   "ts": "2026-12-04T10:50:14Z",
-   "headline": "Ofgem approves 16 long-duration renewable power storage projects",
-   "detail": "The UK energy regulator Ofgem gave approval on Friday to 16 projects that will store renewable electricity for release when it is needed. Reuters reports the projects are intended to reduce Britain's reliance on imported fossil fuels and strengthen energy security.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "d3905bd13f540870"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tmm3dict2n",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3tmm3dict2n"
-    }
-   ],
-   "model": "opus",
-   "run_id": "74145e9ca664",
-   "created_at": "2026-12-04T10:50:54Z"
   }
  ]
 }
