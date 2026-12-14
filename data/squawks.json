@@ -1,8 +1,98 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T06:25:46Z",
+ "generated_at": "2026-12-14T06:31:05Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d19f199cccd4",
+   "ts": "2026-12-14T06:15:07Z",
+   "headline": "Japan's upper house passes a temporary two-year cut in consumption tax on food",
+   "detail": "Japan's upper house passed a bill on Monday for the scheduled two-year cut in consumption tax on food items. Reuters reports that the cut will add strain to the country's public finances, which are already worsening.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "e64946f58896c54f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4mbvdzcxp2d",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4mbvdzcxp2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "87f9add65333",
+   "created_at": "2026-12-14T06:31:05Z"
+  },
+  {
+   "id": "50b28e547783",
+   "ts": "2026-12-14T06:14:18Z",
+   "headline": "Financial Stability Board sets out plan to gather data on leveraged hedge fund trades in government bonds",
+   "detail": "According to the FT, global regulators are looking harder at hedge fund trading in sovereign bond markets. The Financial Stability Board has presented a plan to collect data on leveraged trades, which it sees as a key risk to the financial system.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "48b7d4acc8ae6b80"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4mbtvb2z42h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4mbtvb2z42h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "87f9add65333",
+   "created_at": "2026-12-14T06:31:05Z"
+  },
+  {
+   "id": "2fa7eb389ab9",
+   "ts": "2026-12-14T04:08:19Z",
+   "headline": "China's Xi warns the EU against 'de-Sinicising' trade as the G20 summit opens",
+   "detail": "The FT reports that President Xi warned the EU against moving its trade away from China as the G20 summit opened in Florida. He also made a rare admission of trade imbalances with the bloc and said Europe would gain opportunities as China pushes domestic consumption over the next five years.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "79e591bae7eeb619",
+    "c1892cb0e4d83d8a"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4m2smfytc2e",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4m2smfytc2e"
+    },
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4m5pnespf2a",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4m5pnespf2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "87f9add65333",
+   "created_at": "2026-12-14T06:31:05Z"
+  },
+  {
+   "id": "4e389b67b592",
+   "ts": "2026-12-14T02:20:07Z",
+   "headline": "Trump says he may veto the US defence bill if it limits funding for the war against Iran",
+   "detail": "Reuters reports that US President Trump said on Sunday he may veto the defence authorisation bill if it includes limits on using money for the war against Iran.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "a1bfe009d211d340"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4lur4uktw2m",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4lur4uktw2m"
+    }
+   ],
+   "model": "opus",
+   "run_id": "87f9add65333",
+   "created_at": "2026-12-14T06:31:05Z"
+  },
   {
    "id": "8954fd0f203e",
    "ts": "2026-12-14T01:30:14Z",
@@ -4214,96 +4304,6 @@
    "model": "opus",
    "run_id": "c871c8f1d591",
    "created_at": "2026-12-04T09:05:44Z"
-  },
-  {
-   "id": "834d7025cb5f",
-   "ts": "2026-12-04T08:50:12Z",
-   "headline": "BoJ sees inflation risks rising next year but no wage-price spiral, sources say",
-   "detail": "People familiar with the Bank of Japan's thinking told Reuters it expects price pressures to grow next year because of high producer costs, renewed food inflation, a weak yen and large government spending. They said these risks could lead to more rate hikes than markets are pricing.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "2d60eed06c16b91a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tfvhqkp72u",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3tfvhqkp72u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "745867813555",
-   "created_at": "2026-12-04T08:51:04Z"
-  },
-  {
-   "id": "8b4bcbe95af4",
-   "ts": "2026-12-04T06:00:33Z",
-   "headline": "Dollar heads for a sixth straight weekly gain, its longest winning run in nearly two years, on Fed tightening bets",
-   "detail": "The dollar rose to a 21-month high on Friday as markets priced a more aggressive US tightening cycle and a crypto slump lifted safe-haven demand, Reuters reports. Separately, Indonesia's central bank said it remained in the market to support the rupiah after a new record low.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "effd17b3ead9600b",
-    "f5600e0838b9e505"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3t4g42tzn2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3t4g42tzn2y"
-    },
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3t2624tsq2b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3t2624tsq2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "decae02a94c6",
-   "created_at": "2026-12-04T06:05:43Z"
-  },
-  {
-   "id": "4d97607ed76f",
-   "ts": "2026-12-04T05:50:15Z",
-   "headline": "RBI raises rates by a larger-than-expected 50bp; Indian bonds and stocks fall while the rupee rallies",
-   "detail": "The Reserve Bank of India raised rates by 50bp, more than expected, to curb a recent surge in inflation, Reuters reports. Indian stocks and bonds fell after the decision and the rupee rallied.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "c3db2ed411f196d9"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3t3touj5v2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3t3touj5v2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "decae02a94c6",
-   "created_at": "2026-12-04T06:05:43Z"
-  },
-  {
-   "id": "d70e08787ac2",
-   "ts": "2026-12-04T04:30:28Z",
-   "headline": "Oil holds steady on Friday after falling more than 2% as rising US crude and fuel supplies ease Middle East supply fears",
-   "detail": "Reuters reports oil prices barely moved in Friday trading after a drop of more than 2%. Higher crude and fuel supplies in the US eased concerns about disruption to Middle East supply from the US-Israeli war with Iran.",
-   "category": "energy",
-   "importance": 2,
-   "source_event_ids": [
-    "4bd6e4d5285c437f"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3sxeyw7lg2t",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3sxeyw7lg2t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "1ba195d2e8f0",
-   "created_at": "2026-12-04T06:01:12Z"
   }
  ]
 }
