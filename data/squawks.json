@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T06:31:05Z",
+ "generated_at": "2026-12-14T07:05:40Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "eeed1bc6bf54",
+   "ts": "2026-12-14T07:05:04Z",
+   "headline": "Middle East oil exports appear stalled as Iranian tanker attacks reach further into the Gulf of Oman, Reuters commentary says",
+   "detail": "A Reuters commentary says Gulf crude exports seem to have stalled as Iran extends the range of its attacks on tankers deeper into the Gulf of Oman. It adds that the workarounds used so far to keep crude moving are reaching their logistical and economic limits.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "03c60c13ac1128c7"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4meonylww2u",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4meonylww2u"
+    }
+   ],
+   "model": "opus",
+   "run_id": "3b28c81f789a",
+   "created_at": "2026-12-14T07:05:40Z"
+  },
   {
    "id": "d19f199cccd4",
    "ts": "2026-12-14T06:15:07Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "e6b0c400a708",
    "created_at": "2026-12-04T10:05:43Z"
-  },
-  {
-   "id": "36803e23626b",
-   "ts": "2026-12-04T09:05:13Z",
-   "headline": "UK new car registrations rise about 5% year on year to the strongest November since 2017, SMMT says",
-   "detail": "The Society of Motor Manufacturers and Traders published preliminary industry data on Friday showing that new car registrations in Britain grew by about 5% compared with a year earlier, the best November since 2017.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "87ee03f84a20e0ab"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tgqcigzx22",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3tgqcigzx22"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c871c8f1d591",
-   "created_at": "2026-12-04T09:05:44Z"
   }
  ]
 }
