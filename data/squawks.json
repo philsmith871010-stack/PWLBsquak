@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T17:41:02Z",
+ "generated_at": "2026-12-14T17:50:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "55ef145742b1",
+   "ts": "2026-12-14T17:50:10Z",
+   "headline": "BoE Governor Bailey says AI must win public trust to deliver expected economic returns, likely needing some government regulation",
+   "detail": "Bank of England Governor Andrew Bailey made the remarks on Monday, Reuters reports. He said artificial intelligence must gain public trust to produce the returns its backers expect, which is likely to need some form of government regulation.",
+   "category": "boe",
+   "importance": 1,
+   "source_event_ids": [
+    "626cbda7bf200216"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4niq6sur72o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4niq6sur72o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6618f1ac0cff",
+   "created_at": "2026-12-14T17:50:55Z"
+  },
   {
    "id": "518f9aded9a3",
    "ts": "2026-12-14T17:40:13Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "8acb54c5dd2c",
    "created_at": "2026-12-04T18:10:51Z"
-  },
-  {
-   "id": "4dfdfbba5ccc",
-   "ts": "2026-12-04T17:45:16Z",
-   "headline": "Canada adds 23,900 jobs in November, its first gain since July, and unemployment falls to 6.4%",
-   "detail": "Statistics released on Friday show Canada's economy added a net 23,900 jobs in November after three months of losses. The unemployment rate fell to 6.4%.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "be6350fe8e1a2265"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3udsa7jpu2b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3udsa7jpu2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "278abeba25b2",
-   "created_at": "2026-12-04T17:45:52Z"
   }
  ]
 }
