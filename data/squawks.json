@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T12:01:13Z",
+ "generated_at": "2026-12-14T12:05:42Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "afe4204e920b",
+   "ts": "2026-12-14T12:05:05Z",
+   "headline": "German economy ministry expects only a modest recovery at year-end and sees no signs of a broader upturn",
+   "detail": "Germany's economy ministry said on Monday it expects only a modest economic recovery at the end of the year and sees no signs of a wider recovery at the turn of the year, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "d70de5f22ccff5be"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4mvh4yy652r",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4mvh4yy652r"
+    }
+   ],
+   "model": "opus",
+   "run_id": "632663c83678",
+   "created_at": "2026-12-14T12:05:42Z"
+  },
   {
    "id": "1695617f98f6",
    "ts": "2026-12-14T12:00:25Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "e31fb0f74177",
    "created_at": "2026-12-04T12:15:53Z"
-  },
-  {
-   "id": "a1d3cbd6f143",
-   "ts": "2026-12-04T12:05:09Z",
-   "headline": "Ofgem weighs barring Scottish wind farms from selling into the wholesale market when the grid is expected to be congested",
-   "detail": "An Ofgem director general told Bloomberg News on Friday that the regulator is considering rules to stop Scottish wind farms selling power into the wholesale market when the grid is expected to be too congested to carry it, Reuters reports.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "dd37647e549e932c"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tqs2lgif22",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3tqs2lgif22"
-    }
-   ],
-   "model": "opus",
-   "run_id": "3eadd9772f8b",
-   "created_at": "2026-12-04T12:05:48Z"
   }
  ]
 }
