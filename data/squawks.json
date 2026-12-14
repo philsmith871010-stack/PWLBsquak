@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T17:05:45Z",
+ "generated_at": "2026-12-14T17:10:56Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "48d794940f12",
+   "ts": "2026-12-14T17:10:08Z",
+   "headline": "Ifo institute lowers its German growth forecasts, citing the drag from higher energy prices",
+   "detail": "Germany's Ifo economic institute cut its growth forecast for the German economy on Monday, pointing to the toll from inflation and higher energy prices, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "b0c2f974e30406f6"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ngim5twr2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ngim5twr2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "424ba3cc5474",
+   "created_at": "2026-12-14T17:10:56Z"
+  },
   {
    "id": "418c1c23745c",
    "ts": "2026-12-14T17:05:04Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "ce5d7ddd8954",
    "created_at": "2026-12-04T17:05:44Z"
-  },
-  {
-   "id": "d902ea27fb9c",
-   "ts": "2026-12-04T16:45:21Z",
-   "headline": "US money market fund inflows reach a 6-1/2-year high as investors price in Fed rate hikes",
-   "detail": "Reuters reports a surge in inflows to US money market funds in the week to 2 December. It says investors were weighing the chance of higher Federal Reserve rates and fresh volatility in AI-related technology stocks.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "493cacbf01aa51ca"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3uah3cv6u2b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3uah3cv6u2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0ce053f236e3",
-   "created_at": "2026-12-04T16:45:54Z"
   }
  ]
 }
