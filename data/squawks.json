@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T20:31:06Z",
+ "generated_at": "2026-12-14T21:25:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "e52928547e49",
+   "ts": "2026-12-14T21:25:05Z",
+   "headline": "Trump says US is working on a deal with China to export US crude oil for refining there",
+   "detail": "US President Donald Trump said on Monday that the US is working on a deal with Beijing to export crude oil to China for refining, Reuters reports. It would be the first such shipments since early 2025.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "4b99f90bee64d768"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4nuqipksx2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4nuqipksx2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "c2e0277d2004",
+   "created_at": "2026-12-14T21:25:52Z"
+  },
   {
    "id": "ae12eaf71a88",
    "ts": "2026-12-14T20:26:14Z",
@@ -4284,27 +4305,6 @@
      "author": "cityam.com.web.brid.gy",
      "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n42botlpybl2",
      "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n42botlpybl2"
-    }
-   ],
-   "model": "opus",
-   "run_id": "7d17a8aaa516",
-   "created_at": "2026-12-07T06:25:48Z"
-  },
-  {
-   "id": "08ab8bc33695",
-   "ts": "2026-12-06T22:25:12Z",
-   "headline": "ECB's Moulin says the bank will probably need to raise rates again this month, but any move would be measured",
-   "detail": "ECB Governing Council member Emmanuel Moulin said on Sunday that another rate rise this month is likely. He added that the move would be measured because there are signs inflation could cool quickly.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "1ee4b8eeb8ba1f18"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3zuemiry52d",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3zuemiry52d"
     }
    ],
    "model": "opus",
