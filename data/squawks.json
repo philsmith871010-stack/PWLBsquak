@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T19:40:49Z",
+ "generated_at": "2026-12-14T20:05:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "781cb29a21d1",
+   "ts": "2026-12-14T20:05:06Z",
+   "headline": "St Louis Fed President Musalem says US rates need to rise through the spring to bring inflation under control",
+   "detail": "Speaking to CNBC on Monday, St Louis Fed President Alberto Musalem said the Federal Reserve has not yet created financial conditions that weigh on growth, according to Reuters.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "2062ffd4a9d7efea"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4nqbi3a7n2a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4nqbi3a7n2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "c06d1fd6c4af",
+   "created_at": "2026-12-14T20:05:51Z"
+  },
   {
    "id": "b5764099b9c5",
    "ts": "2026-12-14T19:36:25Z",
@@ -4289,27 +4310,6 @@
    "model": "opus",
    "run_id": "411f42d360db",
    "created_at": "2026-12-04T20:50:56Z"
-  },
-  {
-   "id": "2bfb2df8aea3",
-   "ts": "2026-12-04T20:45:17Z",
-   "headline": "US consumer sentiment rises for a second month in early December, though households remain unhappy about living costs",
-   "detail": "A survey published on Friday showed US consumer sentiment improved again in early December, Reuters reports. Households still reported dissatisfaction with the higher cost of living.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "11be6e796996bfa9"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3unu4oyqv2n",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3unu4oyqv2n"
-    }
-   ],
-   "model": "opus",
-   "run_id": "98b07ff2e224",
-   "created_at": "2026-12-04T20:45:54Z"
   }
  ]
 }
