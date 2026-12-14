@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T16:01:14Z",
+ "generated_at": "2026-12-14T16:35:43Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "faf9e041232b",
+   "ts": "2026-12-14T16:31:24Z",
+   "headline": "Resolution Foundation says government's Your First Home scheme will help few families who could not already buy a home",
+   "detail": "The Resolution Foundation's Housing Outlook says the scheme would halve the deposit on a new-build home in England and cut lenders' income requirements by 18%. It finds the scheme would help few families onto the property ladder who could not already buy, and gives three reasons.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "b634d9bb5c840063"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4nedeaiaj22",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4nedeaiaj22"
+    }
+   ],
+   "model": "opus",
+   "run_id": "918812c91507",
+   "created_at": "2026-12-14T16:35:43Z"
+  },
   {
    "id": "e4f1c654d125",
    "ts": "2026-12-14T16:00:56Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "429f359cd4c2",
    "created_at": "2026-12-04T15:10:49Z"
-  },
-  {
-   "id": "842509b0075e",
-   "ts": "2026-12-04T13:40:21Z",
-   "headline": "US State Department warns UK against extending the BBC licence fee to streaming service users",
-   "detail": "Reuters reports that the US State Department told Britain that applying the levy that funds the BBC to users of streaming services such as Netflix would discriminate against US companies.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "b6c0a9bfbb205723"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tw4buvep2n",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3tw4buvep2n"
-    }
-   ],
-   "model": "opus",
-   "run_id": "798572f7e96b",
-   "created_at": "2026-12-04T13:40:57Z"
   }
  ]
 }
