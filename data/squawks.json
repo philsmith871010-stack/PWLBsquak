@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T12:05:42Z",
+ "generated_at": "2026-12-14T13:05:53Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a71ec4a5fb93",
+   "ts": "2026-12-14T13:05:06Z",
+   "headline": "ONS to start publishing seasonally adjusted monthly CPI figures from Wednesday",
+   "detail": "The UK statistics office said on Monday it will release seasonally adjusted month-on-month consumer price inflation data from Wednesday, alongside the existing unadjusted monthly measures, Reuters reports.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "662138a45fcf3a04"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4myshftby2m",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4myshftby2m"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ec149eadc5db",
+   "created_at": "2026-12-14T13:05:53Z"
+  },
   {
    "id": "afe4204e920b",
    "ts": "2026-12-14T12:05:05Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "9b92a3819d14",
    "created_at": "2026-12-04T12:40:51Z"
-  },
-  {
-   "id": "bddcfefe34ce",
-   "ts": "2026-12-04T12:15:16Z",
-   "headline": "Kremlin says negotiating with Europeans is hard to imagine as its row with the UK and France over a call 'transcript' escalates",
-   "detail": "Reuters reports that the Kremlin made the remarks during an escalating dispute with the UK and France. The row is over what is said to be a transcript of a call between the British and French leaders.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "f2a06a20728c76ff"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n3tre5sagq26",
-     "url": "https://bsky.app/profile/reuters.com/post/3n3tre5sagq26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e31fb0f74177",
-   "created_at": "2026-12-04T12:15:53Z"
   }
  ]
 }
