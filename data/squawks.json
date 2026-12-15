@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T09:05:44Z",
+ "generated_at": "2026-12-15T10:05:41Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "cfb3e73a2643",
+   "ts": "2026-12-15T10:05:09Z",
+   "headline": "China's November refinery throughput falls 3.1% on the year while crude imports recover to prewar levels",
+   "detail": "Reuters calculations based on official Chinese data released on Tuesday show refinery throughput fell 3.1% year on year in November. Crude imports rose back to prewar levels, which led to a jump in the implied stock build.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "4b23981eb65e266d"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4p77m25fm24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4p77m25fm24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "af7dae6c7cea",
+   "created_at": "2026-12-15T10:05:41Z"
+  },
   {
    "id": "abbf19194c40",
    "ts": "2026-12-15T09:03:50Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "e95c43d8db89",
    "created_at": "2026-12-07T16:35:57Z"
-  },
-  {
-   "id": "72304d042501",
-   "ts": "2026-12-07T16:18:49Z",
-   "headline": "UK PM Burnham promises Ukraine new missiles as Zelenskyy visits",
-   "detail": "The Financial Times reports that Burnham pledged new missiles to Ukraine during a visit by President Zelenskyy. The pledge comes as supplies of US-made Patriot missiles run low and Russia steps up its bombardment of Kyiv and other cities.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "292721833613e171"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n43qefr7qf2b",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n43qefr7qf2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "610fb59715a1",
-   "created_at": "2026-12-07T16:20:58Z"
   }
  ]
 }
