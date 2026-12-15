@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T08:15:49Z",
+ "generated_at": "2026-12-15T08:20:48Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "db77f6f1e8b5",
+   "ts": "2026-12-15T08:17:20Z",
+   "headline": "FCA abandons its £9.1bn motor finance compensation scheme, the FT reports",
+   "detail": "The FT reports that the Financial Conduct Authority will stop defending legal challenges to its £9.1bn car finance compensation scheme and is dropping the scheme.",
+   "category": "boe",
+   "importance": 1,
+   "source_event_ids": [
+    "7ea3a6b14c420510"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4oz6smmi423",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4oz6smmi423"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a08e4c4a6998",
+   "created_at": "2026-12-15T08:20:48Z"
+  },
   {
    "id": "6aab5090442e",
    "ts": "2026-12-15T08:15:12Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "9615966c8340",
    "created_at": "2026-12-07T14:45:53Z"
-  },
-  {
-   "id": "b1468a9240fc",
-   "ts": "2026-12-07T13:10:13Z",
-   "headline": "UBS brings forward its call for the next BoE rate hike to December 2026 from February 2027",
-   "detail": "UBS Global Research said on Monday that it now expects the Bank of England's next rate increase in December 2026 rather than February 2027. It gave higher inflation and hawkish remarks from US Federal Reserve officials as its reasons, Reuters reports.",
-   "category": "boe",
-   "importance": 2,
-   "source_event_ids": [
-    "13de6b151878d611"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n43ft65gfh26",
-     "url": "https://bsky.app/profile/reuters.com/post/3n43ft65gfh26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "9a261a77546a",
-   "created_at": "2026-12-07T13:10:51Z"
   }
  ]
 }
