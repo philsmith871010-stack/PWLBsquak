@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T06:10:47Z",
+ "generated_at": "2026-12-15T06:40:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "f5812bce9a5e",
+   "ts": "2026-12-15T06:40:13Z",
+   "headline": "Bank of Japan expected to raise rates to a 31-year high on Friday and point to further hikes, Reuters reports",
+   "detail": "Reuters reports the Bank of Japan is set to raise interest rates to a 31-year high on Friday. It is also expected to say financial conditions remain loose, leaving room for more hikes next year to stop inflation overshooting its 2% target.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "3c6d93db495ee8b9"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4otr5nzec2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4otr5nzec2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f8d0530b2946",
+   "created_at": "2026-12-15T06:40:51Z"
+  },
   {
    "id": "f7a685609722",
    "ts": "2026-12-15T06:09:05Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "c0cf1ad2f599",
    "created_at": "2026-12-07T12:35:43Z"
-  },
-  {
-   "id": "d58b3b83a034",
-   "ts": "2026-12-07T12:00:18Z",
-   "headline": "Tatneft becomes the latest Russian oil company to cap fuel sales nationwide as Ukrainian strikes hit refinery output",
-   "detail": "Reuters reports that Russian oil major Tatneft is limiting customers to 50 litres of gasoline per visit across the country. The move follows Ukrainian attacks on oil refineries that have disrupted fuel production.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "54af4fa835bcfcbd"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n43bw4yetr2r",
-     "url": "https://bsky.app/profile/reuters.com/post/3n43bw4yetr2r"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8101d031a12a",
-   "created_at": "2026-12-07T12:01:17Z"
   }
  ]
 }
