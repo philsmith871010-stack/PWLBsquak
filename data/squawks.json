@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T06:01:15Z",
+ "generated_at": "2026-12-15T06:05:43Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "280522e18fd0",
+   "ts": "2026-12-15T05:30:23Z",
+   "headline": "China's new home prices fall again in November despite gains in major cities",
+   "detail": "Reuters reports that China's new home prices kept falling in November as weak consumer confidence held back demand, although there were signs of improvement in major cities.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "f9a2f94cd42a51f5"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4opubqirm2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4opubqirm2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5a5e3394f742",
+   "created_at": "2026-12-15T06:05:43Z"
+  },
+  {
+   "id": "4284aaddb515",
+   "ts": "2026-12-15T05:00:21Z",
+   "headline": "Saudi-led coalition says it intercepted a Houthi ballistic missile fired at Riyadh",
+   "detail": "The Saudi-led military coalition said early on Tuesday that it had intercepted and destroyed a ballistic missile launched by Yemen's Houthis towards the Saudi capital. A Reuters witness reported hearing a boom in Riyadh.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "be6f0a571e1db293"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4oo6l6w2m2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4oo6l6w2m2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5a5e3394f742",
+   "created_at": "2026-12-15T06:05:43Z"
+  },
   {
    "id": "1e0d333d6be7",
    "ts": "2026-12-15T04:37:02Z",
@@ -4262,48 +4304,6 @@
    "model": "opus",
    "run_id": "68369537237e",
    "created_at": "2026-12-07T09:50:52Z"
-  },
-  {
-   "id": "baaf508ab034",
-   "ts": "2026-12-07T09:45:12Z",
-   "headline": "UK house prices rise month on month in November for the first time since June, Lloyds says",
-   "detail": "Lloyds reported on Monday that British house prices rose in November for the first time since June. The lender said higher mortgage costs linked to the war in Iran are putting pressure on buyers and sellers.",
-   "category": "data",
-   "importance": 2,
-   "source_event_ids": [
-    "b1dcfa3827d883f0"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n432ekjglq26",
-     "url": "https://bsky.app/profile/reuters.com/post/3n432ekjglq26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "90eadc7999f5",
-   "created_at": "2026-12-07T09:45:51Z"
-  },
-  {
-   "id": "e1b32aba2738",
-   "ts": "2026-12-07T09:40:13Z",
-   "headline": "German industrial orders unexpectedly fall in October",
-   "detail": "Reuters reports that German industrial orders fell unexpectedly in October. Economists say this adds to signs that weak demand is weighing on Germany's economy in the fourth quarter.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "faf9a7cd53abf9ca"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4323nur4q2b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4323nur4q2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5c63eb18f01d",
-   "created_at": "2026-12-07T09:40:54Z"
   }
  ]
 }
