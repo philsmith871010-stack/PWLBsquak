@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T08:20:48Z",
+ "generated_at": "2026-12-15T08:45:56Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "fbbb1563ee7e",
+   "ts": "2026-12-15T08:45:11Z",
+   "headline": "Bank of Korea expects inflation to stay above its 2% target for a considerable period before easing next year",
+   "detail": "South Korea's central bank said on Tuesday it expects consumer inflation to remain above its 2.00% target for some time, citing lingering cost pass-through and rising demand-side pressures, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "9cb4b86ac195bee8"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4p2qm23l22a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4p2qm23l22a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "17486f28d5b8",
+   "created_at": "2026-12-15T08:45:56Z"
+  },
   {
    "id": "db77f6f1e8b5",
    "ts": "2026-12-15T08:17:20Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "d06535a283f7",
    "created_at": "2026-12-07T15:11:00Z"
-  },
-  {
-   "id": "f85e629b2678",
-   "ts": "2026-12-07T14:45:11Z",
-   "headline": "ECB presidency candidate Hernandez de Cos appears at an EU hearing",
-   "detail": "Reuters is streaming the hearing of Hernandez de Cos, a candidate for the ECB presidency, live on Monday. No remarks from the hearing were reported in the post.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "f3b2e451b10733cc"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n43l4y26gk2h",
-     "url": "https://bsky.app/profile/reuters.com/post/3n43l4y26gk2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "9615966c8340",
-   "created_at": "2026-12-07T14:45:53Z"
   }
  ]
 }
