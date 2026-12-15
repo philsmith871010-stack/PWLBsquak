@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T12:40:52Z",
+ "generated_at": "2026-12-15T13:11:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "713a21bab0ad",
+   "ts": "2026-12-15T13:10:13Z",
+   "headline": "South African inflation picks up in November on higher transport and fuel costs",
+   "detail": "Reuters reports that South African consumer price inflation rose in November, mainly because of higher transport costs as fuel prices stayed high. Economists are split on the outlook for interest rates next year.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "3e9eb9d44787eb54"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4pjkjoerk2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4pjkjoerk2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4f5db0c0a5e0",
+   "created_at": "2026-12-15T13:11:00Z"
+  },
   {
    "id": "b2d87ac8c1a8",
    "ts": "2026-12-15T12:36:10Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "887211616109",
    "created_at": "2026-12-07T21:45:55Z"
-  },
-  {
-   "id": "c242feaa56e0",
-   "ts": "2026-12-07T21:31:14Z",
-   "headline": "UK calls on India to settle the Scotch whisky tariff dispute without delay",
-   "detail": "The UK has demanded that India immediately resolve the dispute over its tariffs on bulk Scotch, the FT reports. The issue is expected to come up in talks this week between Chancellor John Healey and his Indian counterpart.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "2e6f0150925759fa"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n44bt2q7s72u",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n44bt2q7s72u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "a25f9d397a2a",
-   "created_at": "2026-12-07T21:35:43Z"
   }
  ]
 }
