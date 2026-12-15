@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T14:10:54Z",
+ "generated_at": "2026-12-15T15:10:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "293b70d83b58",
+   "ts": "2026-12-15T15:10:16Z",
+   "headline": "Saudi energy minister says OPEC+ will hold off setting output quotas until security problems disrupting crude exports are resolved",
+   "detail": "Saudi Energy Minister Prince Abdulaziz bin Salman said on Tuesday that the OPEC+ group would not set production quotas while security problems continue to disrupt crude exports, Reuters reports.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "de568ec8a7f170ac"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4pqb6yvxy2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4pqb6yvxy2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a77fe6d6e7bc",
+   "created_at": "2026-12-15T15:10:51Z"
+  },
   {
    "id": "f547b35b7f3c",
    "ts": "2026-12-15T14:10:14Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "dbb6b1766470",
    "created_at": "2026-12-07T22:45:54Z"
-  },
-  {
-   "id": "779c10f34206",
-   "ts": "2026-12-07T22:09:29Z",
-   "headline": "Conservatives pledge to cut stamp duty on share purchases and overhaul Isas",
-   "detail": "The FT reports that Conservative leader Kemi Badenoch and shadow chancellor Andrew Griffith have set out the pledges as they try to regain support in the City of London.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "9749c845cb02bead"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n44dxhebnq2r",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n44dxhebnq2r"
-    }
-   ],
-   "model": "opus",
-   "run_id": "a718da454180",
-   "created_at": "2026-12-07T22:10:52Z"
   }
  ]
 }
