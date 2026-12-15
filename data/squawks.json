@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T08:45:56Z",
+ "generated_at": "2026-12-15T09:05:44Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "abbf19194c40",
+   "ts": "2026-12-15T09:03:50Z",
+   "headline": "Resolution Foundation says UK real regular weekly earnings fell in the 12 months to October, the fourth real pay squeeze since the…",
+   "detail": "In its response to this morning's ONS labour market figures, the Resolution Foundation said the fall in real regular weekly earnings began in July.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "e9f21c145f2a9770"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4p3rxiiub26",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4p3rxiiub26"
+    }
+   ],
+   "model": "opus",
+   "run_id": "7d13adbeb5e9",
+   "created_at": "2026-12-15T09:05:44Z"
+  },
   {
    "id": "fbbb1563ee7e",
    "ts": "2026-12-15T08:45:11Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "610fb59715a1",
    "created_at": "2026-12-07T16:20:58Z"
-  },
-  {
-   "id": "24962e94cab3",
-   "ts": "2026-12-07T15:10:18Z",
-   "headline": "OPEC+ will keep its current crude output quotas into 2027, says Russia's Deputy PM Novak",
-   "detail": "Russian Deputy Prime Minister Alexander Novak told local news agencies at the weekend that OPEC+ will continue with its current oil output quotas into 2027, Reuters reports.",
-   "category": "energy",
-   "importance": 2,
-   "source_event_ids": [
-    "b7ebe439c85bfecc"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n43mjvanlm27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n43mjvanlm27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d06535a283f7",
-   "created_at": "2026-12-07T15:11:00Z"
   }
  ]
 }
