@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T13:40:53Z",
+ "generated_at": "2026-12-15T14:10:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "f547b35b7f3c",
+   "ts": "2026-12-15T14:10:14Z",
+   "headline": "Sterling touches a fresh 20-month low before steadying after cooler UK jobs data",
+   "detail": "Reuters reports that sterling fell to a new 20-month low on Tuesday and then steadied as traders weighed UK employment figures that came in cooler than expected. The move comes ahead of the Bank of England's policy meeting this week.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "359b9882e72347bf"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4pmvtjayo2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4pmvtjayo2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "2774f0cc2ec4",
+   "created_at": "2026-12-15T14:10:54Z"
+  },
   {
    "id": "1c2f987373c9",
    "ts": "2026-12-15T13:39:11Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "a718da454180",
    "created_at": "2026-12-07T22:10:52Z"
-  },
-  {
-   "id": "25f367ee8669",
-   "ts": "2026-12-07T22:00:53Z",
-   "headline": "Italy's economy minister likens big-tech debt issuance to the run-up to the 2008 financial crisis",
-   "detail": "On Monday, Italy's economy minister compared heavy borrowing by large technology companies to earlier waves of crisis that began in the United States, referring to the subprime mortgage collapse, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "115427d3ceb75c7a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n44di2wysh27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n44di2wysh27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "aee4d6e31e1d",
-   "created_at": "2026-12-07T22:01:21Z"
   }
  ]
 }
