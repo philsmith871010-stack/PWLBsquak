@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T06:45:54Z",
+ "generated_at": "2026-12-15T07:10:48Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d1fdd4079211",
+   "ts": "2026-12-15T07:09:48Z",
+   "headline": "UK labour data weaker than expected; ONS says HMRC payroll issue may have understated 2026 earnings growth by about 0.2%",
+   "detail": "The ONS labour market release published on 15 December was reported as somewhat weaker than economists had expected. The ONS also identified a data quality problem with HMRC-supplied payroll data, which may have led to average weekly earnings growth in 2026 being understated by about 0.2%.",
+   "category": "data",
+   "importance": 3,
+   "source_event_ids": [
+    "55b87b80efa8211c"
+   ],
+   "sources": [
+    {
+     "author": "bruceandy.bsky.social",
+     "uri": "at://did:plc:zpgmsa7eo63jbc57nd5gbr2c/app.bsky.feed.post/3n4ovg2keps2l",
+     "url": "https://bsky.app/profile/bruceandy.bsky.social/post/3n4ovg2keps2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "fe9b735fc27b",
+   "created_at": "2026-12-15T07:10:48Z"
+  },
   {
    "id": "fe97112adf90",
    "ts": "2026-12-15T06:45:12Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "6e23df8acb08",
    "created_at": "2026-12-07T12:50:51Z"
-  },
-  {
-   "id": "78716a56e208",
-   "ts": "2026-12-07T12:45:16Z",
-   "headline": "UK government extends the Digital Securities Sandbox programme to 2032",
-   "detail": "The government said on Monday that it has extended the Digital Securities Sandbox to 2032. It said the aim is to help firms scale up new technology and to support its ambition to lead on digital assets and next-generation financial markets, Reuters reports.",
-   "category": "boe",
-   "importance": 1,
-   "source_event_ids": [
-    "52c40d4616cf3c0c"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n43egkrdow2u",
-     "url": "https://bsky.app/profile/reuters.com/post/3n43egkrdow2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "cb751c6c5297",
-   "created_at": "2026-12-07T12:45:56Z"
   }
  ]
 }
