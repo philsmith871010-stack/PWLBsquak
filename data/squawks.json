@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T15:50:50Z",
+ "generated_at": "2026-12-15T16:35:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "6d1f24227caa",
+   "ts": "2026-12-15T16:31:14Z",
+   "headline": "Resolution Foundation says Burnham's fiscal devolution plans could raise mayors' funding by a quarter and weaken Treasury spending control",
+   "detail": "The Resolution Foundation has published analysis of the government's initial fiscal devolution proposals. It finds they could increase mayoral funding by about a quarter while loosening the Treasury's control over spending.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "45f48b7b67607fc6"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4purxlw672q",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4purxlw672q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "461ea759ea22",
+   "created_at": "2026-12-15T16:35:49Z"
+  },
   {
    "id": "3df194a57952",
    "ts": "2026-12-15T15:50:15Z",
@@ -4266,33 +4287,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n44zsab3ys2r",
      "url": "https://bsky.app/profile/reuters.com/post/3n44zsab3ys2r"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5b675d91f94d",
-   "created_at": "2026-12-08T06:01:16Z"
-  },
-  {
-   "id": "af19d1f615a8",
-   "ts": "2026-12-07T23:08:05Z",
-   "headline": "MPs back the European Partnership Bill, which aligns the UK with some EU rules",
-   "detail": "MPs voted for the bill enacting PM Burnham's deal from last month to partly reset UK-EU relations, after Conservative and Reform UK attempts to block it failed. The FT reports that the government is presenting it as a bill to cut border trade friction and lower shop prices.",
-   "category": "geopolitics",
-   "importance": 2,
-   "source_event_ids": [
-    "2db1dea08e7218bf",
-    "60a99a1f6f8af309"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n44haa3zgc2h",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n44haa3zgc2h"
-    },
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n44ow424ck25",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n44ow424ck25"
     }
    ],
    "model": "opus",
