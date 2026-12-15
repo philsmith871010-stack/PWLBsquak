@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T12:35:41Z",
+ "generated_at": "2026-12-15T12:40:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "b2d87ac8c1a8",
+   "ts": "2026-12-15T12:36:10Z",
+   "headline": "Burnham reaffirms UK commitment to Ukraine and denies any weakening of British support",
+   "detail": "The UK prime minister confirmed Britain's commitment to Kyiv after Boris Johnson claimed UK policy had shifted, the FT reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "31bc73ad2e5587b3"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4phnnkrcv2v",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4phnnkrcv2v"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9c242188e53e",
+   "created_at": "2026-12-15T12:40:52Z"
+  },
   {
    "id": "00790928c082",
    "ts": "2026-12-15T12:35:14Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "a25f9d397a2a",
    "created_at": "2026-12-07T21:35:43Z"
-  },
-  {
-   "id": "75d4e198a113",
-   "ts": "2026-12-07T21:15:15Z",
-   "headline": "ECB is reviewing banks' plans for handling cyber risks from the most advanced AI models",
-   "detail": "The chair of the ECB's supervisory board said on Monday that the ECB is reviewing plans banks have submitted on cybersecurity risks from frontier AI models, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "f7289e474be28260"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n44awi4bkf26",
-     "url": "https://bsky.app/profile/reuters.com/post/3n44awi4bkf26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "13699b9bae9b",
-   "created_at": "2026-12-07T21:15:56Z"
   }
  ]
 }
