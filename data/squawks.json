@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T06:40:51Z",
+ "generated_at": "2026-12-15T06:45:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "fe97112adf90",
+   "ts": "2026-12-15T06:45:12Z",
+   "headline": "Indian rupee rises to a two-week high after the US-India trade deal is signed",
+   "detail": "Reuters reports that the rupee strengthened past 92 per dollar in early trade on Tuesday. The rise followed the signing of the US-India trade agreement, which is expected to support investment flows into India.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "c56e01b99bf24d84"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ou22qv2l2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ou22qv2l2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6a5ff5297319",
+   "created_at": "2026-12-15T06:45:54Z"
+  },
   {
    "id": "f5812bce9a5e",
    "ts": "2026-12-15T06:40:13Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "cb751c6c5297",
    "created_at": "2026-12-07T12:45:56Z"
-  },
-  {
-   "id": "bb32afd57b47",
-   "ts": "2026-12-07T12:35:11Z",
-   "headline": "Reuters poll finds most economists expect the RBI to raise rates by 25bp to 6.25% in February after its 50bp hike",
-   "detail": "Most economists in a Reuters poll expect the Reserve Bank of India to raise its key rate for a third and final time in this cycle, to 6.25% in February. The poll follows Friday's surprise 50bp hike and also flags a risk of a further move.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "7609ed803dc3a76e"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n43dujvhhs2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n43dujvhhs2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c0cf1ad2f599",
-   "created_at": "2026-12-07T12:35:43Z"
   }
  ]
 }
