@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T18:15:50Z",
+ "generated_at": "2026-12-15T20:55:48Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "90770134da7b",
+   "ts": "2026-12-15T20:54:20Z",
+   "headline": "Zelenskiy says he would step aside and not run in future elections if Russia agrees to end the war",
+   "detail": "Ukrainian President Volodymyr Zelenskiy said in an exclusive interview with Reuters that he is prepared to stand down and not contest future elections if Russia agrees to stop the war. No market reaction was reported.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "10673d8e067ed4df"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4qdig52bk2j",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4qdig52bk2j"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f2a911de1610",
+   "created_at": "2026-12-15T20:55:48Z"
+  },
   {
    "id": "4eac5507233c",
    "ts": "2026-12-15T18:15:16Z",
@@ -4254,27 +4275,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n44xl4fqpw2u",
      "url": "https://bsky.app/profile/reuters.com/post/3n44xl4fqpw2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5b675d91f94d",
-   "created_at": "2026-12-08T06:01:16Z"
-  },
-  {
-   "id": "01bb28a6f6c8",
-   "ts": "2026-12-08T03:26:50Z",
-   "headline": "China's exports rise by about a third despite pushback from the EU and US, FT reports",
-   "detail": "The FT reports that the latest Chinese trade data show exports rising by about a third. A separate report says new US tariffs will hit China harder than other trading partners.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "00445ca9c18d7cea"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n44vovnlio2l",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n44vovnlio2l"
     }
    ],
    "model": "opus",
