@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T17:50:49Z",
+ "generated_at": "2026-12-15T18:15:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4eac5507233c",
+   "ts": "2026-12-15T18:15:16Z",
+   "headline": "Canada's Carney rules out a US trade deal aimed only at protecting the US car industry ahead of planned US tariff increase",
+   "detail": "Canadian Prime Minister Mark Carney said on Tuesday he would not agree a trade deal with the US whose only aim was protecting the US auto industry, Reuters reports. The US has said it will raise tariffs on Canadian auto imports in less than three weeks.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "0be2905e29b55cca"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4q2lyrkvc2l",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4q2lyrkvc2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "813ce0ac7187",
+   "created_at": "2026-12-15T18:15:50Z"
+  },
   {
    "id": "b1354570d8b2",
    "ts": "2026-12-15T17:50:16Z",
@@ -4254,33 +4275,6 @@
      "author": "financialtimes.com",
      "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n44vovnlio2l",
      "url": "https://bsky.app/profile/financialtimes.com/post/3n44vovnlio2l"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5b675d91f94d",
-   "created_at": "2026-12-08T06:01:16Z"
-  },
-  {
-   "id": "88c4c4aeb8e9",
-   "ts": "2026-12-08T02:19:07Z",
-   "headline": "Trump threatens to cut military aid to Ukraine and pull US troops abroad if Congress fails to agree funding",
-   "detail": "The US president warned that US troops would have to be moved from Asia, Europe, including Ukraine and NATO, and Africa if lawmakers do not agree a funding package. The FT reports that Congress must pass government funding bills by the end of the week.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "334abdffb3c48cce",
-    "1856ce36b080dd6f"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n44rvsqeah2o",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n44rvsqeah2o"
-    },
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n44ud46f2a2o",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n44ud46f2a2o"
     }
    ],
    "model": "opus",
