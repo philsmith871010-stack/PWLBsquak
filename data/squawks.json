@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T16:35:49Z",
+ "generated_at": "2026-12-15T17:50:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "b1354570d8b2",
+   "ts": "2026-12-15T17:50:16Z",
+   "headline": "US producer prices ease in November but services costs rebound, firming bets on another Fed rate rise next month",
+   "detail": "Reuters reports that US monthly producer prices eased in November, while a rebound in services costs pointed to a firmer underlying trend. The report says this reinforced market expectations of another Federal Reserve rate increase next month.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "eebfc487816fa582"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4pz7ckfrw2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4pz7ckfrw2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "845f09b896fc",
+   "created_at": "2026-12-15T17:50:49Z"
+  },
   {
    "id": "6d1f24227caa",
    "ts": "2026-12-15T16:31:14Z",
@@ -4260,33 +4281,6 @@
      "author": "financialtimes.com",
      "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n44ud46f2a2o",
      "url": "https://bsky.app/profile/financialtimes.com/post/3n44ud46f2a2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5b675d91f94d",
-   "created_at": "2026-12-08T06:01:16Z"
-  },
-  {
-   "id": "63dd965fe7db",
-   "ts": "2026-12-08T00:01:00Z",
-   "headline": "UK retail sales growth slows to 0.6% year on year in November from 1.5% in October, BRC says",
-   "detail": "The British Retail Consortium reports that total UK retail sales grew 0.6% in the 12 months to November, slowing from 1.5% in October, with weak Black Friday trading. Reuters reports that spending in November rose more slowly than inflation.",
-   "category": "data",
-   "importance": 2,
-   "source_event_ids": [
-    "174b026304a4cb87",
-    "b5d16c4ba9c88700"
-   ],
-   "sources": [
-    {
-     "author": "cityam.com.web.brid.gy",
-     "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n44yusqzrdl2",
-     "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n44yusqzrdl2"
-    },
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n44zsab3ys2r",
-     "url": "https://bsky.app/profile/reuters.com/post/3n44zsab3ys2r"
     }
    ],
    "model": "opus",
