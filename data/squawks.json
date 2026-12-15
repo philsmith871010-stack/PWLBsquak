@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T06:05:43Z",
+ "generated_at": "2026-12-15T06:10:47Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "f7a685609722",
+   "ts": "2026-12-15T06:09:05Z",
+   "headline": "Reserve Bank of Australia sells almost half its gold reserves in its first such sale in nearly 30 years",
+   "detail": "The FT reports that the Reserve Bank of Australia has sold almost half its gold holdings, its first sale in nearly 30 years. The report says a weak Australian dollar prompted the central bank to rebalance its foreign exchange reserves.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "3a998e267201d00e"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4orzhzu2w2d",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4orzhzu2w2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5f2e6bae58e3",
+   "created_at": "2026-12-15T06:10:47Z"
+  },
   {
    "id": "280522e18fd0",
    "ts": "2026-12-15T05:30:23Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "8101d031a12a",
    "created_at": "2026-12-07T12:01:17Z"
-  },
-  {
-   "id": "c07c966bf19c",
-   "ts": "2026-12-07T09:50:14Z",
-   "headline": "BoJ is set to raise rates in December but is wary of another hike in January, sources say",
-   "detail": "Four people familiar with the Bank of Japan's thinking told Reuters it is set to raise rates this month but is reluctant to tighten again in January, even though a more hawkish Fed could push the yen lower again.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "19e9988b4c9b2ebb"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n432nkgot327",
-     "url": "https://bsky.app/profile/reuters.com/post/3n432nkgot327"
-    }
-   ],
-   "model": "opus",
-   "run_id": "68369537237e",
-   "created_at": "2026-12-07T09:50:52Z"
   }
  ]
 }
