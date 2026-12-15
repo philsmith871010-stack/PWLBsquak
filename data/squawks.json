@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T07:45:49Z",
+ "generated_at": "2026-12-15T08:15:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "6aab5090442e",
+   "ts": "2026-12-15T08:15:12Z",
+   "headline": "India says interim US trade deal cuts its tariffs in return for $500bn of US goods purchases",
+   "detail": "Reuters reports India as saying the finalised interim deal with the US will benefit its textile, pharmaceutical and farm exports. New Delhi expects lower tariffs in return for buying $500 billion of American goods, and the two countries aim to double trade by 2030.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "e92ea45139cf8107"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4oz2ygrqr2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4oz2ygrqr2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "251e18523849",
+   "created_at": "2026-12-15T08:15:49Z"
+  },
   {
    "id": "7489b005b0bc",
    "ts": "2026-12-15T07:23:14Z",
@@ -4277,33 +4298,6 @@
    "model": "opus",
    "run_id": "9a261a77546a",
    "created_at": "2026-12-07T13:10:51Z"
-  },
-  {
-   "id": "d271bc4e2987",
-   "ts": "2026-12-07T13:02:33Z",
-   "headline": "Reuters poll finds only 15 of 93 economists expect Fed hikes in December, January and March in a row",
-   "detail": "In a Reuters poll of economists, 23 respondents expect the Fed to raise rates at this week's meeting and then hold through the first quarter, while 15 of 93 expect back-to-back hikes in December, January and March. A market commentator separately said the dollar was lower against G10 and emerging market currencies as markets weighed the chance of a dovish outcome on Wednesday.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "b067e5b51dde8e88",
-    "2c7d6f467958f72f"
-   ],
-   "sources": [
-    {
-     "author": "domw.bsky.social",
-     "uri": "at://did:plc:ysurxzi2odawdywedcdwyz5z/app.bsky.feed.post/3n43ffhcsnk2x",
-     "url": "https://bsky.app/profile/domw.bsky.social/post/3n43ffhcsnk2x"
-    },
-    {
-     "author": "robin-j-brooks.bsky.social",
-     "uri": "at://did:plc:ud2qlpa2iyw2yamklvfl246q/app.bsky.feed.post/3n43fe335uk2c",
-     "url": "https://bsky.app/profile/robin-j-brooks.bsky.social/post/3n43fe335uk2c"
-    }
-   ],
-   "model": "opus",
-   "run_id": "371409773cee",
-   "created_at": "2026-12-07T13:05:45Z"
   }
  ]
 }
