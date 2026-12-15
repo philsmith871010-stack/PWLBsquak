@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T12:31:05Z",
+ "generated_at": "2026-12-15T12:35:41Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "00790928c082",
+   "ts": "2026-12-15T12:35:14Z",
+   "headline": "Bank of Korea minutes show most board members still concerned about inflation risks; two members dissented in favour of a hold",
+   "detail": "Minutes of the Bank of Korea's November policy meeting, published on Tuesday, show most board members remained concerned about inflation risks. Two members dissented and argued for keeping rates on hold while the effect of earlier tightening on domestic demand is assessed, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "ef6b46b336f49117"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4phlxzmwh2a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4phlxzmwh2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8bbfec64fa19",
+   "created_at": "2026-12-15T12:35:41Z"
+  },
   {
    "id": "b2a055ef0d8c",
    "ts": "2026-12-15T12:30:53Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "13699b9bae9b",
    "created_at": "2026-12-07T21:15:56Z"
-  },
-  {
-   "id": "1fa3c749e296",
-   "ts": "2026-12-07T21:01:05Z",
-   "headline": "ECB presidency nominee de Cos supports the bank's measured pace of tightening and says the oil shock's inflation effect has been small so…",
-   "detail": "Pablo Hernandez de Cos, expected to be the next ECB president, said on Monday that he backs the ECB's measured approach to tightening policy. Reuters reported that he said the latest oil-price shock has so far had only a small effect on inflation.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "74cbb65af270036a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n44a55ext726",
-     "url": "https://bsky.app/profile/reuters.com/post/3n44a55ext726"
-    }
-   ],
-   "model": "opus",
-   "run_id": "670cffa63e64",
-   "created_at": "2026-12-07T21:01:22Z"
   }
  ]
 }
