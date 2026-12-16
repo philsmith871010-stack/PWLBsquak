@@ -1,8 +1,125 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T20:55:48Z",
+ "generated_at": "2026-12-16T06:01:20Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a219e503c8ec",
+   "ts": "2026-12-16T04:53:04Z",
+   "headline": "Trump says Zelenskiy should resign if it helps end the war as G20 summit closes in Florida",
+   "detail": "The FT reports that at the close of the two-day G20 gathering, President Trump again attacked the Ukrainian president. It also reports that US allies were angered when the US rebuffed Ukraine at the summit.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "b2feee716ad55a42",
+    "aed09faee40b8846"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4r6aiuzim23",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4r6aiuzim23"
+    },
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4r2ouzqli2v",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4r2ouzqli2v"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4ddd14b34ee9",
+   "created_at": "2026-12-16T06:01:20Z"
+  },
+  {
+   "id": "318860190130",
+   "ts": "2026-12-16T03:40:19Z",
+   "headline": "Burnham to replace £180 BBC licence fee with £150 annual levy on every household from 2028, reports say",
+   "detail": "The Times reports that Prime Minister Andy Burnham will announce plans to scrap the licence fee from 2028 and replace it with a £150 levy on all households. The FT also reports the plan.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "bc12c2536d3538bd",
+    "1ee628db725b0bce"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4r26ex7mx2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4r26ex7mx2s"
+    },
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4qpqtq22k2z",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4qpqtq22k2z"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4ddd14b34ee9",
+   "created_at": "2026-12-16T06:01:20Z"
+  },
+  {
+   "id": "103e5b012c6e",
+   "ts": "2026-12-16T02:10:14Z",
+   "headline": "Oil slides to a four-month low as US stocks close at lowest since April and Treasuries draw safe-haven demand",
+   "detail": "Reuters reports that oil prices fell to a four-month low on Tuesday, with energy stocks among the weakest. The S&P 500 and Dow posted their lowest closes since April, and Treasuries saw safe-haven buying.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "814617b2249dec55"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4qv5e5mth2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4qv5e5mth2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4ddd14b34ee9",
+   "created_at": "2026-12-16T06:01:20Z"
+  },
+  {
+   "id": "0239cae3f170",
+   "ts": "2026-12-16T01:00:51Z",
+   "headline": "US and China weigh short-term extension of trade truce as Trump raises rare earth supply with Xi",
+   "detail": "The top US trade negotiator told Reuters that President Trump would press President Xi over dinner on Tuesday about the flow of rare earths and critical minerals. He said the two sides are considering a short-term extension of their trade truce.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "8a7954cd764265d1"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4qrbawimn2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4qrbawimn2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4ddd14b34ee9",
+   "created_at": "2026-12-16T06:01:20Z"
+  },
+  {
+   "id": "bc8982a9a570",
+   "ts": "2026-12-15T23:10:14Z",
+   "headline": "Fed's Williams sees some further tightening likely in 2027 and a slower return of inflation to target",
+   "detail": "New York Fed President John Williams said on Tuesday that borrowing costs will probably need to rise next year. He also said inflation will take longer to reach target than he had previously expected.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "63370d19b1bfccb3"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ql3gpnqa2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ql3gpnqa2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4ddd14b34ee9",
+   "created_at": "2026-12-16T06:01:20Z"
+  },
   {
    "id": "90770134da7b",
    "ts": "2026-12-15T20:54:20Z",
@@ -4169,117 +4286,6 @@
    "model": "opus",
    "run_id": "6af5785bb98c",
    "created_at": "2026-12-08T09:21:01Z"
-  },
-  {
-   "id": "eaf793be10c1",
-   "ts": "2026-12-08T07:40:08Z",
-   "headline": "India eases financial conditions for releasing bulk Scotch shipments held up in its tariff dispute with the UK",
-   "detail": "Reuters reports that India's government on Tuesday relaxed the financial terms it had set for companies including Pernod Ricard and Diageo to release bulk Scotch imports caught in the UK-India tariff dispute.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "917393abc3da919c"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n45dtteobk22",
-     "url": "https://bsky.app/profile/reuters.com/post/3n45dtteobk22"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8d71d528d72f",
-   "created_at": "2026-12-08T07:40:54Z"
-  },
-  {
-   "id": "8dd43e6720d8",
-   "ts": "2026-12-08T06:50:14Z",
-   "headline": "China's crude imports climb back to prewar levels in November as Middle East supply recovers",
-   "detail": "Official Chinese data published on Tuesday show November crude imports at their highest daily rate since February, with Middle East supplies at their strongest since mid last year, Reuters reports. Onshore stocks rose after months of drawdowns.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "db78183c1f0f6adb"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n45b2n5mz22t",
-     "url": "https://bsky.app/profile/reuters.com/post/3n45b2n5mz22t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0c43b991bcb2",
-   "created_at": "2026-12-08T06:50:52Z"
-  },
-  {
-   "id": "14bde458e086",
-   "ts": "2026-12-08T06:05:12Z",
-   "headline": "China's trade surplus reaches a record $1.16 trillion for the first 11 months of the year",
-   "detail": "Reuters reports that China's trade surplus rose to $1.16 trillion, a record for an 11-month period, with demand linked to AI driving exports.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "1797c45448514483"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n456k3ga262y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n456k3ga262y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "aac0dddfb25a",
-   "created_at": "2026-12-08T06:05:45Z"
-  },
-  {
-   "id": "0f75be11069f",
-   "ts": "2026-12-08T04:50:15Z",
-   "headline": "RBA holds rates at 4.85% as expected and the Australian dollar falls for a fourth session",
-   "detail": "The Reserve Bank of Australia kept its policy rate at 4.85%, in line with expectations, Reuters reports. The Australian dollar fell for a fourth straight session in Asian trading to near a one-year low, with markets waiting for this week's Federal Reserve decision.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "53e344f132d7500b"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n452e3jz5w26",
-     "url": "https://bsky.app/profile/reuters.com/post/3n452e3jz5w26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "aac0dddfb25a",
-   "created_at": "2026-12-08T06:05:45Z"
-  },
-  {
-   "id": "d2b273252d00",
-   "ts": "2026-12-08T03:30:29Z",
-   "headline": "Japan's Q3 GDP contraction is revised deeper as exports and inventories weaken",
-   "detail": "Revised data published on Tuesday show Japan's economy shrank more in July-September than first estimated, because of weaker exports and companies running down inventories. Separate government data show that real wages rose in October at their slowest pace since January.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "732781f83ff8c7cb",
-    "aa94ae577a0a4da1"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n44vvggtts2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n44vvggtts2y"
-    },
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n44xl4fqpw2u",
-     "url": "https://bsky.app/profile/reuters.com/post/3n44xl4fqpw2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5b675d91f94d",
-   "created_at": "2026-12-08T06:01:16Z"
   }
  ]
 }
