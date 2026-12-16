@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T06:01:20Z",
+ "generated_at": "2026-12-16T06:05:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "1a055b778f99",
+   "ts": "2026-12-16T06:05:09Z",
+   "headline": "Asian stocks fall to an eight-month low on AI and US rate-hike worries as investors move into bonds and the dollar",
+   "detail": "Reuters reports that Asian shares slid to a more than eight-month low on Wednesday, with concern over the AI trade and the prospect of rate rises in 2027 sending investors towards bonds and the dollar.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "4ef7b7be6a8f4007"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4rcbeuwx62o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4rcbeuwx62o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8361a3ab8f81",
+   "created_at": "2026-12-16T06:05:51Z"
+  },
+  {
+   "id": "207258905704",
+   "ts": "2026-12-16T05:20:11Z",
+   "headline": "Japan's manufacturing PMI shows activity growing at its fastest pace in four months in December",
+   "detail": "A business survey published on Wednesday showed Japanese factory output and new orders strengthening in December, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "a476a57583c3db3a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4r7qxl2tz2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4r7qxl2tz2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8361a3ab8f81",
+   "created_at": "2026-12-16T06:05:51Z"
+  },
   {
    "id": "a219e503c8ec",
    "ts": "2026-12-16T04:53:04Z",
@@ -4244,48 +4286,6 @@
    "model": "opus",
    "run_id": "9b67dc7fa0d0",
    "created_at": "2026-12-08T10:25:49Z"
-  },
-  {
-   "id": "da65a35609c2",
-   "ts": "2026-12-08T10:10:08Z",
-   "headline": "European Commission to set out plans on Wednesday to reduce EU reliance on China for critical supplies, possibly including new tariffs",
-   "detail": "Reuters reports that the European Commission will present measures on Wednesday to cut the EU's dependence on critical supplies, particularly from China. The plans include support for EU companies and could include new tariffs.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "edeb6fd058ef96ac"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n45ma2pbga2d",
-     "url": "https://bsky.app/profile/reuters.com/post/3n45ma2pbga2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "fe5c56936d46",
-   "created_at": "2026-12-08T10:10:49Z"
-  },
-  {
-   "id": "725e289bd503",
-   "ts": "2026-12-08T09:19:47Z",
-   "headline": "London mayor allocates £5.96bn in the first round of Social and Affordable Homes Programme funding, with two-thirds going to councils",
-   "detail": "Inside Housing reports that the London mayor has allocated £5.96bn to 54 providers in the first wave of the Social and Affordable Homes Programme. Two-thirds of the funding goes to councils.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "98e8caaf578061af"
-   ],
-   "sources": [
-    {
-     "author": "jessmccabe.bsky.social",
-     "uri": "at://did:plc:rhp4ewnam6yfz4qn5d3ijzoa/app.bsky.feed.post/3n45jfzruok23",
-     "url": "https://bsky.app/profile/jessmccabe.bsky.social/post/3n45jfzruok23"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6af5785bb98c",
-   "created_at": "2026-12-08T09:21:01Z"
   }
  ]
 }
