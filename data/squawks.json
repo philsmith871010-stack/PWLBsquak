@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T10:15:52Z",
+ "generated_at": "2026-12-16T10:45:53Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "60788ed265e6",
+   "ts": "2026-12-16T10:45:13Z",
+   "headline": "Sharp fall in petrol prices largely behind UK CPI holding at 3.6% in November, a day before the BoE decision",
+   "detail": "Reuters reports that official figures attribute November's unchanged 3.6% annual inflation rate mainly to a sharp drop in petrol prices. The release comes a day before the Bank of England's decision, where Reuters says a second consecutive monthly rate rise is likely.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "eb8781bb4b6e5c02"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4rrw5zwsn2a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4rrw5zwsn2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "20a5216334c4",
+   "created_at": "2026-12-16T10:45:53Z"
+  },
   {
    "id": "3e5b5f721804",
    "ts": "2026-12-16T10:15:15Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "a45a757b8ccc",
    "created_at": "2026-12-08T21:16:02Z"
-  },
-  {
-   "id": "ab8d56bbcfa1",
-   "ts": "2026-12-08T21:05:05Z",
-   "headline": "US House publishes a bill to extend federal government funding through March 2027",
-   "detail": "Reuters reports that the US House of Representatives released a stopgap bill on Tuesday that would keep the government funded through March 2027.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "dd4e37e148c5cb2c"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n46qt74ov726",
-     "url": "https://bsky.app/profile/reuters.com/post/3n46qt74ov726"
-    }
-   ],
-   "model": "opus",
-   "run_id": "17f7d8874879",
-   "created_at": "2026-12-08T21:05:49Z"
   }
  ]
 }
