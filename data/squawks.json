@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T07:20:49Z",
+ "generated_at": "2026-12-16T07:35:40Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "fbc5b3428676",
+   "ts": "2026-12-16T07:34:30Z",
+   "headline": "China says Trump and Xi agreed to co-operate on chips, with the US offering to export more semiconductors",
+   "detail": "Chinese state media say the US president offered to export more semiconductors to China, the FT reports. The report comes as the Nvidia scandal draws scrutiny and new US export controls on quantum and chip technology are in place.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "773ca049d809409f"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4rhb4r5ly23",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4rhb4r5ly23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f474c667a0ad",
+   "created_at": "2026-12-16T07:35:40Z"
+  },
   {
    "id": "78dc827f91ae",
    "ts": "2026-12-16T07:20:36Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "8f940fd5dab9",
    "created_at": "2026-12-08T15:31:12Z"
-  },
-  {
-   "id": "190e7b1b4c31",
-   "ts": "2026-12-08T15:10:11Z",
-   "headline": "Fed opens its two-day policy meeting, with a quarter-point rate rise expected on Wednesday",
-   "detail": "Reuters says the Federal Reserve starts its two-day meeting on Tuesday, and a quarter-point rise in interest rates is expected when it ends on Wednesday.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "56ef3fcd886d9769"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n464yllaep27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n464yllaep27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c01a057ff280",
-   "created_at": "2026-12-08T15:10:52Z"
   }
  ]
 }
