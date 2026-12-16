@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T13:01:25Z",
+ "generated_at": "2026-12-16T13:25:45Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "c23404501547",
+   "ts": "2026-12-16T13:25:09Z",
+   "headline": "Bank of Korea governor warns moving the central bank out of Seoul would damage its independence and credibility",
+   "detail": "Bank of Korea Governor Shin Hyun Song made the remarks on Wednesday, Reuters reports. They follow reports that the bank may be moved to a new administrative capital.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "5fd8f86a4256a913"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4s2u5wutg2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4s2u5wutg2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "29022187e79d",
+   "created_at": "2026-12-16T13:25:45Z"
+  },
   {
    "id": "5ca37fff850d",
    "ts": "2026-12-16T12:56:37Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "415a9cf04a93",
    "created_at": "2026-12-09T09:50:58Z"
-  },
-  {
-   "id": "e49c34f55c52",
-   "ts": "2026-12-09T09:15:06Z",
-   "headline": "Traders bet on several more Fed rate rises after Wednesday's expected quarter-point hike, Reuters reports",
-   "detail": "Reuters reports that traders are positioned for the Federal Reserve to raise rates several more times after the quarter-point increase widely expected on Wednesday. It adds that the outlook beyond that is less clear.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "e0ef46da1f5d2227"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n47zmlmqgx27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n47zmlmqgx27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "af015fadcd9a",
-   "created_at": "2026-12-09T09:15:51Z"
   }
  ]
 }
