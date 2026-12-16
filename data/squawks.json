@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T19:35:44Z",
+ "generated_at": "2026-12-16T21:50:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ae622c82e47c",
+   "ts": "2026-12-16T19:00:00Z",
+   "headline": "Burnham's 10-year plan, due Thursday, will be built around investing now to save later under tight fiscal rules, City AM reports",
+   "detail": "City AM reports that the Prime Minister's 10-year plan will focus on spending that saves money later, with AI adoption and local government reform as its foundations, as he seeks to refocus government budgets within tight fiscal rules. The plan is due to be published on Thursday.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "b806ef453d1eec97"
+   ],
+   "sources": [
+    {
+     "author": "cityam.com.web.brid.gy",
+     "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n4swstlzumd2",
+     "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n4swstlzumd2"
+    }
+   ],
+   "model": "opus",
+   "run_id": "3711d708b570",
+   "created_at": "2026-12-16T21:50:52Z"
+  },
   {
    "id": "62a58c511df7",
    "ts": "2026-12-16T19:35:03Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "87ace3b98cb4",
    "created_at": "2026-12-09T15:35:45Z"
-  },
-  {
-   "id": "c15818e12db8",
-   "ts": "2026-12-09T15:25:05Z",
-   "headline": "Fed's Warsh moves to overhaul and possibly scrap the dot plot, Reuters reports",
-   "detail": "Reuters reports that Warsh is moving to reform, and perhaps end, the Fed's practice of publishing rate projections, which began in 2012. According to the report, the next dot plot could be the last.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "d117ddf5ec1684cc"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4aoc65llt2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4aoc65llt2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e1381108b5a7",
-   "created_at": "2026-12-09T15:25:58Z"
   }
  ]
 }
