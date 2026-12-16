@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T08:15:59Z",
+ "generated_at": "2026-12-16T09:06:01Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "05a250bc40dd",
+   "ts": "2026-12-16T09:05:07Z",
+   "headline": "Australian and Norwegian bonds rally as investors position for 2027 rate cuts, FT reports",
+   "detail": "The Financial Times reports that investors are buying government bonds in economies seen as strained by this year's rate rises, with Australian and Norwegian debt rallying. The report says traders are betting on rate cuts in 2027.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "5a67efae9b292c1a"
+   ],
+   "sources": [
+    {
+     "author": "iankmsmith.ft.com",
+     "uri": "at://did:plc:xbzge44ocelaiqhwia6sns3l/app.bsky.feed.post/3n4rmd5yft22m",
+     "url": "https://bsky.app/profile/iankmsmith.ft.com/post/3n4rmd5yft22m"
+    }
+   ],
+   "model": "opus",
+   "run_id": "82a28480f42f",
+   "created_at": "2026-12-16T09:06:01Z"
+  },
   {
    "id": "e8464e7497cc",
    "ts": "2026-12-16T08:15:12Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "554983640357",
    "created_at": "2026-12-08T18:15:53Z"
-  },
-  {
-   "id": "d1e4d158ecb9",
-   "ts": "2026-12-08T17:30:33Z",
-   "headline": "US imposes new sanctions on a shipping network moving Iranian oil; Bessent says Iran's economic collapse is accelerating",
-   "detail": "US Treasury Secretary Scott Bessent said on Tuesday that US pressure is speeding up Iran's economic collapse. He spoke as Washington sanctioned a shipping network accused of carrying millions of dollars' worth of oil for Tehran, Reuters reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "1b1474cb913089fa"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n46etlpcdp27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n46etlpcdp27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "def8418b66ab",
-   "created_at": "2026-12-08T17:31:02Z"
   }
  ]
 }
