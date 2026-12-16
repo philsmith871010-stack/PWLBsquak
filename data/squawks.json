@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T13:25:45Z",
+ "generated_at": "2026-12-16T13:51:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d713fd05acd3",
+   "ts": "2026-12-16T13:50:28Z",
+   "headline": "US front-end curve inverts as markets price 39bp of Fed hikes to March 2027 but only 37bp to end-2027",
+   "detail": "An economist's analysis shows markets pricing 39bp of Fed rate rises through March 2027 and 37bp through the end of 2027, which implies cuts later in the year. The analysis links the pricing to hawkish Fed rhetoric.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "1714c0086eeaa003"
+   ],
+   "sources": [
+    {
+     "author": "robin-j-brooks.bsky.social",
+     "uri": "at://did:plc:ud2qlpa2iyw2yamklvfl246q/app.bsky.feed.post/3n4s4bfusns2z",
+     "url": "https://bsky.app/profile/robin-j-brooks.bsky.social/post/3n4s4bfusns2z"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1b732d584b0e",
+   "created_at": "2026-12-16T13:51:00Z"
+  },
   {
    "id": "c23404501547",
    "ts": "2026-12-16T13:25:09Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "acb30920b12e",
    "created_at": "2026-12-09T10:35:43Z"
-  },
-  {
-   "id": "1666ebd548f7",
-   "ts": "2026-12-09T09:50:07Z",
-   "headline": "UK commits £2.5bn over four years to expand offensive cyber capabilities",
-   "detail": "The UK government said on Wednesday it will invest £2.5bn over four years in offensive cyber capabilities to counter adversaries and make attacks on the country more costly, Reuters reports.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "cac7de255ad73b97"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4a3l7lf6z27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4a3l7lf6z27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "415a9cf04a93",
-   "created_at": "2026-12-09T09:50:58Z"
   }
  ]
 }
