@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T10:45:53Z",
+ "generated_at": "2026-12-16T11:05:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "5a04f62bb588",
+   "ts": "2026-12-16T11:05:09Z",
+   "headline": "Sterling falls against dollar and euro as soft UK price and activity data reduce bets on a BoE rate rise this week",
+   "detail": "Reuters reports that sterling weakened on Wednesday because the latest UK data showed weaker price pressures and business activity than expected. According to the report, the figures reduced market expectations of a Bank of England rate hike at this week's decision.",
+   "category": "boe",
+   "importance": 2,
+   "source_event_ids": [
+    "090caf6863dc68dd"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4rszso42t2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4rszso42t2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "34db9a4e901d",
+   "created_at": "2026-12-16T11:05:50Z"
+  },
   {
    "id": "60788ed265e6",
    "ts": "2026-12-16T10:45:13Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "c6ccc308b954",
    "created_at": "2026-12-09T06:01:19Z"
-  },
-  {
-   "id": "885b91f7ed0a",
-   "ts": "2026-12-08T21:15:14Z",
-   "headline": "US House to vote on Wednesday on a bill extending government funding ahead of Friday's shutdown deadline",
-   "detail": "House Speaker Mike Johnson said on Tuesday that the Republican-controlled House will vote on legislation to extend federal funding past the midnight Friday deadline, Reuters reports. It was unclear whether lawmakers would settle their differences and avoid a shutdown.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "463762cc4469c227"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n46rfejfnt22",
-     "url": "https://bsky.app/profile/reuters.com/post/3n46rfejfnt22"
-    }
-   ],
-   "model": "opus",
-   "run_id": "a45a757b8ccc",
-   "created_at": "2026-12-08T21:16:02Z"
   }
  ]
 }
