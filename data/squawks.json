@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T07:15:52Z",
+ "generated_at": "2026-12-16T07:20:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "78dc827f91ae",
+   "ts": "2026-12-16T07:20:36Z",
+   "headline": "UK core and services inflation come in slightly below expectations in November",
+   "detail": "Alongside headline CPI holding at 3.6% in November, when a rise had been widely expected, core and services inflation were both a little weaker than forecast, according to commentary on the ONS release. The post gave no figures for core or services inflation.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "8cae62ec4053562f"
+   ],
+   "sources": [
+    {
+     "author": "bruceandy.bsky.social",
+     "uri": "at://did:plc:zpgmsa7eo63jbc57nd5gbr2c/app.bsky.feed.post/3n4rgic6fp22z",
+     "url": "https://bsky.app/profile/bruceandy.bsky.social/post/3n4rgic6fp22z"
+    }
+   ],
+   "model": "opus",
+   "run_id": "bfc6446aa24a",
+   "created_at": "2026-12-16T07:20:49Z"
+  },
   {
    "id": "22f64451b040",
    "ts": "2026-12-16T07:14:19Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "c01a057ff280",
    "created_at": "2026-12-08T15:10:52Z"
-  },
-  {
-   "id": "ad32658ac4fc",
-   "ts": "2026-12-08T14:15:08Z",
-   "headline": "Riksbank business survey finds large Swedish firms see a strong economy and plan to raise prices",
-   "detail": "The Swedish central bank's regular survey of large companies, published on Tuesday, found that firms see themselves as resilient and household purchasing power as relatively good, Reuters reports. Companies in the survey said they plan price increases.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "39eec444ad40a00d"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n45zw5v32w27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n45zw5v32w27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d56ecafd73fe",
-   "created_at": "2026-12-08T14:15:54Z"
   }
  ]
 }
