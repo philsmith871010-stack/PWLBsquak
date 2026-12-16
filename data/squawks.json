@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T06:31:04Z",
+ "generated_at": "2026-12-16T06:35:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "59c4b4a6be3c",
+   "ts": "2026-12-16T06:35:10Z",
+   "headline": "Dollar steady at a 21-month high in Asia as traders keep pricing a Fed rate rise next month",
+   "detail": "Reuters reports the dollar held at a 21-month high in early Asian trade on Wednesday after softer US producer prices did not dent expectations of a Federal Reserve rate increase next month. Traders are also awaiting policy tightening expected from other major central banks later this week.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "956dd1f14d0e0a26"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4rdx227ij2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4rdx227ij2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4268ae1b4413",
+   "created_at": "2026-12-16T06:35:54Z"
+  },
   {
    "id": "a926314f0b64",
    "ts": "2026-12-16T06:30:22Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "4dcb2438863f",
    "created_at": "2026-12-08T11:45:59Z"
-  },
-  {
-   "id": "5e5586c8a061",
-   "ts": "2026-12-08T10:45:09Z",
-   "headline": "China approves its first gallium shipment to the US since imposing export controls in 2023, sources tell Reuters",
-   "detail": "Reuters reports, citing three people familiar with the matter, that Chinese authorities have cleared the first gallium export to the US since export controls on the strategic metal were introduced in 2023.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "0dabed15ab7bb951"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n45o6oy4v32y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n45o6oy4v32y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "868a040669b9",
-   "created_at": "2026-12-08T10:45:51Z"
   }
  ]
 }
