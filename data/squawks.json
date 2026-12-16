@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T11:05:50Z",
+ "generated_at": "2026-12-16T11:25:40Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "0e7987ee5f15",
+   "ts": "2026-12-16T11:25:09Z",
+   "headline": "Burnham's 10-year plan to make it easier for councils to take poor-quality homes into public ownership, Reuters reports",
+   "detail": "Reuters reports that Prime Minister Andy Burnham will announce a major change in housing policy in his 10-year plan, which he is expected to unveil on Thursday. The change would make it easier for councils to bring poor-quality homes into public ownership.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "ae812ab5eaf1061e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ru5kxnqj23",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ru5kxnqj23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d636b87b5c86",
+   "created_at": "2026-12-16T11:25:40Z"
+  },
   {
    "id": "5a04f62bb588",
    "ts": "2026-12-16T11:05:09Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "048e68725243",
    "created_at": "2026-12-09T06:05:44Z"
-  },
-  {
-   "id": "e4c9ba658138",
-   "ts": "2026-12-09T00:15:12Z",
-   "headline": "European Parliament reaches preliminary deal to treat British vehicles as 'Made in Europe' under planned EU local content rules",
-   "detail": "EU officials said on Tuesday that the preliminary European Parliament deal would also count vehicle components from Japan and South Korea as 'Made in Europe' under the planned rules, Reuters reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "6e7a3ebd580c5bcf"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n473h66g3w2k",
-     "url": "https://bsky.app/profile/reuters.com/post/3n473h66g3w2k"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c6ccc308b954",
-   "created_at": "2026-12-09T06:01:19Z"
   }
  ]
 }
