@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T17:31:07Z",
+ "generated_at": "2026-12-16T17:46:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "759501a020c3",
+   "ts": "2026-12-16T17:45:19Z",
+   "headline": "US retail sales flat in November as cheaper petrol cuts service station receipts, while other spending stays strong",
+   "detail": "Reuters reports that US retail sales were unchanged in November. Lower petrol prices reduced service station sales, while spending in other categories was strong.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "3234b5e2e9f0e110"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4sjfelme22o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4sjfelme22o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "aba825245c99",
+   "created_at": "2026-12-16T17:46:00Z"
+  },
   {
    "id": "535200454319",
    "ts": "2026-12-16T17:30:34Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "176f81af2540",
    "created_at": "2026-12-09T14:25:45Z"
-  },
-  {
-   "id": "bb90575c2e4d",
-   "ts": "2026-12-09T13:46:27Z",
-   "headline": "EU trade commissioner Šefčovič says the bloc is preparing for a prolonged trade conflict with China",
-   "detail": "The FT reports European trade commissioner Maroš Šefčovič as saying the 27-member bloc is getting ready and equipping itself for a drawn-out trade dispute with China. The remarks come on the day the European Commission is due to set out plans to reduce EU reliance on China for critical supplies.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "9167df1fa35dc04e"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4airs3oma2e",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4airs3oma2e"
-    }
-   ],
-   "model": "opus",
-   "run_id": "7fd64c219de9",
-   "created_at": "2026-12-09T13:50:52Z"
   }
  ]
 }
