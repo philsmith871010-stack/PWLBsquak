@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T15:46:02Z",
+ "generated_at": "2026-12-16T16:10:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "2ff851c700e4",
+   "ts": "2026-12-16T16:10:15Z",
+   "headline": "Sterling has lost 5% against the dollar since early last month as the dollar strengthens broadly, Reuters analysis shows",
+   "detail": "A Reuters market analysis says sterling has fallen 5% against the dollar since early last month amid broad dollar strength. It comes ahead of the Bank of England's interest rate decision on Thursday.",
+   "category": "boe",
+   "importance": 1,
+   "source_event_ids": [
+    "47985e2a4f9de87a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4se3emkzr2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4se3emkzr2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9703dcb06d3d",
+   "created_at": "2026-12-16T16:10:52Z"
+  },
   {
    "id": "657911d911ee",
    "ts": "2026-12-16T15:45:15Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "abef8822b7e5",
    "created_at": "2026-12-09T12:25:47Z"
-  },
-  {
-   "id": "3d4b8f42d22c",
-   "ts": "2026-12-09T11:35:05Z",
-   "headline": "German exports fall by more than expected in October on weaker demand from the EU and China",
-   "detail": "Germany's federal statistics office said on Wednesday that exports fell by more than expected in October, citing weaker demand from other EU countries and China, Reuters reports. The report gave no figures.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "d2e6b7620d024ede"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4abgv7b3r2r",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4abgv7b3r2r"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8cd64b309d19",
-   "created_at": "2026-12-09T11:35:41Z"
   }
  ]
 }
