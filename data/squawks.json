@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T16:10:52Z",
+ "generated_at": "2026-12-16T16:50:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4dc18a6fa7f8",
+   "ts": "2026-12-16T16:48:26Z",
+   "headline": "Fed vice-chair for supervision Bowman warns the AI boom poses a risk to financial stability",
+   "detail": "Michelle Bowman, the Federal Reserve's vice-chair for supervision, said equities could fall sharply if returns on technology investment disappoint, the FT reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "a8ca14e4bf065303"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4sg7nfzzz2d",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4sg7nfzzz2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "12b86c573444",
+   "created_at": "2026-12-16T16:50:54Z"
+  },
   {
    "id": "2ff851c700e4",
    "ts": "2026-12-16T16:10:15Z",
@@ -4254,27 +4275,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4aeacqh7u2u",
      "url": "https://bsky.app/profile/reuters.com/post/3n4aeacqh7u2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "abef8822b7e5",
-   "created_at": "2026-12-09T12:25:47Z"
-  },
-  {
-   "id": "0498192a4472",
-   "ts": "2026-12-09T11:07:45Z",
-   "headline": "BoE widely expected to follow the Fed with a rate rise, City AM reports",
-   "detail": "City AM reports that the Fed is set to raise rates by 25bp on Wednesday to a target range of 4% to 4.25%, and that the Bank of England is widely expected to follow with a rate rise of its own.",
-   "category": "boe",
-   "importance": 1,
-   "source_event_ids": [
-    "0dd341b720f5d5e1"
-   ],
-   "sources": [
-    {
-     "author": "cityam.com.web.brid.gy",
-     "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n4ae744yl672",
-     "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n4ae744yl672"
     }
    ],
    "model": "opus",
