@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T09:15:50Z",
+ "generated_at": "2026-12-16T10:15:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "3e5b5f721804",
+   "ts": "2026-12-16T10:15:15Z",
+   "headline": "Bank Indonesia unexpectedly raises its benchmark rate by 25bp for a second month in a row to support the rupiah",
+   "detail": "Indonesia's central bank lifted its benchmark interest rate by 25bp on Wednesday, its second straight monthly increase, Reuters reports. The bank said the move was to defend a rupiah it considers undervalued.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "08d4880dc120bbe5"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4rqal3r6x2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4rqal3r6x2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "825c1e2609cb",
+   "created_at": "2026-12-16T10:15:52Z"
+  },
   {
    "id": "2f8eec396da5",
    "ts": "2026-12-16T09:15:26Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "17f7d8874879",
    "created_at": "2026-12-08T21:05:49Z"
-  },
-  {
-   "id": "f5453f1de292",
-   "ts": "2026-12-08T19:40:13Z",
-   "headline": "Global debt rises by more than $6tn in the third quarter to a record $372tn, banking trade group data show",
-   "detail": "A banking trade group published the figures on Tuesday, Reuters reports. It said governments and AI-related companies are competing for capital while interest rates stay structurally higher.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "1bf04491e72e6b85"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n46m3hkpse2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n46m3hkpse2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4f5a1bcf6f49",
-   "created_at": "2026-12-08T19:40:51Z"
   }
  ]
 }
