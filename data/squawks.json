@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T06:05:51Z",
+ "generated_at": "2026-12-16T06:31:04Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a926314f0b64",
+   "ts": "2026-12-16T06:30:22Z",
+   "headline": "Oil turns higher from four-month lows after unexpected fall in US stockpiles and continuing Middle East supply disruption",
+   "detail": "Reuters reports that oil prices rose on Wednesday after data showed an unexpected drop in US crude inventories while Middle East supply disruptions continued. Worries about weaker demand limited the gains.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "3f1482c38e01dfe6"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4rdohat6y2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4rdohat6y2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "60d4c8fc08df",
+   "created_at": "2026-12-16T06:31:04Z"
+  },
   {
    "id": "1a055b778f99",
    "ts": "2026-12-16T06:05:09Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "868a040669b9",
    "created_at": "2026-12-08T10:45:51Z"
-  },
-  {
-   "id": "d38111bd0dc3",
-   "ts": "2026-12-08T10:25:08Z",
-   "headline": "Bank of Korea governor defends higher interest rates as the AI boom continues",
-   "detail": "The FT reports that the Bank of Korea governor defended its rate increases. The bank has raised borrowing costs three times since July, as it aims to spread the gains from the chip boom across the economy.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "2386725317b0f1d2"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n45n2uws5t2h",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n45n2uws5t2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "9b67dc7fa0d0",
-   "created_at": "2026-12-08T10:25:49Z"
   }
  ]
 }
