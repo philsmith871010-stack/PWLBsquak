@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T14:15:56Z",
+ "generated_at": "2026-12-16T15:20:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "e377809d6830",
+   "ts": "2026-12-16T15:16:57Z",
+   "headline": "India and the EU sign a free trade agreement in Brussels",
+   "detail": "Reuters is carrying live coverage of the signing of the India-EU free trade deal in Brussels on 16 December.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "2fcd45a02743053f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4sb42b55c2w",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4sb42b55c2w"
+    }
+   ],
+   "model": "opus",
+   "run_id": "389e6a7c3bee",
+   "created_at": "2026-12-16T15:20:55Z"
+  },
   {
    "id": "e2e57eb273b1",
    "ts": "2026-12-16T14:15:13Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "862e30511f55",
    "created_at": "2026-12-09T11:01:25Z"
-  },
-  {
-   "id": "d724099425cc",
-   "ts": "2026-12-09T10:45:09Z",
-   "headline": "Vietnam's PM says trade deal talks with the US are complete, with results to be announced soon",
-   "detail": "Vietnam's prime minister said on Wednesday that negotiations with the United States on a trade deal have been concluded and both sides will announce the outcome shortly, Reuters reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "4d0dd995f98db6a9"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4a6nmfvii2m",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4a6nmfvii2m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "2e4e8ea1bd8a",
-   "created_at": "2026-12-09T10:45:48Z"
   }
  ]
 }
