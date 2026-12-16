@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T17:46:00Z",
+ "generated_at": "2026-12-16T19:25:43Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "8af0a142dcaf",
+   "ts": "2026-12-16T19:25:06Z",
+   "headline": "Lowest-rated US high-yield bonds show signs of distress, adding to wider credit concerns, Reuters reports",
+   "detail": "Reuters reports that spreads on some of the lowest-rated US junk bonds have reached levels usually seen during recessions.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "6c628c430bec93e7"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4soxsf6qh2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4soxsf6qh2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "280f3a8a57e8",
+   "created_at": "2026-12-16T19:25:43Z"
+  },
   {
    "id": "759501a020c3",
    "ts": "2026-12-16T17:45:19Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "7dcb23a587d0",
    "created_at": "2026-12-09T14:31:05Z"
-  },
-  {
-   "id": "2e56b90e2617",
-   "ts": "2026-12-09T14:25:08Z",
-   "headline": "US House and Senate take different routes on funding bills, putting Friday's shutdown deadline at risk",
-   "detail": "Reuters reports the House is lining up a vote to avoid a shutdown while the Senate pursues a separate approach. This leaves it unclear whether Congress can keep the government open past the midnight Friday deadline, which would otherwise bring the fourth shutdown since Trump returned to office.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "049ce16981e6e6e1"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4akwxycjy2r",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4akwxycjy2r"
-    }
-   ],
-   "model": "opus",
-   "run_id": "176f81af2540",
-   "created_at": "2026-12-09T14:25:45Z"
   }
  ]
 }
