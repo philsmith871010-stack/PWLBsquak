@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T09:06:01Z",
+ "generated_at": "2026-12-16T09:15:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "2f8eec396da5",
+   "ts": "2026-12-16T09:15:26Z",
+   "headline": "Resolution Foundation projects UK public spending rising to 45.2% of GDP by 2036-37, driven by health, pensions and defence",
+   "detail": "The Resolution Foundation says state spending has not returned to pre-pandemic levels. On its long-term assumptions, it projects public spending rising from 44.7% of GDP in 2031-32 to 45.2% by 2036-37, with health, pensions and defence driving the increase.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "e9ca55ac669f01db"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4rmvmydau2l",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4rmvmydau2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "fcd1c2bd7474",
+   "created_at": "2026-12-16T09:15:50Z"
+  },
   {
    "id": "05a250bc40dd",
    "ts": "2026-12-16T09:05:07Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "4f5a1bcf6f49",
    "created_at": "2026-12-08T19:40:51Z"
-  },
-  {
-   "id": "2084977c3d5d",
-   "ts": "2026-12-08T18:15:15Z",
-   "headline": "US third-quarter worker productivity is revised sharply higher and labour costs fall",
-   "detail": "Reuters reports that US worker productivity grew much faster in the third quarter than first estimated, which brought a decline in labour costs. The report gave no figures.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "4876387ed007095f"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n46hdjxoff26",
-     "url": "https://bsky.app/profile/reuters.com/post/3n46hdjxoff26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "554983640357",
-   "created_at": "2026-12-08T18:15:53Z"
   }
  ]
 }
