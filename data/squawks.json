@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T15:20:55Z",
+ "generated_at": "2026-12-16T15:46:02Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "657911d911ee",
+   "ts": "2026-12-16T15:45:15Z",
+   "headline": "Dutch PM Jetten tells Trump the proposed MATCH Act limiting US exports to China is a very bad bill",
+   "detail": "Dutch broadcaster NOS reports, via Reuters, that Prime Minister Rob Jetten criticised the proposed US restrictions on exports to China in a conversation with President Trump. The restrictions would hurt Dutch chip-equipment maker ASML.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "9a7c91624697b56c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4sconukut2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4sconukut2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "540c53b6a935",
+   "created_at": "2026-12-16T15:46:02Z"
+  },
   {
    "id": "e377809d6830",
    "ts": "2026-12-16T15:16:57Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "8cd64b309d19",
    "created_at": "2026-12-09T11:35:41Z"
-  },
-  {
-   "id": "ad05696a1617",
-   "ts": "2026-12-09T11:00:08Z",
-   "headline": "NatWest pension scheme agrees £8.5bn deal to transfer retirement obligations to Rothesay, FT reports",
-   "detail": "The NatWest pension scheme has agreed to hand £8.5bn ($11.06bn) of retirement obligations to the UK insurer Rothesay, according to a Financial Times report citing people familiar with the matter. Reuters carried the report on Wednesday.",
-   "category": "supply",
-   "importance": 1,
-   "source_event_ids": [
-    "f47af5822ab504c3"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4a7ifnaxx26",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4a7ifnaxx26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "862e30511f55",
-   "created_at": "2026-12-09T11:01:25Z"
   }
  ]
 }
