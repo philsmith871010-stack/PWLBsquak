@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T16:50:54Z",
+ "generated_at": "2026-12-16T17:01:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "414d36beba81",
+   "ts": "2026-12-16T16:58:26Z",
+   "headline": "Dollar gains another 0.8% against peers as markets question whether this week's expected BoE and ECB hikes could be the last",
+   "detail": "An FT markets journalist reports the dollar up a further 0.8% against peers. He links the move to UK inflation data and weaker UK and European PMIs, which have prompted questions over whether the rate rises expected from the BoE and ECB tomorrow could be the final ones.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "00208638dda99a91"
+   ],
+   "sources": [
+    {
+     "author": "iankmsmith.ft.com",
+     "uri": "at://did:plc:xbzge44ocelaiqhwia6sns3l/app.bsky.feed.post/3n4sgrjyp7k2t",
+     "url": "https://bsky.app/profile/iankmsmith.ft.com/post/3n4sgrjyp7k2t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1c0210cbb0f5",
+   "created_at": "2026-12-16T17:01:50Z"
+  },
   {
    "id": "4dc18a6fa7f8",
    "ts": "2026-12-16T16:48:26Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "fe591c604352",
    "created_at": "2026-12-09T13:31:20Z"
-  },
-  {
-   "id": "8335dc81c91c",
-   "ts": "2026-12-09T12:25:06Z",
-   "headline": "EIA says US crude output will hit a record high in 2026, the fourth year running",
-   "detail": "The US Energy Information Administration made the projection in its Short-Term Energy Outlook, published on Tuesday, Reuters reports.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "b2f88a084a1ad829"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4aeacqh7u2u",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4aeacqh7u2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "abef8822b7e5",
-   "created_at": "2026-12-09T12:25:47Z"
   }
  ]
 }
