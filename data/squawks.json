@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T08:10:49Z",
+ "generated_at": "2026-12-16T08:15:59Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "e8464e7497cc",
+   "ts": "2026-12-16T08:15:12Z",
+   "headline": "Japan's crude oil import price in yen reaches a record high in November",
+   "detail": "Data from Japan's Ministry of Finance show the yen-denominated price of crude imports at a record in November. The ministry linked the rise to supply disruptions from the Middle East war and a weaker yen.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "240fe69d602d7fbb"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4rjjwccio2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4rjjwccio2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "be4a2982f3dc",
+   "created_at": "2026-12-16T08:15:59Z"
+  },
   {
    "id": "943501912c26",
    "ts": "2026-12-16T08:07:21Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "def8418b66ab",
    "created_at": "2026-12-08T17:31:02Z"
-  },
-  {
-   "id": "3df0977df44f",
-   "ts": "2026-12-08T17:05:05Z",
-   "headline": "US trade deficit widens sharply in October as imports reach a record high on AI-related capital goods demand",
-   "detail": "Reuters reports that the US trade deficit widened sharply in October. Imports hit a record high, driven by demand for capital goods for the AI infrastructure buildout, and Reuters says trade could remain a drag on growth in the fourth quarter.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "46305ed1c30e27c3"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n46dg2f4cp2b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n46dg2f4cp2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ee6e719afbe4",
-   "created_at": "2026-12-08T17:05:44Z"
   }
  ]
 }
