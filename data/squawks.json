@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T07:05:57Z",
+ "generated_at": "2026-12-16T07:15:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "22f64451b040",
+   "ts": "2026-12-16T07:14:19Z",
+   "headline": "UK CPI inflation unexpectedly stays at 3.6% in November",
+   "detail": "The FT reports that UK consumer price inflation unexpectedly held at 3.6% in November. The figure comes before the Bank of England's interest rate decision this week.",
+   "category": "data",
+   "importance": 3,
+   "source_event_ids": [
+    "cd16c11429c1b47d"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4rg526goc23",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4rg526goc23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a6cae316e467",
+   "created_at": "2026-12-16T07:15:52Z"
+  },
   {
    "id": "eb0c21fa6ca4",
    "ts": "2026-12-16T07:02:10Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "d56ecafd73fe",
    "created_at": "2026-12-08T14:15:54Z"
-  },
-  {
-   "id": "ae8e627b5f4c",
-   "ts": "2026-12-08T12:05:06Z",
-   "headline": "ECB's Lane says the bank would step into bond markets to support France only if investors panic",
-   "detail": "In an interview published on Tuesday, ECB chief economist Philip Lane said the ECB would not intervene just because investors were questioning France's public finances, Reuters reports.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "a8646abd907da913"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n45snn3zs42r",
-     "url": "https://bsky.app/profile/reuters.com/post/3n45snn3zs42r"
-    }
-   ],
-   "model": "opus",
-   "run_id": "a3164c324449",
-   "created_at": "2026-12-08T12:05:44Z"
   }
  ]
 }
