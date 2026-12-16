@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T19:25:43Z",
+ "generated_at": "2026-12-16T19:35:44Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "62a58c511df7",
+   "ts": "2026-12-16T19:35:03Z",
+   "headline": "Fed's Bowman says incoming data will guide her view on rates at coming meetings, with returning inflation to 2% the priority",
+   "detail": "Federal Reserve Vice Chair for Supervision Michelle Bowman said on Wednesday she is watching inflation data closely for signals on the next policy move, Reuters reports. She said bringing inflation back to the 2% target remains the overriding goal.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "c99c37830dcebf42"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4spjlt6c22q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4spjlt6c22q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ab4883a1f0a8",
+   "created_at": "2026-12-16T19:35:44Z"
+  },
   {
    "id": "8af0a142dcaf",
    "ts": "2026-12-16T19:25:06Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "e1381108b5a7",
    "created_at": "2026-12-09T15:25:58Z"
-  },
-  {
-   "id": "a610de4558f1",
-   "ts": "2026-12-09T14:30:34Z",
-   "headline": "Resolution Foundation projects UK public spending rising to 45.2% of GDP by 2036-37, led by health, pensions and defence",
-   "detail": "The Resolution Foundation says state spending has not returned to pre-pandemic levels. On its long-term assumptions, public spending goes from 44.7% of GDP in 2031-32 to 45.2% by 2036-37, with health, pensions and defence driving the increase.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "96d93330e618245d"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4alaoiqpt2z",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4alaoiqpt2z"
-    }
-   ],
-   "model": "opus",
-   "run_id": "7dcb23a587d0",
-   "created_at": "2026-12-09T14:31:05Z"
   }
  ]
 }
