@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T12:35:43Z",
+ "generated_at": "2026-12-16T13:01:25Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "5ca37fff850d",
+   "ts": "2026-12-16T12:56:37Z",
+   "headline": "US finance chiefs expect to raise prices sharply again in 2027 despite Fed rate rises, FT reports",
+   "detail": "The Financial Times reports that US corporate finance chiefs expect strong inflation pressures to continue into 2027 even with the Federal Reserve raising rates. The report gives no figures.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "dd4c354c7e6c2a98"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4rzb4otvb2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4rzb4otvb2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ba06c56bea12",
+   "created_at": "2026-12-16T13:01:25Z"
+  },
   {
    "id": "d6182e718522",
    "ts": "2026-12-16T12:35:10Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "af015fadcd9a",
    "created_at": "2026-12-09T09:15:51Z"
-  },
-  {
-   "id": "39d1dd78051d",
-   "ts": "2026-12-09T06:15:06Z",
-   "headline": "US Senate publishes text of a stopgap spending bill to avoid a government shutdown on 12 December",
-   "detail": "Reuters reports that the US Senate published the text of a temporary bill to fund the federal government late on Tuesday. Funding runs out on 12 December.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "ae47bac75f7e5b9f"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n47pkphsri27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n47pkphsri27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "3b2002fc59e0",
-   "created_at": "2026-12-09T06:15:54Z"
   }
  ]
 }
