@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T06:35:54Z",
+ "generated_at": "2026-12-16T07:05:57Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "eb0c21fa6ca4",
+   "ts": "2026-12-16T07:02:10Z",
+   "headline": "PM Burnham warns an AI-assisted cyber attack in coming weeks could stop people withdrawing money from banks",
+   "detail": "The FT reports that UK prime minister Andy Burnham warned of a possible AI-assisted cyber attack on Britain that could block cash withdrawals from a bank. He said the government is doing all it can to stop that happening.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "92655b5e54143b11"
+   ],
+   "sources": [
+    {
+     "author": "tonytassell.bsky.social",
+     "uri": "at://did:plc:36jf3cibx5co5hmiknqtw7dd/app.bsky.feed.post/3n4rfhddrb22t",
+     "url": "https://bsky.app/profile/tonytassell.bsky.social/post/3n4rfhddrb22t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "05aaeb543def",
+   "created_at": "2026-12-16T07:05:57Z"
+  },
   {
    "id": "59c4b4a6be3c",
    "ts": "2026-12-16T06:35:10Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "a3164c324449",
    "created_at": "2026-12-08T12:05:44Z"
-  },
-  {
-   "id": "2d1dc05c272a",
-   "ts": "2026-12-08T11:45:11Z",
-   "headline": "German industrial production falls by more than expected in October",
-   "detail": "Reuters reports that German industrial output fell by more than forecast in October, after a drop in industrial orders. Economists said the sector is likely to weigh on fourth-quarter growth.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "31bc63a77857049e"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n45rjzvwyu2k",
-     "url": "https://bsky.app/profile/reuters.com/post/3n45rjzvwyu2k"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4dcb2438863f",
-   "created_at": "2026-12-08T11:45:59Z"
   }
  ]
 }
