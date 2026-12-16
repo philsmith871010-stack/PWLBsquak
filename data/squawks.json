@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T11:40:48Z",
+ "generated_at": "2026-12-16T12:35:43Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d6182e718522",
+   "ts": "2026-12-16T12:35:10Z",
+   "headline": "Eurozone business growth slows to a six-month low in December, flash PMI shows, though new orders and confidence improve",
+   "detail": "A survey reported by Reuters shows eurozone activity grew at its slowest pace in six months in December, held back by a deepening downturn in France and weaker momentum in Germany. New orders picked up and inflation pressures continued to ease.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "f129058f468776ae"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ry2rrcmx2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ry2rrcmx2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "cd177e0f88e5",
+   "created_at": "2026-12-16T12:35:43Z"
+  },
   {
    "id": "1c74ca24bcec",
    "ts": "2026-12-16T11:40:16Z",
@@ -4259,33 +4280,6 @@
    "model": "opus",
    "run_id": "3b2002fc59e0",
    "created_at": "2026-12-09T06:15:54Z"
-  },
-  {
-   "id": "1f32a95fe54d",
-   "ts": "2026-12-09T06:00:25Z",
-   "headline": "RBNZ raises its cash rate and signals a steeper path of further hikes",
-   "detail": "New Zealand's central bank raised interest rates on Wednesday, said more increases are likely and pointed to a steeper tightening path to stop inflation pressures becoming entrenched, Reuters reports. The New Zealand dollar firmed after the decision, while the US dollar held near a 21-month high ahead of the Fed decision.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "67f4cd009cbf6ee1",
-    "b6037f3e0aecbd8a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n47oqhhnqx26",
-     "url": "https://bsky.app/profile/reuters.com/post/3n47oqhhnqx26"
-    },
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n47nm6cmem2m",
-     "url": "https://bsky.app/profile/reuters.com/post/3n47nm6cmem2m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "048e68725243",
-   "created_at": "2026-12-09T06:05:44Z"
   }
  ]
 }
