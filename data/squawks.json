@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T17:10:55Z",
+ "generated_at": "2026-12-17T17:40:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "26de343f055f",
+   "ts": "2026-12-17T17:40:15Z",
+   "headline": "US weekly jobless claims fall to their lowest level in more than 57 years",
+   "detail": "Reuters reports that new US claims for unemployment benefits fell last week to their lowest in more than 57 years. The report says this points to a rebound in nonfarm payrolls after November's unexpected decline.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "71c501c675f93512"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4uzl7xzur24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4uzl7xzur24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "39b9769c7cfb",
+   "created_at": "2026-12-17T17:40:55Z"
+  },
   {
    "id": "bcf6fd133a1b",
    "ts": "2026-12-17T17:10:00Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "8f5acf4a014c",
    "created_at": "2026-12-10T16:01:19Z"
-  },
-  {
-   "id": "14fd244d54f9",
-   "ts": "2026-12-10T14:59:35Z",
-   "headline": "Trump says the US and China will extend their trade truce ahead of his meeting with Xi next week",
-   "detail": "The FT reports that US President Trump said the trade truce between the US and China will be extended. The decision comes before his meeting with Chinese President Xi Jinping next week.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "b27b071c51b10ba4"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4d5diku4l2d",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4d5diku4l2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4882d1d4c7d7",
-   "created_at": "2026-12-10T15:01:29Z"
   }
  ]
 }
