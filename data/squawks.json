@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T17:40:55Z",
+ "generated_at": "2026-12-17T17:45:58Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "56fcf6611dba",
+   "ts": "2026-12-17T17:44:44Z",
+   "headline": "Provisional 2027-28 local government finance settlement raises overall English council funding, with wide variation, IFS says",
+   "detail": "The Institute for Fiscal Studies says the provisional local government finance settlement published today increases total funding for English councils next year. It adds that the effect differs widely across the country as funding redistribution and reform continue.",
+   "category": "fiscal",
+   "importance": 2,
+   "source_event_ids": [
+    "3fd379eb05f09aab"
+   ],
+   "sources": [
+    {
+     "author": "theifs.bsky.social",
+     "uri": "at://did:plc:migxim34fyw7yvdbzw5maym5/app.bsky.feed.post/3n4uztakhu723",
+     "url": "https://bsky.app/profile/theifs.bsky.social/post/3n4uztakhu723"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a3ea3493f6f9",
+   "created_at": "2026-12-17T17:45:58Z"
+  },
   {
    "id": "26de343f055f",
    "ts": "2026-12-17T17:40:15Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "01fa8e74fb8a",
    "created_at": "2026-12-10T16:20:51Z"
-  },
-  {
-   "id": "53284d92351d",
-   "ts": "2026-12-10T16:00:58Z",
-   "headline": "Fed expected to finalise rule changes cutting capital requirements for big US banks on Thursday, Reuters reports",
-   "detail": "Reuters reports that US regulators appointed by President Trump are expected on Thursday to adopt broad rules lowering capital requirements for large Wall Street banks. The move would close a long-running dispute between regulators and the industry.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "617fd8dde809104c"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4darahssv2d",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4darahssv2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8f5acf4a014c",
-   "created_at": "2026-12-10T16:01:19Z"
   }
  ]
 }
