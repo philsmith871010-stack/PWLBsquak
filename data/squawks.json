@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T20:50:59Z",
+ "generated_at": "2026-12-17T21:40:58Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "f0aa6a47943b",
+   "ts": "2026-12-17T21:40:18Z",
+   "headline": "S&P warns over three-quarters of sovereign borrowers could fall to junk ratings by 2070 on ageing costs",
+   "detail": "S&P Global Ratings said on Thursday that more than three-quarters of the world's sovereign borrowers could be rated junk by 2070 unless governments tackle the rising cost of ageing populations, Reuters reports.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "c5a480eafdf30f6f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vgyhkwdg2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4vgyhkwdg2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4458c694ca6a",
+   "created_at": "2026-12-17T21:40:58Z"
+  },
   {
    "id": "c814ba7bdb85",
    "ts": "2026-12-17T20:50:10Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "0dcacebf8df7",
    "created_at": "2026-12-10T22:01:20Z"
-  },
-  {
-   "id": "29279a06e57b",
-   "ts": "2026-12-10T20:15:10Z",
-   "headline": "Canada's PM Carney says US-Canada trade talks have made no progress since the leaders met last month",
-   "detail": "Canadian Prime Minister Mark Carney told reporters on Thursday that there has been no progress towards a possible US-Canada trade deal since he met the US president last month, Reuters reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "f5c616fe6c52e1fa"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4doxslx4k2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4doxslx4k2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "3cb52045e9f2",
-   "created_at": "2026-12-10T20:15:51Z"
   }
  ]
 }
