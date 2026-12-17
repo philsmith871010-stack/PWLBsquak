@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T17:05:46Z",
+ "generated_at": "2026-12-17T17:10:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "bcf6fd133a1b",
+   "ts": "2026-12-17T17:10:00Z",
+   "headline": "US House passes bill banning Chinese cars from the US until at least 2042 and sends it to Trump",
+   "detail": "Reuters reports the US House approved the legislation by a large majority on Thursday, calling it the most significant auto legislation in decades. The bill now goes to President Trump for approval.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "3288e1f38ea082f0"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4uxv4mgnk2z",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4uxv4mgnk2z"
+    }
+   ],
+   "model": "opus",
+   "run_id": "fa96eaa1e4da",
+   "created_at": "2026-12-17T17:10:55Z"
+  },
   {
    "id": "002d92825d1d",
    "ts": "2026-12-17T17:05:05Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "4882d1d4c7d7",
    "created_at": "2026-12-10T15:01:29Z"
-  },
-  {
-   "id": "458b967a5dcd",
-   "ts": "2026-12-10T14:48:28Z",
-   "headline": "Chancellor Healey does not rule out UK tax rises to fund the spending review, FT reports",
-   "detail": "The Financial Times reports that Chancellor Rachel Healey declined to rule out tax increases to pay for the spending review. It says she faces hard choices over how to divide spending between departments before the next election.",
-   "category": "fiscal",
-   "importance": 2,
-   "source_event_ids": [
-    "c924a187d29c5269"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4d4pmn3ke2b",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4d4pmn3ke2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5ae4bd3a40c3",
-   "created_at": "2026-12-10T14:51:02Z"
   }
  ]
 }
