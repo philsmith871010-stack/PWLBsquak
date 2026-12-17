@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T19:50:53Z",
+ "generated_at": "2026-12-17T20:01:17Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "42d6bfaec0e7",
+   "ts": "2026-12-17T20:00:56Z",
+   "headline": "US import prices rise unexpectedly in November as food and capital goods costs climb",
+   "detail": "Reuters reports that US import prices rose unexpectedly in November. A small fall in fuel costs was outweighed by sharp increases for a range of goods, including food and capital goods.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "30b8dcd81cfc11ed"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vbgs44kf2l",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4vbgs44kf2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9938d6555d5f",
+   "created_at": "2026-12-17T20:01:17Z"
+  },
   {
    "id": "9bf871779d3e",
    "ts": "2026-12-17T19:50:10Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "ebb97f3c9b43",
    "created_at": "2026-12-10T20:05:44Z"
-  },
-  {
-   "id": "154724a72dae",
-   "ts": "2026-12-10T19:25:06Z",
-   "headline": "Reuters poll: narrow majority of economists expect BoE to hold Bank Rate at 4.00% on 17 December",
-   "detail": "According to a Reuters poll, a slim majority of economists expect the Bank of England to keep Bank Rate at 4.00% on 17 December, and that majority is shrinking fast. Financial markets are pricing a rate rise as inflation keeps climbing.",
-   "category": "boe",
-   "importance": 2,
-   "source_event_ids": [
-    "7e37dfe27f291c8a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4dm6bg7762b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4dm6bg7762b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6bb44880ce6c",
-   "created_at": "2026-12-10T19:25:44Z"
   }
  ]
 }
