@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T09:31:05Z",
+ "generated_at": "2026-12-17T09:50:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "1455921d14ef",
+   "ts": "2026-12-17T09:50:07Z",
+   "headline": "UK government to cap long-distance anytime train fares at 60p a mile under PM Burnham's 10-year plan",
+   "detail": "On Thursday the government announced a price cap of 60 pence a mile on long-distance anytime rail tickets. The cap is part of Prime Minister Andy Burnham's 10-year plan, Reuters reports.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "20dfae1083f1c380"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4u7ckt2v42p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4u7ckt2v42p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "05ce09758149",
+   "created_at": "2026-12-17T09:50:54Z"
+  },
   {
    "id": "2740c18a3083",
    "ts": "2026-12-17T09:30:47Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "0140dcb108f1",
    "created_at": "2026-12-09T21:01:16Z"
-  },
-  {
-   "id": "2e22aa8c5678",
-   "ts": "2026-12-09T20:50:02Z",
-   "headline": "Fed's quarter-point rate rise is unanimous, despite Trump pressing for cuts, Semafor reports",
-   "detail": "Semafor reports that Federal Reserve policymakers voted unanimously for the quarter-point increase. The report says this went against public and private calls from President Trump to cut rates.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "ad66d7d2165b59ce"
-   ],
-   "sources": [
-    {
-     "author": "semafor.com",
-     "uri": "at://did:plc:2jwxoziacifmtqa5felhqms6/app.bsky.feed.post/3n4bah7yvdl2c",
-     "url": "https://bsky.app/profile/semafor.com/post/3n4bah7yvdl2c"
-    }
-   ],
-   "model": "opus",
-   "run_id": "62dbdd9e344b",
-   "created_at": "2026-12-09T20:50:53Z"
   }
  ]
 }
