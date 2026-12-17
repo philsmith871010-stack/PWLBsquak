@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T10:31:07Z",
+ "generated_at": "2026-12-17T10:55:41Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "05305a01d822",
+   "ts": "2026-12-17T10:51:14Z",
+   "headline": "Failing English water companies are to be moved into mutual ownership, Guardian reports, on BoE decision day",
+   "detail": "The Guardian's business live coverage reports that failing water companies in England will be taken under mutual ownership. The report comes on the day of the Bank of England's rate decision.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "352dd528e7d1a122"
+   ],
+   "sources": [
+    {
+     "author": "rjpartington.bsky.social",
+     "uri": "at://did:plc:7gxgy7wfvg4tdsspy32rcvvw/app.bsky.feed.post/3n4ucptzq3k2p",
+     "url": "https://bsky.app/profile/rjpartington.bsky.social/post/3n4ucptzq3k2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9f0e1b03578a",
+   "created_at": "2026-12-17T10:55:41Z"
+  },
   {
    "id": "5ce950fb2839",
    "ts": "2026-12-17T10:26:01Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "827000b6c6ab",
    "created_at": "2026-12-09T22:40:55Z"
-  },
-  {
-   "id": "949298facf2f",
-   "ts": "2026-12-09T21:45:11Z",
-   "headline": "Fed chair Warsh tells press conference US inflation is still too high and submits no projections of his own",
-   "detail": "Reuters reports that Fed Chairman Kevin Warsh said at his press conference that inflation remains too high. He did not submit projections, after the Fed raised rates by a quarter of a percentage point and signalled further rises in 2027.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "1edbca4201c59b73"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4bdjt3v6m2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4bdjt3v6m2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "343232e96fe2",
-   "created_at": "2026-12-09T21:45:52Z"
   }
  ]
 }
