@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T12:15:51Z",
+ "generated_at": "2026-12-17T12:35:56Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4084e631c24b",
+   "ts": "2026-12-17T12:34:57Z",
+   "headline": "PM Burnham's 10-year plan includes a pledge to increase council housebuilding, FT reports",
+   "detail": "The Financial Times reports that the Prime Minister's long-term agenda, set out on Thursday, includes promises to increase council housebuilding and to abolish the House of Lords. The report gives no figures.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "18645860c54c2187"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4uijc62jp2n",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4uijc62jp2n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "77a6366f0507",
+   "created_at": "2026-12-17T12:35:56Z"
+  },
   {
    "id": "ab692e8a255b",
    "ts": "2026-12-17T12:14:47Z",
@@ -4260,33 +4281,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4c3uddaht2b",
      "url": "https://bsky.app/profile/reuters.com/post/3n4c3uddaht2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "da590e4e205d",
-   "created_at": "2026-12-10T06:01:16Z"
-  },
-  {
-   "id": "0fe16847b121",
-   "ts": "2026-12-10T03:50:11Z",
-   "headline": "US Senate fails to advance its year-end funding bill, leaving the government shutdown deadline later this week unresolved",
-   "detail": "The Republican-led Senate failed on Wednesday to move forward with its own year-end funding bill, Reuters reports. Earlier, the House passed a narrower bill to fund the government until March, according to the FT.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "174b343bda02165e",
-    "0836baf208b5589a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4bxwit2ui2r",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4bxwit2ui2r"
-    },
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4bk767ihq2o",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4bk767ihq2o"
     }
    ],
    "model": "opus",
