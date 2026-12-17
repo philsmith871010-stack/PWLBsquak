@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T13:25:45Z",
+ "generated_at": "2026-12-17T13:31:08Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "73e4a1012d6e",
+   "ts": "2026-12-17T13:30:55Z",
+   "headline": "Higher energy bills added 0.9 points to inflation for the poorest UK households from June to September, Resolution Foundation says",
+   "detail": "The Resolution Foundation says the effect on the richest households over the same period was 0.5 percentage points.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "5082b63650a3186b"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4ulnerx7z2a",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4ulnerx7z2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e8262c4fdc66",
+   "created_at": "2026-12-17T13:31:08Z"
+  },
+  {
+   "id": "4e3f773abbab",
+   "ts": "2026-12-17T13:26:13Z",
+   "headline": "ECB raises interest rates by a quarter point to 2.75%",
+   "detail": "The FT reports that this is the ECB's third rate rise this year. It comes despite a fall in energy prices.",
+   "category": "global_rates",
+   "importance": 3,
+   "source_event_ids": [
+    "818f53bbfdbc5780"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4ulexnuzc2t",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4ulexnuzc2t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e8262c4fdc66",
+   "created_at": "2026-12-17T13:31:08Z"
+  },
   {
    "id": "4274b996f737",
    "ts": "2026-12-17T13:25:05Z",
@@ -4238,48 +4280,6 @@
    "model": "opus",
    "run_id": "d1d368975ef3",
    "created_at": "2026-12-10T07:01:14Z"
-  },
-  {
-   "id": "382c7b859aae",
-   "ts": "2026-12-10T06:25:08Z",
-   "headline": "EU Council and European Parliament agree legal framework for the digital euro, including caps on holdings",
-   "detail": "The Council of the EU said on Thursday it had reached a deal with the European Parliament on legislation for a digital euro and on protecting cash. The deal includes limits on how many digital euros a user can hold in a wallet at any one time, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "8ea8e2b79226ef81"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4callbzg62k",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4callbzg62k"
-    }
-   ],
-   "model": "opus",
-   "run_id": "327d495b89de",
-   "created_at": "2026-12-10T06:25:41Z"
-  },
-  {
-   "id": "74c43ae0a452",
-   "ts": "2026-12-10T06:05:04Z",
-   "headline": "US House passes changes to the new energy-permitting law and sends them to Trump",
-   "detail": "Reuters reports that the US House of Representatives passed the bill by voice vote on Wednesday. It amends the energy-permitting law Trump signed last week to address concerns raised by tribes and landowners.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "a2e78049cd434590"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4c7hp2ie626",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4c7hp2ie626"
-    }
-   ],
-   "model": "opus",
-   "run_id": "caa16e2396e3",
-   "created_at": "2026-12-10T06:05:47Z"
   }
  ]
 }
