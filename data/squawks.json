@@ -1,8 +1,35 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T12:05:45Z",
+ "generated_at": "2026-12-17T12:15:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ab692e8a255b",
+   "ts": "2026-12-17T12:14:47Z",
+   "headline": "BoE MPC splits 5-4 in favour of holding Bank Rate at 4%; sterling falls to fresh lows",
+   "detail": "The Monetary Policy Committee voted five to four to keep Bank Rate at 4%, with the hold following a recent drop in oil prices, the FT reports. Sterling was reported at fresh lows after the decision.",
+   "category": "boe",
+   "importance": 3,
+   "source_event_ids": [
+    "f6d3607ebe01871c",
+    "09aecb60659f6e22"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4uhfa776o2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4uhfa776o2h"
+    },
+    {
+     "author": "chriswhittall.bsky.social",
+     "uri": "at://did:plc:mw33frnll5jjux3vvkfyyrdt/app.bsky.feed.post/3n4uhfmbjvk2f",
+     "url": "https://bsky.app/profile/chriswhittall.bsky.social/post/3n4uhfmbjvk2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f0e034b799ba",
+   "created_at": "2026-12-17T12:15:51Z"
+  },
   {
    "id": "e3c398fce42f",
    "ts": "2026-12-17T12:05:19Z",
@@ -4260,27 +4287,6 @@
      "author": "financialtimes.com",
      "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4bk767ihq2o",
      "url": "https://bsky.app/profile/financialtimes.com/post/3n4bk767ihq2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "da590e4e205d",
-   "created_at": "2026-12-10T06:01:16Z"
-  },
-  {
-   "id": "3acdd130c90b",
-   "ts": "2026-12-10T03:00:37Z",
-   "headline": "Reuters poll shows economists expect a BoJ quarter-point hike this month and Japanese rates at 2% before the end of 2027",
-   "detail": "Economists polled by Reuters expect the Bank of Japan to raise rates by a quarter-point in December, again by the end of March, and once more to 2% before 2027 ends, with inflation still above target.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "94932e337aed90f9"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4bv5umnaq2b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4bv5umnaq2b"
     }
    ],
    "model": "opus",
