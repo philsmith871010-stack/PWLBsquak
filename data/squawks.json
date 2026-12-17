@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T16:05:50Z",
+ "generated_at": "2026-12-17T16:11:03Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "69686e82a785",
+   "ts": "2026-12-17T16:10:09Z",
+   "headline": "Iran's Revolutionary Guards say two oil tankers struck naval mines and caught fire in the east of the Strait of Hormuz",
+   "detail": "Reuters reports that the Revolutionary Guards navy said on Thursday the two tankers exploded during oil transfers after hitting mines. It called the incident part of a new phase of controlling maritime traffic in the waterway.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "720afb768969fb9b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4uuk4hky52f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4uuk4hky52f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "2deaea45aaa4",
+   "created_at": "2026-12-17T16:11:03Z"
+  },
   {
    "id": "60bccb5dd99b",
    "ts": "2026-12-17T16:05:06Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "6a8d477872db",
    "created_at": "2026-12-10T12:01:54Z"
-  },
-  {
-   "id": "29d393613be1",
-   "ts": "2026-12-10T11:40:09Z",
-   "headline": "Rubio says India and US are unlikely to announce a trade deal at the Miami G20 summit, though the two sides are close",
-   "detail": "US Secretary of State Marco Rubio said India and the United States had made significant progress towards a trade agreement and were close to a deal, but were unlikely to announce one at the G20 summit in Miami, Reuters reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "6b3f23ab3e21072b"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4cs6ux2vl2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4cs6ux2vl2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ad33868585f7",
-   "created_at": "2026-12-10T11:40:51Z"
   }
  ]
 }
