@@ -1,8 +1,92 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T22:50:50Z",
+ "generated_at": "2026-12-17T06:01:16Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "6ac0ebb96671",
+   "ts": "2026-12-17T02:20:09Z",
+   "headline": "EU leaders appoint Pablo Hernandez de Cos as the next ECB president",
+   "detail": "Reuters reports that EU leaders named the Spanish central banker as the next head of the European Central Bank on Wednesday. Reuters describes the choice as pointing to policy continuity.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "3e95725c9a62e722"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tg5xobrc2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4tg5xobrc2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b537e58eb108",
+   "created_at": "2026-12-17T06:01:16Z"
+  },
+  {
+   "id": "80d9f847289f",
+   "ts": "2026-12-17T01:00:35Z",
+   "headline": "Trump gives no sign of progress on extending the US-China trade truce before it expires on 10 January",
+   "detail": "In an interview with Reuters on Wednesday, the US President said he would be open to safeguards on AI models if President Xi agreed to do the same. He did not say whether the two sides were any closer to extending the truce.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "97c65556e4040556"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tbpo7lja2l",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4tbpo7lja2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b537e58eb108",
+   "created_at": "2026-12-17T06:01:16Z"
+  },
+  {
+   "id": "882699300cc3",
+   "ts": "2026-12-17T00:50:11Z",
+   "headline": "Canada's Carney says trade talks with the US will continue in coming days, with no agreement yet",
+   "detail": "The Canadian Prime Minister said on Wednesday that Canadian and US officials have held talks on a possible trade deal and will meet again in the coming days, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "09b97286506cb26e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tb53oukh2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4tb53oukh2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b537e58eb108",
+   "created_at": "2026-12-17T06:01:16Z"
+  },
+  {
+   "id": "c1dbc441b7f2",
+   "ts": "2026-12-16T23:12:26Z",
+   "headline": "Welfare reform to be central to PM Burnham's 10-year plan for Britain, FT reports",
+   "detail": "The Financial Times reports that the plan is also expected to include greater public control over privatised utilities, re-industrialisation and social housing.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "4e5f7c54c9d17a0b"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4t3obom3o23",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4t3obom3o23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b537e58eb108",
+   "created_at": "2026-12-17T06:01:16Z"
+  },
   {
    "id": "bfdd3ffbbeb9",
    "ts": "2026-12-16T22:50:12Z",
@@ -4196,90 +4280,6 @@
    "model": "opus",
    "run_id": "e03e49d0b2bc",
    "created_at": "2026-12-09T18:20:52Z"
-  },
-  {
-   "id": "f5a6c429bf18",
-   "ts": "2026-12-09T17:40:11Z",
-   "headline": "PM Burnham says a new BBC funding plan is due next week as MPs warn against adding the licence fee to council tax bills",
-   "detail": "According to the FT, MPs have warned the prime minister against collecting the BBC licence fee through council tax bills. He defended the broadcaster and said the new funding plan would be set out next week.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "3aca6c9f5f6164a5"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4avtq7b442d",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4avtq7b442d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c99d4781f143",
-   "created_at": "2026-12-09T17:40:55Z"
-  },
-  {
-   "id": "bc5bc2da135c",
-   "ts": "2026-12-09T17:10:09Z",
-   "headline": "Economists expect the Bank of Canada to raise rates to 2.75% on Wednesday, a second hike in a row, Reuters reports",
-   "detail": "Economists polled by Reuters expect the Bank of Canada to raise rates to 2.75% on Wednesday. It would be the second rise in a row, as the bank tries to stop higher energy costs spreading to other prices.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "bff215666ab0e5a6"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4au62cei322",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4au62cei322"
-    }
-   ],
-   "model": "opus",
-   "run_id": "be8305c85e65",
-   "created_at": "2026-12-09T17:10:53Z"
-  },
-  {
-   "id": "b4ee64795261",
-   "ts": "2026-12-09T14:43:35Z",
-   "headline": "PM Burnham does not rule out new levies via council tax or charges on streaming firms to fund the BBC",
-   "detail": "City AM reports that the Prime Minister refused to rule out funding the BBC through council taxes or state-imposed charges on streaming companies, and hinted at widening the scope of the licence fee. A government decision is due next week.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "74c61b87e22e6ca4"
-   ],
-   "sources": [
-    {
-     "author": "cityam.com.web.brid.gy",
-     "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n4armiso5ju2",
-     "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n4armiso5ju2"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c4b0e85d1cd5",
-   "created_at": "2026-12-09T16:25:44Z"
-  },
-  {
-   "id": "d82531f3a83e",
-   "ts": "2026-12-09T16:19:11Z",
-   "headline": "US existing home sales fall to their lowest annual pace since 2010 as high borrowing costs weigh, FT reports",
-   "detail": "The Financial Times reports that the annual pace of sales of previously owned US homes has dropped to a 16-year low. It links the fall to high borrowing costs.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "cdd5a8fe023c3055"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4arcvs4js2m",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4arcvs4js2m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b0edb814095a",
-   "created_at": "2026-12-09T16:20:57Z"
   }
  ]
 }
