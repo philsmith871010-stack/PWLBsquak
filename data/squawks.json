@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T20:01:17Z",
+ "generated_at": "2026-12-17T20:50:59Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "c814ba7bdb85",
+   "ts": "2026-12-17T20:50:10Z",
+   "headline": "US bank stocks record their longest losing streak in at least two decades, Reuters reports",
+   "detail": "Reuters reports that US bank shares have fallen for their longest run in at least 20 years. It cites concerns about cybersecurity, economic growth and whether the AI trade can last.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "ff203b984b9db33b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ve6suf4l2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ve6suf4l2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "44cd392fae2f",
+   "created_at": "2026-12-17T20:50:59Z"
+  },
   {
    "id": "42d6bfaec0e7",
    "ts": "2026-12-17T20:00:56Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "3cb52045e9f2",
    "created_at": "2026-12-10T20:15:51Z"
-  },
-  {
-   "id": "6d5b91fe904b",
-   "ts": "2026-12-10T20:05:06Z",
-   "headline": "Trump says Fed chair Warsh lacks the courage to push his Board colleagues towards rate cuts",
-   "detail": "Reuters reports that President Trump criticised Federal Reserve chair Kevin Warsh for not leading his colleagues to cut rates. Reuters describes it as his most direct criticism yet of his chosen Fed chair, coming after the Fed's quarter-point rate rise.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "b91475b5bd578748"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4dofryqmu26",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4dofryqmu26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ebb97f3c9b43",
-   "created_at": "2026-12-10T20:05:44Z"
   }
  ]
 }
