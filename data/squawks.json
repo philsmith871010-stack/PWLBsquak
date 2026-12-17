@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T08:05:58Z",
+ "generated_at": "2026-12-17T08:11:01Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "c406147db0b6",
+   "ts": "2026-12-17T08:10:04Z",
+   "headline": "Japan weighs issuing about 40tn yen of new debt in fiscal year starting April, Reuters reports",
+   "detail": "Two people familiar with the government's thinking told Reuters on Thursday that Japan is considering about 40 trillion yen ($246.70 billion) of new debt issuance for the fiscal year beginning in April. The sources described the figure as broadly in line with market projections.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "928a6c0b5f220fbd"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tzpnrptl2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4tzpnrptl2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "97bb7e2269ff",
+   "created_at": "2026-12-17T08:11:01Z"
+  },
   {
    "id": "34b48a6fc3df",
    "ts": "2026-12-17T08:05:04Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "5091269ecf3f",
    "created_at": "2026-12-09T19:40:51Z"
-  },
-  {
-   "id": "640a771a4ec4",
-   "ts": "2026-12-09T19:35:10Z",
-   "headline": "Bank of Canada raises its key policy rate to 2.75%, as expected",
-   "detail": "The Bank of Canada lifted its policy rate to 2.75% on Wednesday, Reuters reports. The bank said this should leave monetary policy well positioned to manage risks from higher energy prices spilling over into the economy.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "58fb302df725853d"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4b4bdtuz627",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4b4bdtuz627"
-    }
-   ],
-   "model": "opus",
-   "run_id": "210c815d8cee",
-   "created_at": "2026-12-09T19:35:45Z"
   }
  ]
 }
