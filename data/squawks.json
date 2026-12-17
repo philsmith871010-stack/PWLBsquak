@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T12:50:51Z",
+ "generated_at": "2026-12-17T13:25:45Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4274b996f737",
+   "ts": "2026-12-17T13:25:05Z",
+   "headline": "Taiwan's central bank raises its benchmark rate for the first time in three years to curb inflation",
+   "detail": "Reuters reports that Taiwan's central bank lifted its benchmark rate on Thursday to its highest in almost 20 years and also raised its growth outlook for the year, citing strong tech-driven exports. The report did not give the size of the rise.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "e91316f1bae72d50"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ulcwpcaz2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ulcwpcaz2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d40e392ac8ce",
+   "created_at": "2026-12-17T13:25:45Z"
+  },
   {
    "id": "d05f9d42f671",
    "ts": "2026-12-17T12:50:14Z",
@@ -4254,33 +4275,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4c7hp2ie626",
      "url": "https://bsky.app/profile/reuters.com/post/3n4c7hp2ie626"
-    }
-   ],
-   "model": "opus",
-   "run_id": "caa16e2396e3",
-   "created_at": "2026-12-10T06:05:47Z"
-  },
-  {
-   "id": "4fda9426f193",
-   "ts": "2026-12-10T05:17:18Z",
-   "headline": "Ukraine's defence after a truce could cost up to $900bn over 10 years, half that if Kyiv joins Nato, FT reports",
-   "detail": "The Financial Times reports that scenarios agreed with western partners put the cost of Ukraine's security at up to $900bn over the 10 years after a truce with Russia. The estimate would be halved if Ukraine joined Nato.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "75c89c504a93d4e8",
-    "6bda3fc157cf6323"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4c4sbeghu2u",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4c4sbeghu2u"
-    },
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4c4yt5ada2h",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4c4yt5ada2h"
     }
    ],
    "model": "opus",
