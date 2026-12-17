@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T18:16:16Z",
+ "generated_at": "2026-12-17T19:01:18Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "f9c3e8194b2f",
+   "ts": "2026-12-17T19:00:55Z",
+   "headline": "US single-family housing starts fall to a 6-1/2-year low in November as permits drop sharply",
+   "detail": "Reuters reports that US single-family homebuilding dropped to its lowest in six and a half years in November and that permits for future construction fell steeply. It attributes the weaker demand to higher mortgage rates and inflation.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "322eee312a51140a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4v63hkjc52s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4v63hkjc52s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6d161e4ead17",
+   "created_at": "2026-12-17T19:01:18Z"
+  },
   {
    "id": "a21a67b408ae",
    "ts": "2026-12-17T18:15:10Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "a0a35af27131",
    "created_at": "2026-12-10T18:35:46Z"
-  },
-  {
-   "id": "35cefde16a90",
-   "ts": "2026-12-10T18:05:05Z",
-   "headline": "US weekly jobless claims rise moderately, Reuters reports",
-   "detail": "Reuters says new US claims for unemployment benefits rose moderately last week. The report follows an unexpected fall in nonfarm payrolls in November.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "1193be35ebf65d29"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4dhp6j6vi27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4dhp6j6vi27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6f56f67bdfdf",
-   "created_at": "2026-12-10T18:05:44Z"
   }
  ]
 }
