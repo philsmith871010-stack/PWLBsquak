@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T16:55:56Z",
+ "generated_at": "2026-12-17T17:05:46Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "002d92825d1d",
+   "ts": "2026-12-17T17:05:05Z",
+   "headline": "BoE signals Bank Rate could rise at its next meeting in February after surprising investors with a hold",
+   "detail": "Reuters reports that the Bank of England said a rate increase might come at its February meeting. The decision to hold rates had wrong-footed investors.",
+   "category": "boe",
+   "importance": 2,
+   "source_event_ids": [
+    "27cec21033792a74"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4uxmdiu2g23",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4uxmdiu2g23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b98e88d7e1c8",
+   "created_at": "2026-12-17T17:05:46Z"
+  },
   {
    "id": "fbf29f5cdbc4",
    "ts": "2026-12-17T16:55:38Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "5ae4bd3a40c3",
    "created_at": "2026-12-10T14:51:02Z"
-  },
-  {
-   "id": "86ece09f90ec",
-   "ts": "2026-12-10T14:40:12Z",
-   "headline": "China pledges to pursue more balanced trade but signals no big change in industrial policy ahead of Trump-Xi meeting",
-   "detail": "Reuters reports that China committed on Thursday to promoting more balanced trade but gave no sign of major changes to its industrial policy. President Xi and President Trump are due to meet next week to manage growing tensions.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "ee9ca3831531d569"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4d4atiuzt2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4d4atiuzt2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0ec58d344210",
-   "created_at": "2026-12-10T14:40:53Z"
   }
  ]
 }
