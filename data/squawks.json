@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T09:50:54Z",
+ "generated_at": "2026-12-17T10:31:07Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "5ce950fb2839",
+   "ts": "2026-12-17T10:26:01Z",
+   "headline": "China signals it will extend its trade war truce with the US, FT reports",
+   "detail": "The Financial Times reports that China has signalled the US-China trade truce will be extended. Before the G20 summit, President Trump had said the truce would run past its 10 January deadline.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "74047d3ffa6beaf5"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4ubcrbrrd2t",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4ubcrbrrd2t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0ed2f5a493ff",
+   "created_at": "2026-12-17T10:31:07Z"
+  },
   {
    "id": "1455921d14ef",
    "ts": "2026-12-17T09:50:07Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "343232e96fe2",
    "created_at": "2026-12-09T21:45:52Z"
-  },
-  {
-   "id": "be6deb9b9769",
-   "ts": "2026-12-09T21:00:24Z",
-   "headline": "US asks traders and shipowners to move more crude through the Strait of Hormuz despite Iranian attacks, FT reports",
-   "detail": "The Financial Times reports that US officials are asking companies to send larger volumes of oil through the waterway even though Iran has carried out attacks there. The report does not mention any market reaction.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "5f7617b39f82b562"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4bazqn4il2e",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4bazqn4il2e"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0140dcb108f1",
-   "created_at": "2026-12-09T21:01:16Z"
   }
  ]
 }
