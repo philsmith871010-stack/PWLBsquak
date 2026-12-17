@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T10:55:41Z",
+ "generated_at": "2026-12-17T12:01:15Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "dc755aedc458",
+   "ts": "2026-12-17T12:00:11Z",
+   "headline": "China's commerce ministry hints it could open foreign subsidy investigations into EU companies",
+   "detail": "China's commerce ministry raised the possibility of foreign subsidy probes into EU firms at its regular press briefing on Thursday, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "1de8ad995f39b617"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ugl4yd6y2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ugl4yd6y2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "785aa6da7557",
+   "created_at": "2026-12-17T12:01:15Z"
+  },
   {
    "id": "05305a01d822",
    "ts": "2026-12-17T10:51:14Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "036e613c7cbe",
    "created_at": "2026-12-09T22:50:50Z"
-  },
-  {
-   "id": "924d85dac4bc",
-   "ts": "2026-12-09T22:40:11Z",
-   "headline": "US Treasury yields fall back after the Fed's unanimous quarter-point rate rise",
-   "detail": "Reuters reports that Treasury yields eased after the Federal Reserve raised rates by a quarter point on Wednesday and signalled further increases in 2027. The report gives no yield levels.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "62808c1d1a09b0fb"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4bgm6qin52d",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4bgm6qin52d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "827000b6c6ab",
-   "created_at": "2026-12-09T22:40:55Z"
   }
  ]
 }
