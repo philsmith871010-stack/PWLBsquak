@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T14:16:01Z",
+ "generated_at": "2026-12-17T16:05:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "60bccb5dd99b",
+   "ts": "2026-12-17T16:05:06Z",
+   "headline": "Cyberattack disrupts Orlen gas trading and its Czech and Lithuanian operations; Plock refinery cut off from IT systems",
+   "detail": "A spokesperson for Polish energy group Orlen said a cyberattack on Thursday disrupted its gas trading and forced the Plock refinery to disconnect from IT systems, Reuters reports. The attack also hit its Czech and Lithuanian operations.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "38bf05e38bd609cf"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4uub3ani72q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4uub3ani72q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "270ae4949e58",
+   "created_at": "2026-12-17T16:05:50Z"
+  },
   {
    "id": "a29499f026bd",
    "ts": "2026-12-17T14:15:23Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "ad33868585f7",
    "created_at": "2026-12-10T11:40:51Z"
-  },
-  {
-   "id": "a41d52e92d1b",
-   "ts": "2026-12-10T10:50:07Z",
-   "headline": "German inflation eases to 2.7% in November, final data confirm",
-   "detail": "Germany's federal statistics office said on Thursday that annual inflation eased to 2.7% in November, confirming the preliminary figure.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "7335a217d55fccaf"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4cpfg6rcf27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4cpfg6rcf27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "03554f971a2c",
-   "created_at": "2026-12-10T10:50:54Z"
   }
  ]
 }
