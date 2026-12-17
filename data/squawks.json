@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T08:11:01Z",
+ "generated_at": "2026-12-17T09:25:47Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "924a0f524516",
+   "ts": "2026-12-17T09:25:05Z",
+   "headline": "IEA expects global coal demand to hit a record 8.9bn tonnes this year as the Middle East conflict limits oil and gas flows",
+   "detail": "In its annual coal outlook, the International Energy Agency puts global coal demand for this year at 8.9 billion tonnes, 0.3% above 2025. It says the Middle East conflict cut oil and gas flows and pushed prices higher, which led many countries to burn more coal for power.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "8cc59e33dc66b172"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4u5vsir5v2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4u5vsir5v2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0b759ba140ee",
+   "created_at": "2026-12-17T09:25:47Z"
+  },
   {
    "id": "c406147db0b6",
    "ts": "2026-12-17T08:10:04Z",
@@ -4259,27 +4280,6 @@
    "model": "opus",
    "run_id": "e810fb915807",
    "created_at": "2026-12-09T19:45:56Z"
-  },
-  {
-   "id": "cd7b17db7289",
-   "ts": "2026-12-09T19:36:46Z",
-   "headline": "US House passes stopgap funding bill to avert a weekend government shutdown, sending it to the Senate",
-   "detail": "Reuters reports that the Republican-controlled US House of Representatives approved the stopgap funding legislation on Wednesday. The bill now goes to the Senate, where Reuters says its prospects are uncertain.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "06548b46b77cafc5"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4b4e73x6227",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4b4e73x6227"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5091269ecf3f",
-   "created_at": "2026-12-09T19:40:51Z"
   }
  ]
 }
