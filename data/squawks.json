@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T13:31:08Z",
+ "generated_at": "2026-12-17T13:45:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "5635c1398299",
+   "ts": "2026-12-17T13:45:09Z",
+   "headline": "Euro zone bond yields edge higher after ECB rate rise and inflation warning",
+   "detail": "Reuters reports euro zone government bond yields rose slightly on Thursday after the ECB raised rates as expected. The ECB warned that inflation could keep rising.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "a9e4ce7629cb44a4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4umgtikfj2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4umgtikfj2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e2be1d94cf44",
+   "created_at": "2026-12-17T13:45:52Z"
+  },
+  {
+   "id": "03af3dbb8249",
+   "ts": "2026-12-17T13:43:25Z",
+   "headline": "UK 2027 Spending Review confirmed for the autumn instead of the summer",
+   "detail": "An economist following the 10-year plan reports that the 2027 Spending Review has been confirmed for the autumn and is expected to run alongside the Budget. It had previously been due in the summer.",
+   "category": "fiscal",
+   "importance": 2,
+   "source_event_ids": [
+    "2e3ddc67f81e3622"
+   ],
+   "sources": [
+    {
+     "author": "benzaranko.bsky.social",
+     "uri": "at://did:plc:kehpugaokgf2xoovbavfsnad/app.bsky.feed.post/3n4umdq5x3s23",
+     "url": "https://bsky.app/profile/benzaranko.bsky.social/post/3n4umdq5x3s23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e2be1d94cf44",
+   "created_at": "2026-12-17T13:45:52Z"
+  },
   {
    "id": "73e4a1012d6e",
    "ts": "2026-12-17T13:30:55Z",
@@ -4238,48 +4280,6 @@
    "model": "opus",
    "run_id": "bee481782fbd",
    "created_at": "2026-12-10T08:01:14Z"
-  },
-  {
-   "id": "1030d7208fb0",
-   "ts": "2026-12-10T07:15:06Z",
-   "headline": "Hong Kong Monetary Authority raises its base rate by 25bp to 4.50%, following the Fed's hike",
-   "detail": "On Thursday the HKMA raised the base rate it charges through the overnight discount window by 25bp to 4.50%, following the US Federal Reserve's rate rise. Reuters reports that Hong Kong's major banks followed.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "12d74e4254df95b0"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4cdew22pz2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4cdew22pz2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5fd95e1813d1",
-   "created_at": "2026-12-10T07:15:59Z"
-  },
-  {
-   "id": "86f79f1edca5",
-   "ts": "2026-12-10T07:00:36Z",
-   "headline": "Dollar strengthens towards a 21-month high after the Fed's rate rise and signal of more tightening next year",
-   "detail": "Reuters reports the dollar strengthened against major currencies on Thursday and moved back towards a 21-month peak after the Federal Reserve raised rates overnight and signalled further tightening next year. Reuters also reports that weakness in the yen is making traders cautious.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "0fbe8df25981fb34"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4cckycic427",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4cckycic427"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d1d368975ef3",
-   "created_at": "2026-12-10T07:01:14Z"
   }
  ]
 }
