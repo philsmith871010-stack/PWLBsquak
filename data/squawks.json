@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T12:35:56Z",
+ "generated_at": "2026-12-17T12:50:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d05f9d42f671",
+   "ts": "2026-12-17T12:50:14Z",
+   "headline": "Bessent says Nvidia's H200 is the most advanced AI chip the US will sell to China, but the limit will rise over time",
+   "detail": "US Treasury Secretary Scott Bessent said the US will not sell China AI chips more advanced than Nvidia's H200, though that ceiling will rise, Reuters reports. The remarks follow China's statement that the US had offered to export more semiconductors.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "bbfb291207623a3c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ujemth5z23",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ujemth5z23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1f1604074dc0",
+   "created_at": "2026-12-17T12:50:51Z"
+  },
   {
    "id": "4084e631c24b",
    "ts": "2026-12-17T12:34:57Z",
@@ -4265,27 +4286,6 @@
    "model": "opus",
    "run_id": "caa16e2396e3",
    "created_at": "2026-12-10T06:05:47Z"
-  },
-  {
-   "id": "0f4d2846aedf",
-   "ts": "2026-12-10T05:00:33Z",
-   "headline": "Japan's annual wholesale inflation picks up for a second month in a row in November",
-   "detail": "Japanese data released on Thursday showed annual wholesale inflation accelerating for a second straight month in November, Reuters reports. Reuters says the data point to broadening price pressures ahead of the Bank of Japan's next decision.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "15e068ba9d940a0b"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4c3uddaht2b",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4c3uddaht2b"
-    }
-   ],
-   "model": "opus",
-   "run_id": "da590e4e205d",
-   "created_at": "2026-12-10T06:01:16Z"
   }
  ]
 }
