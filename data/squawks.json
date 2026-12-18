@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T20:40:57Z",
+ "generated_at": "2026-12-18T20:46:15Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "aad830f0be8f",
+   "ts": "2026-12-18T20:45:12Z",
+   "headline": "US Senate passes farm bill permitting year-round sales of higher-ethanol E15 gasoline",
+   "detail": "Reuters reports that the US Senate has approved a farm bill allowing E15 gasoline to be sold all year round, after years of lobbying by corn farmers and biofuel producers. Reuters says any relief for motorists facing high fuel prices is unlikely to be immediate.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "3fcda1c49f39ee95"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xueumwyf2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xueumwyf2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4784039b14cb",
+   "created_at": "2026-12-18T20:46:15Z"
+  },
   {
    "id": "6687219687bc",
    "ts": "2026-12-18T20:40:15Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "417941417949",
    "created_at": "2026-12-11T19:45:49Z"
-  },
-  {
-   "id": "72a0713a2a62",
-   "ts": "2026-12-11T19:25:04Z",
-   "headline": "IEA says global diesel market will stay tight in the first half of 2027 despite the recent return to surplus",
-   "detail": "The International Energy Agency said on Friday that stronger demand and lower refinery processing rates will keep the global diesel market tight in the first half of 2027, offsetting a recent return to surplus, Reuters reports.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "15e35523f0f930d9"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4g4n54hxr2u",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4g4n54hxr2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b2a6a8134f3d",
-   "created_at": "2026-12-11T19:25:48Z"
   }
  ]
 }
