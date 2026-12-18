@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T07:15:51Z",
+ "generated_at": "2026-12-18T08:05:41Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "9e8800c70e48",
+   "ts": "2026-12-18T08:05:05Z",
+   "headline": "Japan plans to raise corporate tax in phases by 2031 to fund higher defence spending, Reuters reports",
+   "detail": "Reuters says a draft of Japan's tax reform guidelines it has seen sets out a phased rise in the company tax rate by 2031. The aim is to help pay for a sharp increase in defence spending and limit new government borrowing.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "061619b0b5e56f55"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wjvohqbq2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wjvohqbq2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "3e7dc78026d0",
+   "created_at": "2026-12-18T08:05:41Z"
+  },
   {
    "id": "5e1a85058867",
    "ts": "2026-12-18T07:15:09Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "a0d874e1e5e9",
    "created_at": "2026-12-11T07:15:48Z"
-  },
-  {
-   "id": "8fc7f6c9ff4f",
-   "ts": "2026-12-11T07:00:32Z",
-   "headline": "Japan's core inflation probably topped the BoJ's 2% target for a third month in November, Reuters poll shows",
-   "detail": "A Reuters poll of 16 economists, published on Friday, expects Japan's November core consumer inflation to stay above the Bank of Japan's 2% target. The economists point to a weak yen and higher energy costs as the main sources of price pressure.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "dd0a16c361912d7f"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4eszrzsak2r",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4eszrzsak2r"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6c5012462fb8",
-   "created_at": "2026-12-11T07:01:20Z"
   }
  ]
 }
