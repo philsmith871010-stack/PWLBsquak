@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T11:15:55Z",
+ "generated_at": "2026-12-18T12:05:47Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "129a2d7e7942",
+   "ts": "2026-12-18T12:01:08Z",
+   "headline": "BoE Deputy Governor Ramsden describes a February rate rise as likely, as MPC watches for second-round effects of energy shock",
+   "detail": "Bloomberg reports Ramsden's description of a rise at February's meeting, and says the MPC is watching for evidence that firms and wage bargainers are passing on the energy shock. The report follows Thursday's hold, when four of the nine MPC members voted for an immediate increase.",
+   "category": "boe",
+   "importance": 2,
+   "source_event_ids": [
+    "bf9e35b06886cc51"
+   ],
+   "sources": [
+    {
+     "author": "philaldrick.bsky.social",
+     "uri": "at://did:plc:izljvq2jlmv7tyix54lxhek5/app.bsky.feed.post/3n4wx3r4xwc2f",
+     "url": "https://bsky.app/profile/philaldrick.bsky.social/post/3n4wx3r4xwc2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1b047e707d57",
+   "created_at": "2026-12-18T12:05:47Z"
+  },
   {
    "id": "65c3924b3e59",
    "ts": "2026-12-18T11:15:09Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "e28b934d7388",
    "created_at": "2026-12-11T10:10:50Z"
-  },
-  {
-   "id": "3780484e3826",
-   "ts": "2026-12-11T09:59:43Z",
-   "headline": "Yen loses almost all its intervention-driven gains and US Treasury buybacks fail to support Treasuries, FT reports",
-   "detail": "The Financial Times reports that the market effect of US Treasury Secretary Bessent's interventions is fading. It says the yen has given back nearly all the gains from intervention and that buybacks have not lifted US Treasuries.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "7fc247acd51ac980"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4f527c7cf2h",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4f527c7cf2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "eff99deab36a",
-   "created_at": "2026-12-11T10:01:12Z"
   }
  ]
 }
