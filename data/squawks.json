@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T09:41:12Z",
+ "generated_at": "2026-12-18T10:35:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4c546b8be72e",
+   "ts": "2026-12-18T10:35:05Z",
+   "headline": "Japan unveils plans for record defence spending over the next five years",
+   "detail": "Reuters reports that Japan set out plans on Friday to upgrade its military with record defence spending over the coming five years. The plans follow reports that Japan intends to raise corporate tax in phases to help fund higher defence spending.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "2fba27bcbd990e0d"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wsbvgirg2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wsbvgirg2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "809d68635ea0",
+   "created_at": "2026-12-18T10:35:51Z"
+  },
   {
    "id": "9d0b7ae0c0b3",
    "ts": "2026-12-18T09:40:11Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "24c90e233856",
    "created_at": "2026-12-11T08:45:51Z"
-  },
-  {
-   "id": "b0dece2edc0a",
-   "ts": "2026-12-11T08:00:24Z",
-   "headline": "ECB expected to close the year with another rate rise at next week's meeting, Reuters preview says",
-   "detail": "Reuters says the European Central Bank meets next Thursday and is expected to raise interest rates again to end the year.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "71f9a07d9eb91dbf"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ewetpgnq27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4ewetpgnq27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "bd2b6f017c74",
-   "created_at": "2026-12-11T08:01:12Z"
   }
  ]
 }
