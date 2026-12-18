@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T12:40:57Z",
+ "generated_at": "2026-12-18T13:11:16Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d15b69f77815",
+   "ts": "2026-12-18T13:10:10Z",
+   "headline": "Bank of France lowers its growth forecasts, citing energy prices, higher borrowing costs and political uncertainty",
+   "detail": "On Friday the Bank of France cut its growth forecasts for the French economy. It said a renewed rise in energy prices, higher borrowing costs and political uncertainty would delay France's gradual recovery over the coming years, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "1f2bc489f529b10f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4x2x6sehy2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4x2x6sehy2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "7892451e2365",
+   "created_at": "2026-12-18T13:11:16Z"
+  },
   {
    "id": "15f2d53fe73c",
    "ts": "2026-12-18T12:40:13Z",
@@ -4230,27 +4251,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4fceqxqn42y",
      "url": "https://bsky.app/profile/reuters.com/post/3n4fceqxqn42y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ac859c2dec0c",
-   "created_at": "2026-12-11T11:35:44Z"
-  },
-  {
-   "id": "2f2d63330990",
-   "ts": "2026-12-11T11:32:01Z",
-   "headline": "Brent falls more than 5% to a four-month low on hopes of Iran peace after Netanyahu's removal as Israeli PM",
-   "detail": "The FT reports that Brent crude fell more than 5% to a four-month low. The drop followed Netanyahu's removal as Israeli prime minister and a US House resolution to withdraw troops.",
-   "category": "energy",
-   "importance": 2,
-   "source_event_ids": [
-    "f6e69276bd0efeb9"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4fc7auqjc2h",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4fc7auqjc2h"
     }
    ],
    "model": "opus",
