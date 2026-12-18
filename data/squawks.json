@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T10:35:51Z",
+ "generated_at": "2026-12-18T10:50:56Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "554362a1fa5e",
+   "ts": "2026-12-18T10:50:10Z",
+   "headline": "Turkey says it will act to protect its industrial interests under the EU customs union as the bloc pursues 'Made in Europe' rules",
+   "detail": "Turkey's Trade Ministry said on Friday it will take whatever measures are needed to defend its rights under its customs union with the EU as the bloc advances its proposed 'Made in Europe' rules, Reuters reports. No specific measures were announced.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "b8ca7f110e4a8054"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wt4tusru2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wt4tusru2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8e967bc8ea37",
+   "created_at": "2026-12-18T10:50:56Z"
+  },
   {
    "id": "4c546b8be72e",
    "ts": "2026-12-18T10:35:05Z",
@@ -4230,27 +4251,6 @@
      "author": "resolutionfoundation.org",
      "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4eyuz3b6b2t",
      "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4eyuz3b6b2t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "24c90e233856",
-   "created_at": "2026-12-11T08:45:51Z"
-  },
-  {
-   "id": "eae72d88c753",
-   "ts": "2026-12-11T08:45:08Z",
-   "headline": "Standard Chartered now expects the BoE to raise rates next week, bringing forward its earlier call of a February 2027 hike",
-   "detail": "Standard Chartered has changed its Bank of England forecast and now expects a rate rise at next week's meeting rather than in February 2027, Reuters reports. The bank points to market pricing of an imminent hike and to resilient domestic activity.",
-   "category": "boe",
-   "importance": 2,
-   "source_event_ids": [
-    "1d4cd37121ecd90a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4eyutyr7f2r",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4eyutyr7f2r"
     }
    ],
    "model": "opus",
