@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T08:55:48Z",
+ "generated_at": "2026-12-18T09:41:12Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "9d0b7ae0c0b3",
+   "ts": "2026-12-18T09:40:11Z",
+   "headline": "China expected to keep benchmark lending rates unchanged for a 19th straight month on Monday, Reuters survey shows",
+   "detail": "A Reuters survey shows China is expected to leave its benchmark lending rates unchanged on Monday for a 19th consecutive month. Reuters links this to monetary tightening in major overseas economies, which it says may limit Beijing's room to ease despite weak domestic demand.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "3fe97abbb382d964"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wp7pphbf2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wp7pphbf2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "da1c70db6f4e",
+   "created_at": "2026-12-18T09:41:12Z"
+  },
   {
    "id": "e65bdd97e8fc",
    "ts": "2026-12-18T08:55:39Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "bd2b6f017c74",
    "created_at": "2026-12-11T08:01:12Z"
-  },
-  {
-   "id": "ab33b5af0105",
-   "ts": "2026-12-11T07:44:40Z",
-   "headline": "Oil prices fall sharply as bets on further US rate rises push global markets lower on Friday",
-   "detail": "The FT reports that global markets fell on Friday as expectations of continued US rate rises prompted a sell-off in technology and AI-related stocks and sent oil prices sharply lower. The report gives no figures for the oil move.",
-   "category": "energy",
-   "importance": 2,
-   "source_event_ids": [
-    "7f5354f457394000"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4eviqgh3n2j",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4eviqgh3n2j"
-    }
-   ],
-   "model": "opus",
-   "run_id": "fa5e969e3446",
-   "created_at": "2026-12-11T07:46:11Z"
   }
  ]
 }
