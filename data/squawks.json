@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T13:55:48Z",
+ "generated_at": "2026-12-18T14:31:10Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "56a28c0628be",
+   "ts": "2026-12-18T14:26:00Z",
+   "headline": "FT says US Treasury Secretary Bessent's 'stealth QE' is stepping up and is already straining funding markets",
+   "detail": "The Financial Times published an analysis piece saying US Treasury Secretary Scott Bessent's approach, which it calls 'stealth QE', is intensifying. The FT reports that it is already causing some stress in funding markets.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "bf726cade7c41daa"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4x76snizf2q",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4x76snizf2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "82c8d66989c5",
+   "created_at": "2026-12-18T14:31:10Z"
+  },
   {
    "id": "e41d8cb13e98",
    "ts": "2026-12-18T13:53:17Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "0a54a42b2561",
    "created_at": "2026-12-11T13:31:11Z"
-  },
-  {
-   "id": "aec9e186d6a9",
-   "ts": "2026-12-11T13:03:15Z",
-   "headline": "Resolution Foundation says OBR forecasts make the 2020s the weakest decade for income growth on record",
-   "detail": "The Resolution Foundation, citing the latest OBR forecasts, says incomes will end the decade only 1.4% higher in 2030 than in 2020, the worst for any decade on record.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "2f40a45f90b51e7b"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4fhcfcnxs22",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4fhcfcnxs22"
-    }
-   ],
-   "model": "opus",
-   "run_id": "2bfbeb0ec399",
-   "created_at": "2026-12-11T13:05:41Z"
   }
  ]
 }
