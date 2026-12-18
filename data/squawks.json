@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T18:45:58Z",
+ "generated_at": "2026-12-18T19:15:57Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "2a558e1b44d9",
+   "ts": "2026-12-18T19:15:17Z",
+   "headline": "Fed's Williams says demand-driven inflation points to a need for tighter US monetary policy",
+   "detail": "New York Fed President John Williams told CNBC on Friday that the forces behind high inflation are shifting towards demand and call for a tighter policy stance from the Federal Reserve, Reuters reports.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "e42342df4b4b40a3"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xpe3stip2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xpe3stip2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "04c40b0e7d8e",
+   "created_at": "2026-12-18T19:15:57Z"
+  },
   {
    "id": "a87a05955087",
    "ts": "2026-12-18T18:45:11Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "109a0509d6a5",
    "created_at": "2026-12-11T18:40:56Z"
-  },
-  {
-   "id": "f9c3f14b9b2b",
-   "ts": "2026-12-11T18:13:02Z",
-   "headline": "US Senate advances stopgap funding bill ahead of midnight deadline, but daylight saving time dispute risks delaying final vote",
-   "detail": "Reuters reports that the Republican-led US Senate advanced legislation on Friday to extend government funding past a midnight deadline. A dispute over daylight saving time threatened to delay the final vote needed to avert a shutdown.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "50018c35ba58552c"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4fymdfglc26",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4fymdfglc26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0e91fc841667",
-   "created_at": "2026-12-11T18:16:02Z"
   }
  ]
 }
