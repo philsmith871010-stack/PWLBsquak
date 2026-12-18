@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T11:05:45Z",
+ "generated_at": "2026-12-18T11:15:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "65c3924b3e59",
+   "ts": "2026-12-18T11:15:09Z",
+   "headline": "German consumer sentiment expected to weaken in January as high energy and food prices squeeze households, survey shows",
+   "detail": "A survey published on Friday and reported by Reuters points to German consumer mood worsening again in January. It names high energy and food prices as the strain on households. The report gives no index figure.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "315008d0f4fa79c1"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wujjxecw2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wujjxecw2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "02181fb8a423",
+   "created_at": "2026-12-18T11:15:55Z"
+  },
   {
    "id": "baf6841b31a2",
    "ts": "2026-12-18T11:05:06Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "eff99deab36a",
    "created_at": "2026-12-11T10:01:12Z"
-  },
-  {
-   "id": "da82413e4648",
-   "ts": "2026-12-11T09:28:17Z",
-   "headline": "UK nears final plans to raise tariffs on electric vehicles imported from China, FT reports",
-   "detail": "The Financial Times reports that the UK government is close to finalising plans for higher tariffs on Chinese electric vehicles. The report says the move would very likely mean higher prices for buyers of Chinese cars.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "f434a8544e228b4c"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4f3bytac32l",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4f3bytac32l"
-    }
-   ],
-   "model": "opus",
-   "run_id": "3316402d3153",
-   "created_at": "2026-12-11T09:31:04Z"
   }
  ]
 }
