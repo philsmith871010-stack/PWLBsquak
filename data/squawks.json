@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T10:50:56Z",
+ "generated_at": "2026-12-18T11:05:45Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "baf6841b31a2",
+   "ts": "2026-12-18T11:05:06Z",
+   "headline": "ECB's Moulin says euro area rates are still very moderate despite three hikes this year",
+   "detail": "In a Le Figaro interview published on Friday, French ECB policymaker Emmanuel Moulin said ECB interest rates remain very moderate, with inflation still above target, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "43dc370cb5b859f4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wtxkegjq2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wtxkegjq2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1a74538f732e",
+   "created_at": "2026-12-18T11:05:45Z"
+  },
+  {
+   "id": "5efe8f4deb2b",
+   "ts": "2026-12-18T11:03:13Z",
+   "headline": "UK CPI inflation holds at 3.6% in November, slightly below market expectations, Resolution Foundation says",
+   "detail": "The Resolution Foundation says November inflation was 3.6%, the same rate as October. Cheaper petrol lowered transport inflation, but higher clothing and food costs mostly offset it.",
+   "category": "data",
+   "importance": 3,
+   "source_event_ids": [
+    "d4de9b002e94dcf3"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4wtu6mg2m2c",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4wtu6mg2m2c"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1a74538f732e",
+   "created_at": "2026-12-18T11:05:45Z"
+  },
   {
    "id": "554362a1fa5e",
    "ts": "2026-12-18T10:50:10Z",
@@ -4214,48 +4256,6 @@
    "model": "opus",
    "run_id": "3316402d3153",
    "created_at": "2026-12-11T09:31:04Z"
-  },
-  {
-   "id": "5f3ad4cd61ee",
-   "ts": "2026-12-11T09:00:28Z",
-   "headline": "UK considers cutting the rebates drugmakers pay the NHS in return for more investment, Reuters reports",
-   "detail": "Reuters says government documents show the plans would help meet a 2025 commitment to raise NHS spending on branded medicines, with the rebate cut offered in exchange for more investment from drugmakers.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "7a28ad649922db2f"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ezqavuzs27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4ezqavuzs27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b588f544af3d",
-   "created_at": "2026-12-11T09:01:14Z"
-  },
-  {
-   "id": "a7da41251561",
-   "ts": "2026-12-11T08:45:14Z",
-   "headline": "Resolution Foundation says government's fiscal devolution plans could raise mayors' funding by a quarter",
-   "detail": "In new research on the government's fiscal devolution plans, the Resolution Foundation estimates that mayors' funding could rise by a quarter. It also says the plans would weaken the Treasury's control over spending.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "ed8fba403d245892"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4eyuz3b6b2t",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4eyuz3b6b2t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "24c90e233856",
-   "created_at": "2026-12-11T08:45:51Z"
   }
  ]
 }
