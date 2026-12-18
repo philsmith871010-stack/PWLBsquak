@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T12:05:47Z",
+ "generated_at": "2026-12-18T12:40:57Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "15f2d53fe73c",
+   "ts": "2026-12-18T12:40:13Z",
+   "headline": "ECB policymakers clashed over staff inflation projections at Thursday's meeting, sources tell Reuters",
+   "detail": "People familiar with the discussions told Reuters that at Thursday's ECB meeting, policymakers disagreed over the inflation projections and the risks around them. Some argued that staff were overestimating future price growth.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "32ddbd8567de5ebc"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wzbnj4qw2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wzbnj4qw2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "fa97af53fdbf",
+   "created_at": "2026-12-18T12:40:57Z"
+  },
   {
    "id": "129a2d7e7942",
    "ts": "2026-12-18T12:01:08Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "ac859c2dec0c",
    "created_at": "2026-12-11T11:35:44Z"
-  },
-  {
-   "id": "85250bc63083",
-   "ts": "2026-12-11T10:08:52Z",
-   "headline": "IFS says limiting revenue-sharing to basic rate income tax would likely leave London mayor's funding behind other mayors' over time",
-   "detail": "The Institute for Fiscal Studies has published a comment on who gains and loses under the government's current fiscal devolution plans. It says that restricting revenue-sharing to the basic rate of income tax would likely cause the Mayor of London's funding to fall behind that of other mayors over time.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "8cea221b1a49e30b"
-   ],
-   "sources": [
-    {
-     "author": "theifs.bsky.social",
-     "uri": "at://did:plc:migxim34fyw7yvdbzw5maym5/app.bsky.feed.post/3n4f5kl7hxn25",
-     "url": "https://bsky.app/profile/theifs.bsky.social/post/3n4f5kl7hxn25"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e28b934d7388",
-   "created_at": "2026-12-11T10:10:50Z"
   }
  ]
 }
