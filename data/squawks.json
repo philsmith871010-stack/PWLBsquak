@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T19:51:02Z",
+ "generated_at": "2026-12-18T20:40:57Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "6687219687bc",
+   "ts": "2026-12-18T20:40:15Z",
+   "headline": "EU and UK set to agree two-year delay to post-Brexit EV trade terms on Monday, avoiding January tariffs, sources say",
+   "detail": "Reuters, citing three people familiar with the matter, reports that the EU and Britain are expected on Monday to agree a two-year delay to the post-Brexit trade arrangement on electric vehicles. The delay would avoid 10% tariffs that were due to take effect in January.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "1184389a2c18c016"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xu3yzvmj2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xu3yzvmj2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "921d41b17241",
+   "created_at": "2026-12-18T20:40:57Z"
+  },
   {
    "id": "47bdabe288de",
    "ts": "2026-12-18T19:50:14Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "b2a6a8134f3d",
    "created_at": "2026-12-11T19:25:48Z"
-  },
-  {
-   "id": "06d6fe19ab93",
-   "ts": "2026-12-11T18:45:09Z",
-   "headline": "Houthis tell people to evacuate Saudi port of Jeddah and Riyadh financial district towers ahead of planned attacks",
-   "detail": "Reuters reports that Yemen's Iran-aligned Houthis on Friday told people to leave Saudi Arabia's Red Sea port of Jeddah and towers in Riyadh's financial district straight away. The group says it is planning military operations there. The report gives no market reaction.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "7b97f294ea93372a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4g2fqwmox22",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4g2fqwmox22"
-    }
-   ],
-   "model": "opus",
-   "run_id": "1545502da55e",
-   "created_at": "2026-12-11T18:45:55Z"
   }
  ]
 }
