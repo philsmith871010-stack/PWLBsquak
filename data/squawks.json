@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T15:25:55Z",
+ "generated_at": "2026-12-18T17:11:01Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "0e66790a96b9",
+   "ts": "2026-12-18T17:10:12Z",
+   "headline": "UAE stock markets fall on Friday as Iranian tanker strikes raise fresh shipping risk fears in the region",
+   "detail": "Reuters reports that UAE equities declined on Friday. Maritime security sources said Iran had hit at least eight oil tankers across the Middle East in the previous 24 hours, and Tehran has denied any serious talks with the US.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "4853bd602b8e01b1"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xiefwaos23",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xiefwaos23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "265064c41de0",
+   "created_at": "2026-12-18T17:11:01Z"
+  },
   {
    "id": "7d295374ba59",
    "ts": "2026-12-18T15:25:05Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "ab4ab2eacede",
    "created_at": "2026-12-11T16:45:50Z"
-  },
-  {
-   "id": "21546b85b17c",
-   "ts": "2026-12-11T16:40:11Z",
-   "headline": "Japan approves a $410bn defence spending plan as the US urges allies to spend more",
-   "detail": "Reuters reports that Japan has set a $410bn defence plan after weeks of disagreement between defence officials, who wanted more money to counter China's military, and the finance ministry, which was trying to hold down spending.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "42f637c71c03b3da"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ftgcdej42m",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4ftgcdej42m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "3ded2d00a7e9",
-   "created_at": "2026-12-11T16:40:56Z"
   }
  ]
 }
