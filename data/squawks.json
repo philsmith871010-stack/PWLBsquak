@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T13:55:47Z",
+ "generated_at": "2026-12-21T14:10:58Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "7616b7c14099",
+   "ts": "2026-12-21T14:10:11Z",
+   "headline": "UK retail sales fall back in December after a strong November, CBI survey shows",
+   "detail": "The CBI's distributive trades survey, published on Monday, showed British retail sales weakening in December following a strong November. Reuters reported that the slowdown may be linked to households cutting spending as inflation rises.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "47bfc4b406a73431"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56ppbsyyh2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n56ppbsyyh2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "bc9e713bc459",
+   "created_at": "2026-12-21T14:10:58Z"
+  },
   {
    "id": "9e061c24e869",
    "ts": "2026-12-21T13:53:47Z",
@@ -4224,33 +4245,6 @@
      "author": "financialtimes.com",
      "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4mbtvb2z42h",
      "url": "https://bsky.app/profile/financialtimes.com/post/3n4mbtvb2z42h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "87f9add65333",
-   "created_at": "2026-12-14T06:31:05Z"
-  },
-  {
-   "id": "2fa7eb389ab9",
-   "ts": "2026-12-14T04:08:19Z",
-   "headline": "China's Xi warns the EU against 'de-Sinicising' trade as the G20 summit opens",
-   "detail": "The FT reports that President Xi warned the EU against moving its trade away from China as the G20 summit opened in Florida. He also made a rare admission of trade imbalances with the bloc and said Europe would gain opportunities as China pushes domestic consumption over the next five years.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "79e591bae7eeb619",
-    "c1892cb0e4d83d8a"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4m2smfytc2e",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4m2smfytc2e"
-    },
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4m5pnespf2a",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4m5pnespf2a"
     }
    ],
    "model": "opus",
