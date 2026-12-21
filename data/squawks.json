@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T14:10:58Z",
+ "generated_at": "2026-12-21T14:46:13Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "f35733cfe32b",
+   "ts": "2026-12-21T14:45:11Z",
+   "headline": "UK vacancies have dropped 44% since 2022 as hiring slows, hitting young workers hardest, Resolution Foundation says",
+   "detail": "The Resolution Foundation says hiring has slowed across the UK economy since 2022, with young workers disproportionately affected. It says vacancies are down 44% and are below their 2022 level in every industry.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "f91e7e07612dad6d"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n56rnuwpfs2f",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n56rnuwpfs2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "71fd79a44a1f",
+   "created_at": "2026-12-21T14:46:13Z"
+  },
   {
    "id": "7616b7c14099",
    "ts": "2026-12-21T14:10:11Z",
@@ -4224,27 +4245,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4mbvdzcxp2d",
      "url": "https://bsky.app/profile/reuters.com/post/3n4mbvdzcxp2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "87f9add65333",
-   "created_at": "2026-12-14T06:31:05Z"
-  },
-  {
-   "id": "50b28e547783",
-   "ts": "2026-12-14T06:14:18Z",
-   "headline": "Financial Stability Board sets out plan to gather data on leveraged hedge fund trades in government bonds",
-   "detail": "According to the FT, global regulators are looking harder at hedge fund trading in sovereign bond markets. The Financial Stability Board has presented a plan to collect data on leveraged trades, which it sees as a key risk to the financial system.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "48b7d4acc8ae6b80"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4mbtvb2z42h",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4mbtvb2z42h"
     }
    ],
    "model": "opus",
