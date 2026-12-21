@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T16:16:00Z",
+ "generated_at": "2026-12-21T21:25:48Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "b5f2d61d74ac",
+   "ts": "2026-12-21T21:25:06Z",
+   "headline": "Americans' minimum pay to accept a new job hits a series high in November, New York Fed survey finds",
+   "detail": "The Federal Reserve Bank of New York published the survey on Monday. It also showed a decline in the wage respondents expect to be offered for a new job.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "b94280d5dfc5245a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n57hyxzfcm2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n57hyxzfcm2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "3cbae5777b12",
+   "created_at": "2026-12-21T21:25:48Z"
+  },
   {
    "id": "a9985aa597f1",
    "ts": "2026-12-21T16:15:14Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "55e27f0640ff",
    "created_at": "2026-12-14T08:31:03Z"
-  },
-  {
-   "id": "98af74d186ca",
-   "ts": "2026-12-14T07:26:07Z",
-   "headline": "Burnham says Russian intelligence ran a cyber attack on the UK energy sector this summer",
-   "detail": "The FT reports Burnham as saying the cyber operation was linked to Russia's FSB security service. The FT says it marks a step up in Moscow's hybrid warfare campaign against Britain.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "4474d2ba755c8460"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4mfucesce2m",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4mfucesce2m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c080f2fb5a70",
-   "created_at": "2026-12-14T07:31:03Z"
   }
  ]
 }
