@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T10:50:52Z",
+ "generated_at": "2026-12-21T11:05:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "6a993200ea6c",
+   "ts": "2026-12-21T11:05:05Z",
+   "headline": "US Senate passes bill to restrict Chinese tech firms' access to advanced American AI chips",
+   "detail": "Reuters reports that the bill, which passed the Senate on Sunday, aims to make it harder for Chinese companies including Alibaba, Tencent and ByteDance to obtain advanced US AI chips, including through operations outside China.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "7a1bf9c2edbc9793"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56febzvb32o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n56febzvb32o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4b76d6e16e7e",
+   "created_at": "2026-12-21T11:05:50Z"
+  },
   {
    "id": "56e0ddbdfdee",
    "ts": "2026-12-21T10:50:08Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "b0855e6dab0d",
    "created_at": "2026-12-14T06:25:46Z"
-  },
-  {
-   "id": "0c4293f6589f",
-   "ts": "2026-12-11T22:45:09Z",
-   "headline": "Fed Governor Cook says more rate rises are needed to cool persistent inflation after backing this week's hike",
-   "detail": "Federal Reserve Governor Lisa Cook said on Friday that high and persistent inflation was why she supported this week's rate rise, and that further action is needed. She described the US job market as fairly stable, Reuters reports.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "50f4e3fa3201126d"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ghsvydzg2k",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4ghsvydzg2k"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b711686e7444",
-   "created_at": "2026-12-11T22:46:01Z"
   }
  ]
 }
