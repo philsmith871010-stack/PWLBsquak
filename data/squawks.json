@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T21:25:48Z",
+ "generated_at": "2026-12-21T21:46:01Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "bb8fc7396079",
+   "ts": "2026-12-21T21:43:57Z",
+   "headline": "US House votes through chip export-control bill aimed at limiting China's access to sensitive American technology",
+   "detail": "The US House of Representatives approved semiconductor export-control legislation on Monday, Reuters reports. The vote follows growing pressure on lawmakers over Chinese access to US technology and questions about Nvidia.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "65f0f34df89c6c89"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n57j2obfvk25",
+     "url": "https://bsky.app/profile/reuters.com/post/3n57j2obfvk25"
+    }
+   ],
+   "model": "opus",
+   "run_id": "499dd109c112",
+   "created_at": "2026-12-21T21:46:01Z"
+  },
   {
    "id": "b5f2d61d74ac",
    "ts": "2026-12-21T21:25:06Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "8f840ab6ae92",
    "created_at": "2026-12-14T08:40:46Z"
-  },
-  {
-   "id": "cb450594cbc0",
-   "ts": "2026-12-14T08:30:33Z",
-   "headline": "Resolution Foundation says falling UK youth employment stems from a broad drop in hiring over five years, not just minimum wage rises",
-   "detail": "Resolution Foundation research published on 14 December links the decline in youth employment to a widespread fall in hiring over the last five years. It says the picture is more complex than blaming higher minimum wage rates.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "86380afe2b6dc8a9"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4mjhjqgt22o",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4mjhjqgt22o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "55e27f0640ff",
-   "created_at": "2026-12-14T08:31:03Z"
   }
  ]
 }
