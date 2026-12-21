@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T14:46:13Z",
+ "generated_at": "2026-12-21T15:50:58Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "2a4d79d94ec0",
+   "ts": "2026-12-21T15:48:17Z",
+   "headline": "EU and UK approve a delay to post-Brexit electric vehicle trade terms, avoiding 10% tariffs on cars traded between them",
+   "detail": "The Financial Times reports that the EU and UK have approved changes to the post-Brexit trade deal that stop 10% levies from applying to cars moving between the two markets. Earlier reports had said the two sides were set to agree the delay on Monday.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "7816cbf3b48f007e"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n56v6pbkqy2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n56v6pbkqy2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a68438fe8aec",
+   "created_at": "2026-12-21T15:50:58Z"
+  },
   {
    "id": "f35733cfe32b",
    "ts": "2026-12-21T14:45:11Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "3b28c81f789a",
    "created_at": "2026-12-14T07:05:40Z"
-  },
-  {
-   "id": "d19f199cccd4",
-   "ts": "2026-12-14T06:15:07Z",
-   "headline": "Japan's upper house passes a temporary two-year cut in consumption tax on food",
-   "detail": "Japan's upper house passed a bill on Monday for the scheduled two-year cut in consumption tax on food items. Reuters reports that the cut will add strain to the country's public finances, which are already worsening.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "e64946f58896c54f"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4mbvdzcxp2d",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4mbvdzcxp2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "87f9add65333",
-   "created_at": "2026-12-14T06:31:05Z"
   }
  ]
 }
