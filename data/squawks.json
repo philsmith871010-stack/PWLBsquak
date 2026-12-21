@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T15:50:58Z",
+ "generated_at": "2026-12-21T16:11:17Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "274eaeb53ae6",
+   "ts": "2026-12-21T16:10:41Z",
+   "headline": "Federal Reserve completes its review of how exposed banks are to private credit, Semafor reports",
+   "detail": "Semafor reports that the Federal Reserve has finished a review of bank exposure to private credit. The review involved visits to about 20 banks, including JPMorgan, Barclays, Wells Fargo and Morgan Stanley.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "0d54bed1fb6a945e"
+   ],
+   "sources": [
+    {
+     "author": "semafor.com",
+     "uri": "at://did:plc:2jwxoziacifmtqa5felhqms6/app.bsky.feed.post/3n56wgrnjob2m",
+     "url": "https://bsky.app/profile/semafor.com/post/3n56wgrnjob2m"
+    }
+   ],
+   "model": "opus",
+   "run_id": "846114188ab9",
+   "created_at": "2026-12-21T16:11:17Z"
+  },
   {
    "id": "2a4d79d94ec0",
    "ts": "2026-12-21T15:48:17Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "e9c3c230170d",
    "created_at": "2026-12-14T07:25:45Z"
-  },
-  {
-   "id": "eeed1bc6bf54",
-   "ts": "2026-12-14T07:05:04Z",
-   "headline": "Middle East oil exports appear stalled as Iranian tanker attacks reach further into the Gulf of Oman, Reuters commentary says",
-   "detail": "A Reuters commentary says Gulf crude exports seem to have stalled as Iran extends the range of its attacks on tankers deeper into the Gulf of Oman. It adds that the workarounds used so far to keep crude moving are reaching their logistical and economic limits.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "03c60c13ac1128c7"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4meonylww2u",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4meonylww2u"
-    }
-   ],
-   "model": "opus",
-   "run_id": "3b28c81f789a",
-   "created_at": "2026-12-14T07:05:40Z"
   }
  ]
 }
