@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T06:26:06Z",
+ "generated_at": "2026-12-21T09:15:57Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "50646fade609",
+   "ts": "2026-12-21T09:15:07Z",
+   "headline": "Philippine central bank governor expects economy to recover in 2027 and says a rate pause depends on inflation",
+   "detail": "The governor of the Philippine central bank said growth has probably bottomed out and should recover strongly as government infrastructure spending picks up again, Reuters reports. He said any pause in rate moves will depend on inflation.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "4b3f806e0489664b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5677o5cfv24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5677o5cfv24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4ae8437e4269",
+   "created_at": "2026-12-21T09:15:57Z"
+  },
   {
    "id": "faa82d00e4f6",
    "ts": "2026-12-21T03:10:08Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "2eb8bfb9e73a",
    "created_at": "2026-12-11T21:45:48Z"
-  },
-  {
-   "id": "375075b642f9",
-   "ts": "2026-12-11T21:30:32Z",
-   "headline": "Two incoming FOMC voters warn inflation may rise further, keeping Fed focus on price risks after Thursday's selloff",
-   "detail": "Reuters reports that two Fed policymakers who become voting members of the rate-setting committee next year pointed on Friday to strong demand and firms' plans to pass on wider cost pressures as reasons inflation could climb further. The remarks came despite Thursday's sharp market selloff.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "5f8069632f64871f"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4gdnigwd727",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4gdnigwd727"
-    }
-   ],
-   "model": "opus",
-   "run_id": "956325ca3b03",
-   "created_at": "2026-12-11T21:31:07Z"
   }
  ]
 }
