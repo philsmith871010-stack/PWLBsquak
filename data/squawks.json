@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T16:11:17Z",
+ "generated_at": "2026-12-21T16:16:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a9985aa597f1",
+   "ts": "2026-12-21T16:15:14Z",
+   "headline": "ECB's Santos Pereira says second-round effects from higher inflation are still contained",
+   "detail": "European Central Bank policymaker Alvaro Santos Pereira said on Monday that inflation has risen more than expected because of higher energy prices, but there have been no significant second-round effects, according to Reuters.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "70aafb754e724d49"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56woveakv2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n56woveakv2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6399a1717cd2",
+   "created_at": "2026-12-21T16:16:00Z"
+  },
   {
    "id": "274eaeb53ae6",
    "ts": "2026-12-21T16:10:41Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "c080f2fb5a70",
    "created_at": "2026-12-14T07:31:03Z"
-  },
-  {
-   "id": "c5e9acaad797",
-   "ts": "2026-12-14T07:25:04Z",
-   "headline": "Goldman Sachs now expects the BoE to raise rates this week, dropping its earlier call for a hold",
-   "detail": "Reuters reports that Goldman Sachs now expects a Bank of England rate rise this week because inflation pressures persist. It expects rates to stay on hold in 2027 and joins other banks that have changed their calls.",
-   "category": "boe",
-   "importance": 2,
-   "source_event_ids": [
-    "4bff74e6f3fb2241"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4mfsge2tv27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4mfsge2tv27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e9c3c230170d",
-   "created_at": "2026-12-14T07:25:45Z"
   }
  ]
 }
