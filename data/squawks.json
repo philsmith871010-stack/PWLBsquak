@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T10:45:57Z",
+ "generated_at": "2026-12-21T10:50:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "56e0ddbdfdee",
+   "ts": "2026-12-21T10:50:08Z",
+   "headline": "Italy's government to hold confidence vote on its 2027 budget in the lower house on Monday after adding voter-friendly measures",
+   "detail": "Reuters reports that Italy's government will call a confidence vote in the Chamber of Deputies on Monday on its 2027 budget. The package was revised to add measures aimed at voters ahead of next year's national election.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "ee345af5a0bee84e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56ejkqzkc2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n56ejkqzkc2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8fa3f56a1b6a",
+   "created_at": "2026-12-21T10:50:52Z"
+  },
   {
    "id": "27bf8df5d890",
    "ts": "2026-12-21T10:45:11Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "b711686e7444",
    "created_at": "2026-12-11T22:46:01Z"
-  },
-  {
-   "id": "7d98f3a93991",
-   "ts": "2026-12-11T22:24:04Z",
-   "headline": "Burnham suggests the EU-Canada relationship as a possible model for UK-EU ties, and EU institutions are reported keen",
-   "detail": "Burnham has put forward the EU-Canada partnership as a possible template for the UK's relationship with the EU. A Brussels-based journalist reports that EU institutions are keen, but that it would give much less market access than the ideas Burnham floated in the autumn.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "b84d605d5a4f460c"
-   ],
-   "sources": [
-    {
-     "author": "matthewholehouse.bsky.social",
-     "uri": "at://did:plc:phrwhxykvoi3zwiasdcaijyi/app.bsky.feed.post/3n4ggn6r3k22d",
-     "url": "https://bsky.app/profile/matthewholehouse.bsky.social/post/3n4ggn6r3k22d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e817b67ea1bc",
-   "created_at": "2026-12-11T22:25:45Z"
   }
  ]
 }
