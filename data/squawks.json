@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T11:05:50Z",
+ "generated_at": "2026-12-21T11:40:59Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "487091b5c1d2",
+   "ts": "2026-12-21T11:36:42Z",
+   "headline": "EU member states fail to agree on 'Made in Europe' local content rules and car emissions as talks collapse",
+   "detail": "The Financial Times reports that EU talks on 'Made in Europe' local content requirements and car emissions rules have broken down because member states could not reach agreement.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "596cdb780becac4c"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n56h4th2pu2n",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n56h4th2pu2n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f82f3dbaf6e4",
+   "created_at": "2026-12-21T11:40:59Z"
+  },
   {
    "id": "6a993200ea6c",
    "ts": "2026-12-21T11:05:05Z",
@@ -4236,27 +4257,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4lpq7fqnu22",
      "url": "https://bsky.app/profile/reuters.com/post/3n4lpq7fqnu22"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b0855e6dab0d",
-   "created_at": "2026-12-14T06:25:46Z"
-  },
-  {
-   "id": "17b49a88818e",
-   "ts": "2026-12-14T00:19:05Z",
-   "headline": "UK property asking prices fall by more than the usual seasonal amount as sellers cut prices before Christmas, FT reports",
-   "detail": "The FT reports that the larger-than-usual seasonal fall in UK asking prices comes amid high mortgage rates and plenty of homes for sale. The report gives no figures.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "669df9609d86ff90"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4lnyp23v42o",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4lnyp23v42o"
     }
    ],
    "model": "opus",
