@@ -1,8 +1,92 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T06:01:24Z",
+ "generated_at": "2026-12-22T06:05:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "11c1971c32f9",
+   "ts": "2026-12-22T05:52:26Z",
+   "headline": "Italy's parliament set to approve 2027 budget with incentives for young workers and families, FT reports",
+   "detail": "The Financial Times reports that the budget also includes a new path to early retirement, ahead of a general election next year.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "21f6560d0b383233"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5aee6vd4j2v",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5aee6vd4j2v"
+    }
+   ],
+   "model": "opus",
+   "run_id": "38bf202aeb1f",
+   "created_at": "2026-12-22T06:05:50Z"
+  },
+  {
+   "id": "f0046211da37",
+   "ts": "2026-12-22T05:26:27Z",
+   "headline": "China calls in chipmakers CXMT and YMTC over threat from planned US export controls, FT reports",
+   "detail": "The Financial Times reports that the two companies were summoned to report on their stocks of key chipmaking equipment targeted by the US legislation.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "87d758324daab7c9"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5acvoimm72c",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5acvoimm72c"
+    }
+   ],
+   "model": "opus",
+   "run_id": "38bf202aeb1f",
+   "created_at": "2026-12-22T06:05:50Z"
+  },
+  {
+   "id": "640d49ab73d4",
+   "ts": "2026-12-22T05:26:27Z",
+   "headline": "Euro heads for its largest annual fall in over ten years amid French bond sell-off and high energy costs, FT reports",
+   "detail": "The Financial Times reports that a sell-off in French government bonds and elevated energy prices have helped wipe out most of the gains the euro made last year.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "9b7cf74ac2de9860"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5acvowz6p2v",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5acvowz6p2v"
+    }
+   ],
+   "model": "opus",
+   "run_id": "38bf202aeb1f",
+   "created_at": "2026-12-22T06:05:50Z"
+  },
+  {
+   "id": "d8ee60c622b9",
+   "ts": "2026-12-22T05:10:06Z",
+   "headline": "South Korea sharply raises its economic growth projections amid global AI chip boom",
+   "detail": "South Korea's finance ministry said on Tuesday it expects stronger growth next year and will focus economic policy on addressing inequality, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "91808dd0a7b41953"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5abyhevxe2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5abyhevxe2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "38bf202aeb1f",
+   "created_at": "2026-12-22T06:05:50Z"
+  },
   {
    "id": "d8ad532f3b3c",
    "ts": "2026-12-22T04:30:20Z",
@@ -4172,90 +4256,6 @@
    "model": "opus",
    "run_id": "71e7753b8fcd",
    "created_at": "2026-12-14T15:05:49Z"
-  },
-  {
-   "id": "e429805298f7",
-   "ts": "2026-12-14T13:30:25Z",
-   "headline": "India's retail inflation stays above the RBI's upper tolerance limit for a second month",
-   "detail": "Indian government data released on Monday show retail inflation above the Reserve Bank of India's upper tolerance limit for the second month in a row under the new series, Reuters reports. The RBI delivered a larger-than-usual rate rise earlier this month.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "0e37d100d891cbf4"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4n27pwfka2y",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4n27pwfka2y"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b87f9ef57427",
-   "created_at": "2026-12-14T13:31:04Z"
-  },
-  {
-   "id": "c02f24dfc512",
-   "ts": "2026-12-14T13:25:29Z",
-   "headline": "UK 10-year gilt yield drops below 5% for the first time since August as oil falls and soft data trim rate-hike bets",
-   "detail": "The FT reports the 10-year gilt yield has slipped under 5% for the first time since August. It says lower energy prices and weak UK data have led traders to scale back bets on Bank of England rate rises.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "3f62ada5286d63fd"
-   ],
-   "sources": [
-    {
-     "author": "iankmsmith.ft.com",
-     "uri": "at://did:plc:xbzge44ocelaiqhwia6sns3l/app.bsky.feed.post/3n4mzwvt3yk2o",
-     "url": "https://bsky.app/profile/iankmsmith.ft.com/post/3n4mzwvt3yk2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d686cf3a1c5e",
-   "created_at": "2026-12-14T13:25:46Z"
-  },
-  {
-   "id": "0daf2cb8e9af",
-   "ts": "2026-12-14T13:25:04Z",
-   "headline": "Iran's navy says four tankers are on fire in the eastern Strait of Hormuz and blames naval mines",
-   "detail": "Reuters reports an Iranian navy statement, carried by the semi-official Tasnim news agency, saying four tankers caught fire in the eastern Strait of Hormuz on Monday after hitting naval mines. No market reaction is reported.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "b8ecd52597ae8e4d"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4mzw6476y2n",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4mzw6476y2n"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d686cf3a1c5e",
-   "created_at": "2026-12-14T13:25:46Z"
-  },
-  {
-   "id": "a71ec4a5fb93",
-   "ts": "2026-12-14T13:05:06Z",
-   "headline": "ONS to start publishing seasonally adjusted monthly CPI figures from Wednesday",
-   "detail": "The UK statistics office said on Monday it will release seasonally adjusted month-on-month consumer price inflation data from Wednesday, alongside the existing unadjusted monthly measures, Reuters reports.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "662138a45fcf3a04"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4myshftby2m",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4myshftby2m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ec149eadc5db",
-   "created_at": "2026-12-14T13:05:53Z"
   }
  ]
 }
