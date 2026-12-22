@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T18:15:55Z",
+ "generated_at": "2026-12-22T18:35:53Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "052f7c16378b",
+   "ts": "2026-12-22T18:35:05Z",
+   "headline": "US consumer confidence drops in December on renewed job market concerns and living costs, Reuters reports",
+   "detail": "Reuters reports that US consumer confidence declined in December, giving back part of November's gain. Renewed concern about the labour market and continued frustration over high living costs weighed on sentiment.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "70ada5453efb2bd6"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5boxvcnct2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5boxvcnct2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d39bbc1a82a8",
+   "created_at": "2026-12-22T18:35:53Z"
+  },
   {
    "id": "5d5eff37b2e2",
    "ts": "2026-12-22T18:15:17Z",
@@ -4224,27 +4245,6 @@
      "author": "cityam.com.web.brid.gy",
      "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n4ocxxb4xai2",
      "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n4ocxxb4xai2"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b02ac0588117",
-   "created_at": "2026-12-15T06:01:15Z"
-  },
-  {
-   "id": "9bae1bbf1413",
-   "ts": "2026-12-14T23:30:24Z",
-   "headline": "Iran orders its forces to strike US ships that come too close as it moves to break the US naval blockade",
-   "detail": "Mohsen Rezaei, a senior Iranian security official, told state TV on Monday that Tehran has ordered its armed forces to attack US vessels that come within a set distance, with the aim of breaking the blockade.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "d3c3e3a1472be9e6"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4o3qlb3jz2g",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4o3qlb3jz2g"
     }
    ],
    "model": "opus",
