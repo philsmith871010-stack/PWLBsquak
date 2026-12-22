@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T15:31:38Z",
+ "generated_at": "2026-12-22T16:01:43Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "48281f4ac108",
+   "ts": "2026-12-22T16:00:41Z",
+   "headline": "Persia International Bank's board applies to UK court for administration, Bank of England says",
+   "detail": "The Bank of England said on Tuesday that the UK-based lender's board has asked a British court to put it into administration. The bank cited difficulties following the UK's reimposition of sanctions on it last year, Reuters reports.",
+   "category": "boe",
+   "importance": 1,
+   "source_event_ids": [
+    "e35a22740900c1b0"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5bgdsdj5v2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5bgdsdj5v2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "27e52e47964e",
+   "created_at": "2026-12-22T16:01:43Z"
+  },
   {
    "id": "f3d4e1ca2fa0",
    "ts": "2026-12-22T15:30:33Z",
@@ -4229,33 +4250,6 @@
    "model": "opus",
    "run_id": "c06d1fd6c4af",
    "created_at": "2026-12-14T20:05:51Z"
-  },
-  {
-   "id": "b5764099b9c5",
-   "ts": "2026-12-14T19:36:25Z",
-   "headline": "Putin tells G20 summit he is willing to work with Europe on a Ukraine peace deal but questions Kyiv government's legitimacy",
-   "detail": "Russia's President Putin addressed the G20 summit in Miami by video link, the FT reports. Earlier, UK Prime Minister Burnham condemned Putin at the summit, City AM reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "f071557208bb0816",
-    "0634db2217e1af2b"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4noo7kyc32v",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4noo7kyc32v"
-    },
-    {
-     "author": "cityam.com.web.brid.gy",
-     "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n4nou6umupx2",
-     "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n4nou6umupx2"
-    }
-   ],
-   "model": "opus",
-   "run_id": "a586f7af22bc",
-   "created_at": "2026-12-14T19:40:49Z"
   }
  ]
 }
