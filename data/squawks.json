@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T16:50:59Z",
+ "generated_at": "2026-12-22T17:31:19Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "39abdadd3128",
+   "ts": "2026-12-22T17:27:54Z",
+   "headline": "UK government's 10-Year Plan drops future carbon capture and storage funding, Institute for Government says",
+   "detail": "The Institute for Government says the UK government has decided to scrap future funding for Carbon Capture and Storage. The think-tank set this out in a comment piece on the 10-Year Plan published on Tuesday.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "0cb97c07a22111c6"
+   ],
+   "sources": [
+    {
+     "author": "instituteforgovernment.org.uk",
+     "uri": "at://did:plc:d656x5rt365ylfpbzpwgpl4i/app.bsky.feed.post/3n5bl7pzbhc2o",
+     "url": "https://bsky.app/profile/instituteforgovernment.org.uk/post/3n5bl7pzbhc2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "41d5bc613d19",
+   "created_at": "2026-12-22T17:31:19Z"
+  },
   {
    "id": "32637b2586c4",
    "ts": "2026-12-22T16:49:02Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "21e7c9b9f8cf",
    "created_at": "2026-12-14T22:40:49Z"
-  },
-  {
-   "id": "e52928547e49",
-   "ts": "2026-12-14T21:25:05Z",
-   "headline": "Trump says US is working on a deal with China to export US crude oil for refining there",
-   "detail": "US President Donald Trump said on Monday that the US is working on a deal with Beijing to export crude oil to China for refining, Reuters reports. It would be the first such shipments since early 2025.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "4b99f90bee64d768"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4nuqipksx2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4nuqipksx2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c2e0277d2004",
-   "created_at": "2026-12-14T21:25:52Z"
   }
  ]
 }
