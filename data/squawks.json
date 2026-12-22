@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T20:05:49Z",
+ "generated_at": "2026-12-22T20:40:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "cf827bab0feb",
+   "ts": "2026-12-22T20:40:13Z",
+   "headline": "Oil prices rise on Middle East attacks, lifting Canadian dollar to 11-day high against the US dollar, Reuters reports",
+   "detail": "Reuters reports that oil rose on Tuesday following attacks in the Middle East, with the Canadian dollar at its strongest in 11 days against the US dollar. The move comes ahead of Canadian GDP data that could shape expectations for further Bank of Canada rate rises.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "43ff92e6fdf9e2b4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5bvxndoax24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5bvxndoax24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "65a774b8454e",
+   "created_at": "2026-12-22T20:40:55Z"
+  },
   {
    "id": "0a66a43e5728",
    "ts": "2026-12-22T20:05:06Z",
@@ -4224,27 +4245,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4o2mddwnx2p",
      "url": "https://bsky.app/profile/reuters.com/post/3n4o2mddwnx2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b02ac0588117",
-   "created_at": "2026-12-15T06:01:15Z"
-  },
-  {
-   "id": "f5e5090bddf5",
-   "ts": "2026-12-15T04:34:30Z",
-   "headline": "China's economic activity weakens in November as industrial growth slows and investment slump deepens",
-   "detail": "The FT reports that China's November activity data show slower industrial growth and a worsening slump in investment.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "2ed9ca691ef4694e"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4omqdusby2v",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4omqdusby2v"
     }
    ],
    "model": "opus",
