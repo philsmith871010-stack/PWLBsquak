@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T10:35:56Z",
+ "generated_at": "2026-12-22T10:56:08Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "60c664d28ff5",
+   "ts": "2026-12-22T10:51:22Z",
+   "headline": "Semiconductor shares drop after US lawmakers pass chip export restrictions, FT reports",
+   "detail": "The FT reports declines in chip stocks following the passage of US export-control legislation on Monday. It says the measure risks renewed trade friction between the US and China.",
+   "category": "geopolitics",
+   "importance": 2,
+   "source_event_ids": [
+    "45fe805136dbcf47"
+   ],
+   "sources": [
+    {
+     "author": "iankmsmith.ft.com",
+     "uri": "at://did:plc:xbzge44ocelaiqhwia6sns3l/app.bsky.feed.post/3n5av2okpis2g",
+     "url": "https://bsky.app/profile/iankmsmith.ft.com/post/3n5av2okpis2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e9b9651b64d0",
+   "created_at": "2026-12-22T10:56:08Z"
+  },
   {
    "id": "4cf431d31933",
    "ts": "2026-12-22T10:34:58Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "424ba3cc5474",
    "created_at": "2026-12-14T17:10:56Z"
-  },
-  {
-   "id": "418c1c23745c",
-   "ts": "2026-12-14T17:05:04Z",
-   "headline": "Canada's annual inflation slows to 2.4% in November from 3.1% in October as gasoline prices fall",
-   "detail": "Canadian data published on Monday show annual consumer price inflation eased to 2.4% in November from 3.1% in October, Reuters reports. The slowdown was driven by lower gasoline prices.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "dab102fc1bd5eeee"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ng7kmgqa2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4ng7kmgqa2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "23e707eaf9ae",
-   "created_at": "2026-12-14T17:05:45Z"
   }
  ]
 }
