@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T16:01:43Z",
+ "generated_at": "2026-12-22T16:16:02Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "8abd1b282929",
+   "ts": "2026-12-22T16:15:14Z",
+   "headline": "European Commission clears Czech state aid for two new reactors at Dukovany nuclear plant",
+   "detail": "The European Commission said on Tuesday it has cleared Czech state support for building and running two additional nuclear units at the Dukovany site, Reuters reports.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "93d4c1c3f9248eea"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5bh5shxbb2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5bh5shxbb2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5811757e8425",
+   "created_at": "2026-12-22T16:16:02Z"
+  },
   {
    "id": "48281f4ac108",
    "ts": "2026-12-22T16:00:41Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "d979b323c88b",
    "created_at": "2026-12-14T20:31:06Z"
-  },
-  {
-   "id": "781cb29a21d1",
-   "ts": "2026-12-14T20:05:06Z",
-   "headline": "St Louis Fed President Musalem says US rates need to rise through the spring to bring inflation under control",
-   "detail": "Speaking to CNBC on Monday, St Louis Fed President Alberto Musalem said the Federal Reserve has not yet created financial conditions that weigh on growth, according to Reuters.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "2062ffd4a9d7efea"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4nqbi3a7n2a",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4nqbi3a7n2a"
-    }
-   ],
-   "model": "opus",
-   "run_id": "c06d1fd6c4af",
-   "created_at": "2026-12-14T20:05:51Z"
   }
  ]
 }
