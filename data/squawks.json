@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T20:40:55Z",
+ "generated_at": "2026-12-22T22:46:01Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "281a59f5f434",
+   "ts": "2026-12-22T22:45:36Z",
+   "headline": "Iran holds US responsible for drone strike in Iraq that killed three Iranians, FT reports",
+   "detail": "The Iranian government attributes the drone strike in Iraq, in which three Iranians died, to the United States, according to the FT. The newspaper reports rising tensions in the Middle East.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "e6e8603f6a6424e8"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5c4xtqgb32c",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5c4xtqgb32c"
+    }
+   ],
+   "model": "opus",
+   "run_id": "2fcb5adf5945",
+   "created_at": "2026-12-22T22:46:01Z"
+  },
   {
    "id": "cf827bab0feb",
    "ts": "2026-12-22T20:40:13Z",
@@ -4223,33 +4244,6 @@
    "model": "opus",
    "run_id": "5a5e3394f742",
    "created_at": "2026-12-15T06:05:43Z"
-  },
-  {
-   "id": "1e0d333d6be7",
-   "ts": "2026-12-15T04:37:02Z",
-   "headline": "US and India sign bilateral trade deal at the G20 summit in Florida",
-   "detail": "President Trump and Prime Minister Modi oversaw the signing on the sidelines of the G20 summit in Doral, Reuters reports. The deal follows more than a year of talks.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "41502db674e89632",
-    "9b3a8e2d89bc7732"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4omuuwg3g2p",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4omuuwg3g2p"
-    },
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4o2mddwnx2p",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4o2mddwnx2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b02ac0588117",
-   "created_at": "2026-12-15T06:01:15Z"
   }
  ]
 }
