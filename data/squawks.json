@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T06:05:50Z",
+ "generated_at": "2026-12-22T07:10:53Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4f68bd7bc358",
+   "ts": "2026-12-22T07:10:09Z",
+   "headline": "RBA says policy must remain restrictive for some time after five rate rises this year",
+   "detail": "Australia's central bank board judges policy is probably tight enough to contain inflation after five rate rises this year, Reuters reports on 22 December. It also sees two-sided risks to the economy in 2027.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "06306b306bdff41a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5aip4qp542o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5aip4qp542o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "86b6c7724f79",
+   "created_at": "2026-12-22T07:10:53Z"
+  },
   {
    "id": "11c1971c32f9",
    "ts": "2026-12-22T05:52:26Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "3a69dc278284",
    "created_at": "2026-12-14T15:31:15Z"
-  },
-  {
-   "id": "dc812c34a1a4",
-   "ts": "2026-12-14T15:05:05Z",
-   "headline": "China's new yuan lending rebounds more than expected in November after a sharp fall in October",
-   "detail": "Reuters reports that new bank lending in China recovered by more than expected in November, helped by seasonal factors and targeted monetary support for the slowing economy. No figures were given in the report.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "76e543d8a44a3d95"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4n7iyxwrm27",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4n7iyxwrm27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "71e7753b8fcd",
-   "created_at": "2026-12-14T15:05:49Z"
   }
  ]
 }
