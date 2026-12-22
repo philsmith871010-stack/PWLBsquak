@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T09:31:15Z",
+ "generated_at": "2026-12-22T10:11:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "47c66be4f78e",
+   "ts": "2026-12-22T10:10:07Z",
+   "headline": "UK public sector net borrowing comes in at £8.7bn in November, below expectations",
+   "detail": "Official figures put British public sector net borrowing at £8.7bn ($11.1bn) in November, Reuters reports. The total was lower than expected.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "af26c8bd58b61521"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5asqvz5u42o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5asqvz5u42o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "bee9730ce9eb",
+   "created_at": "2026-12-22T10:11:00Z"
+  },
   {
    "id": "e53da83c9eb6",
    "ts": "2026-12-22T09:30:20Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "11f746066b01",
    "created_at": "2026-12-14T16:50:53Z"
-  },
-  {
-   "id": "faf9e041232b",
-   "ts": "2026-12-14T16:31:24Z",
-   "headline": "Resolution Foundation says government's Your First Home scheme will help few families who could not already buy a home",
-   "detail": "The Resolution Foundation's Housing Outlook says the scheme would halve the deposit on a new-build home in England and cut lenders' income requirements by 18%. It finds the scheme would help few families onto the property ladder who could not already buy, and gives three reasons.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "b634d9bb5c840063"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4nedeaiaj22",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4nedeaiaj22"
-    }
-   ],
-   "model": "opus",
-   "run_id": "918812c91507",
-   "created_at": "2026-12-14T16:35:43Z"
   }
  ]
 }
