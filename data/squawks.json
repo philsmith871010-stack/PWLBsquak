@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T12:35:51Z",
+ "generated_at": "2026-12-22T12:40:59Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "7ee74c0e6d45",
+   "ts": "2026-12-22T12:40:15Z",
+   "headline": "France to decide in early January whether fuel-price relief runs past 31 January, government spokesperson says",
+   "detail": "French government spokesperson Mathieu Lefevre told Franceinfo on Tuesday that the review will take place in early January, Reuters reports. He also urged retailers to keep fuel discounts in place until the end of February.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "9980ff3945017e4e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5b35eydfy2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5b35eydfy2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "7f9f41a452d9",
+   "created_at": "2026-12-22T12:40:59Z"
+  },
   {
    "id": "92a83c0f22d8",
    "ts": "2026-12-22T12:35:07Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "e5125a753131",
    "created_at": "2026-12-14T17:41:02Z"
-  },
-  {
-   "id": "be1934ec8d05",
-   "ts": "2026-12-14T17:31:02Z",
-   "headline": "Resolution Foundation says UK vacancies are down 44% since 2022 and below 2022 levels in every industry",
-   "detail": "The Resolution Foundation says hiring has slowed across the economy since 2022 and this has hit young workers hardest. It puts the fall in vacancies at 44%, with every industry below its 2022 level.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "ea493c77bc67ea3e"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4nhnycu4u2f",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4nhnycu4u2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "9cf4f8508de9",
-   "created_at": "2026-12-14T17:35:50Z"
   }
  ]
 }
