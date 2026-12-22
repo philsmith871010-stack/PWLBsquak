@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T14:26:02Z",
+ "generated_at": "2026-12-22T15:01:30Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "701a6105718a",
+   "ts": "2026-12-22T15:00:14Z",
+   "headline": "Sterling edges up against the dollar but slips versus the euro after UK GDP revision and borrowing figures",
+   "detail": "Reuters reports the pound made a small gain against the dollar on Tuesday and fell against the euro. The moves followed a downward revision to UK third-quarter GDP and lower-than-expected public borrowing.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "f426e6e57cb7be71"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5bcxp5qez2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5bcxp5qez2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a2734db38108",
+   "created_at": "2026-12-22T15:01:30Z"
+  },
   {
    "id": "c5551f01098b",
    "ts": "2026-12-22T14:25:06Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "561e2e81bb8b",
    "created_at": "2026-12-14T19:35:55Z"
-  },
-  {
-   "id": "b8545205bda1",
-   "ts": "2026-12-14T19:25:04Z",
-   "headline": "White House adviser says Fed Governor Cook is not under Justice Department investigation over her mortgage documents",
-   "detail": "Reuters reports that the committee President Trump appointed to judge whether there is cause to remove Fed Governor Lisa Cook has told her the Department of Justice is not actively investigating her alleged false statements on mortgage documents. Those allegations are central to Trump's attempt to fire her.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "f9680fb18811b939"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4nnzvjppw2p",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4nnzvjppw2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d36ee5d91f2a",
-   "created_at": "2026-12-14T19:25:42Z"
   }
  ]
 }
