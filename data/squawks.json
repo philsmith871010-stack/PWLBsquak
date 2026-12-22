@@ -1,8 +1,119 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T21:46:01Z",
+ "generated_at": "2026-12-22T06:01:24Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d8ad532f3b3c",
+   "ts": "2026-12-22T04:30:20Z",
+   "headline": "Oil steady on Tuesday as Saudi crude exports reach highest since February and ships are attacked in Hormuz",
+   "detail": "Reuters reports little change in oil prices on Tuesday, with attacks on ships in the Strait of Hormuz offset by a surge in Saudi crude exports.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "7e4e0762c185ad45"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5a7rdkkga2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5a7rdkkga2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "761dea51596c",
+   "created_at": "2026-12-22T06:01:24Z"
+  },
+  {
+   "id": "cc105963084b",
+   "ts": "2026-12-22T03:50:12Z",
+   "headline": "Dollar steadies near 21-month high before US inflation data, while gold slips on Fed rate rise expectations",
+   "detail": "Reuters reports the dollar steadied on Tuesday after profit-taking, with a key US inflation reading due later in the week. Gold fell to its weakest in nearly three weeks as expectations of further US rate rises weighed.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "529d87221e5c7887",
+    "ae19eb64b75eacba"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5a5jlinxr2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5a5jlinxr2o"
+    },
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5a774mxhr2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5a774mxhr2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "761dea51596c",
+   "created_at": "2026-12-22T06:01:24Z"
+  },
+  {
+   "id": "54fb2f5c3c7e",
+   "ts": "2026-12-22T00:50:12Z",
+   "headline": "Iran's Revolutionary Guards say they hit a US Patriot system at a military base in Kuwait",
+   "detail": "The IRGC made the claim on Tuesday, while Kuwait's army said it was responding to hostile drone and missile threats, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "e6437de8f3d21ddb"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n57thpempn2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n57thpempn2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "761dea51596c",
+   "created_at": "2026-12-22T06:01:24Z"
+  },
+  {
+   "id": "10ff770d5da3",
+   "ts": "2026-12-22T00:27:21Z",
+   "headline": "AI could leave a £110bn gap in UK public finances, IPPR think-tank says",
+   "detail": "The IPPR says the government needs to overhaul the tax system, particularly if AI changes the way income is generated, the FT reports.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "0f48771d0d00c8e7"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n57s6u47dl2t",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n57s6u47dl2t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "761dea51596c",
+   "created_at": "2026-12-22T06:01:24Z"
+  },
+  {
+   "id": "b329e3f97bc0",
+   "ts": "2026-12-22T00:10:11Z",
+   "headline": "Trump signs proclamation placing a 100% tariff on US imports of anthracite coal",
+   "detail": "The White House said on Monday the measure was based on national security concerns linked to anthracite's use in domestic steelmaking, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "d626d27d60ed22d9"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n57ra5vnpy2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n57ra5vnpy2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "761dea51596c",
+   "created_at": "2026-12-22T06:01:24Z"
+  },
   {
    "id": "bb8fc7396079",
    "ts": "2026-12-21T21:43:57Z",
@@ -4145,111 +4256,6 @@
    "model": "opus",
    "run_id": "ec149eadc5db",
    "created_at": "2026-12-14T13:05:53Z"
-  },
-  {
-   "id": "afe4204e920b",
-   "ts": "2026-12-14T12:05:05Z",
-   "headline": "German economy ministry expects only a modest recovery at year-end and sees no signs of a broader upturn",
-   "detail": "Germany's economy ministry said on Monday it expects only a modest economic recovery at the end of the year and sees no signs of a wider recovery at the turn of the year, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "d70de5f22ccff5be"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4mvh4yy652r",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4mvh4yy652r"
-    }
-   ],
-   "model": "opus",
-   "run_id": "632663c83678",
-   "created_at": "2026-12-14T12:05:42Z"
-  },
-  {
-   "id": "1695617f98f6",
-   "ts": "2026-12-14T12:00:25Z",
-   "headline": "IFS says Chancellor Healey must choose between public service cuts and higher spending totals at next year's Spending Review",
-   "detail": "The Institute for Fiscal Studies says the spending plans Chancellor John Healey took over from Rachel Reeves look harder and harder to deliver. The analysis appeared in Civil Service World.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "adf568f884488006"
-   ],
-   "sources": [
-    {
-     "author": "theifs.bsky.social",
-     "uri": "at://did:plc:migxim34fyw7yvdbzw5maym5/app.bsky.feed.post/3n4mv6sx7yn2d",
-     "url": "https://bsky.app/profile/theifs.bsky.social/post/3n4mv6sx7yn2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "42cb1d2ff3fa",
-   "created_at": "2026-12-14T12:01:13Z"
-  },
-  {
-   "id": "d96ed280043c",
-   "ts": "2026-12-14T10:00:24Z",
-   "headline": "Burnham sets out new UK sanctions on Russia over cyber attack on the UK energy sector",
-   "detail": "Reuters reports that Prime Minister Andy Burnham said the UK is almost certain Russia carried out the cyber attack on the energy sector and announced new sanctions in response. The report gives no details of the measures.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "4255ef95f94b32a7"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4moi7b7l226",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4moi7b7l226"
-    }
-   ],
-   "model": "opus",
-   "run_id": "be8ff22bc01e",
-   "created_at": "2026-12-14T10:01:11Z"
-  },
-  {
-   "id": "16e44237f439",
-   "ts": "2026-12-14T08:49:02Z",
-   "headline": "Trump says the US could launch further offensive operations against Iran to end the war",
-   "detail": "The US President spoke beside Saudi Defence Minister Prince Khalid bin Salman ahead of the G20 summit in Doral, Florida, Reuters reports. No market reaction was reported.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "7178b8a4d8c70f9e"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4mkil3ais2n",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4mkil3ais2n"
-    }
-   ],
-   "model": "opus",
-   "run_id": "3351d32743f7",
-   "created_at": "2026-12-14T08:50:49Z"
-  },
-  {
-   "id": "4289f9261ae6",
-   "ts": "2026-12-14T08:40:05Z",
-   "headline": "BoE looks set for a second rate rise in just over a month this week as Iran war threatens inflation, Reuters preview says",
-   "detail": "A Reuters preview says the Bank of England looks likely to raise interest rates this week, its second rise in just over a month. It adds that it is unclear whether the move will be enough to contain inflation risks from the Iran war.",
-   "category": "boe",
-   "importance": 1,
-   "source_event_ids": [
-    "285317142cb9fdf9"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4mjylaxfo2r",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4mjylaxfo2r"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8f840ab6ae92",
-   "created_at": "2026-12-14T08:40:46Z"
   }
  ]
 }
