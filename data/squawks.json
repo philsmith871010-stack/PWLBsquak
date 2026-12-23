@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T15:11:08Z",
+ "generated_at": "2026-12-23T15:51:05Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "82e3c9d743c8",
+   "ts": "2026-12-23T15:50:14Z",
+   "headline": "US monthly inflation eases in November in line with forecasts as energy costs fall, but underlying pressures persist",
+   "detail": "Reuters reports that the monthly US inflation rate slowed in November on lower energy costs, matching expectations, while underlying price pressures continued. Financial markets still expect the Federal Reserve to raise interest rates again in January, according to the report.",
+   "category": "global_rates",
+   "importance": 3,
+   "source_event_ids": [
+    "673048012c178235"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5dw7zotea2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5dw7zotea2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "c18bff52218c",
+   "created_at": "2026-12-23T15:51:05Z"
+  },
   {
    "id": "03db9287cf38",
    "ts": "2026-12-23T15:07:01Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "9c242188e53e",
    "created_at": "2026-12-15T12:40:52Z"
-  },
-  {
-   "id": "00790928c082",
-   "ts": "2026-12-15T12:35:14Z",
-   "headline": "Bank of Korea minutes show most board members still concerned about inflation risks; two members dissented in favour of a hold",
-   "detail": "Minutes of the Bank of Korea's November policy meeting, published on Tuesday, show most board members remained concerned about inflation risks. Two members dissented and argued for keeping rates on hold while the effect of earlier tightening on domestic demand is assessed, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "ef6b46b336f49117"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4phlxzmwh2a",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4phlxzmwh2a"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8bbfec64fa19",
-   "created_at": "2026-12-15T12:35:41Z"
   }
  ]
 }
