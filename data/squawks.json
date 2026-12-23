@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T18:10:58Z",
+ "generated_at": "2026-12-23T21:16:02Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "aeb02d028f93",
+   "ts": "2026-12-23T21:13:01Z",
+   "headline": "US and China agree six-month extension of trade truce after Trump-Xi meeting, FT reports",
+   "detail": "The Financial Times reports that Washington and Beijing will prolong their trade truce by six months. The agreement follows a meeting between Donald Trump and Xi Jinping.",
+   "category": "geopolitics",
+   "importance": 2,
+   "source_event_ids": [
+    "e61f65369fc4ba2c"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5eibbb3dc2d",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5eibbb3dc2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6e5913e39326",
+   "created_at": "2026-12-23T21:16:02Z"
+  },
   {
    "id": "7a9ec3889014",
    "ts": "2026-12-23T18:08:58Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "813ce0ac7187",
    "created_at": "2026-12-15T18:15:50Z"
-  },
-  {
-   "id": "b1354570d8b2",
-   "ts": "2026-12-15T17:50:16Z",
-   "headline": "US producer prices ease in November but services costs rebound, firming bets on another Fed rate rise next month",
-   "detail": "Reuters reports that US monthly producer prices eased in November, while a rebound in services costs pointed to a firmer underlying trend. The report says this reinforced market expectations of another Federal Reserve rate increase next month.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "eebfc487816fa582"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4pz7ckfrw2q",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4pz7ckfrw2q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "845f09b896fc",
-   "created_at": "2026-12-15T17:50:49Z"
   }
  ]
 }
