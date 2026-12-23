@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T09:01:23Z",
+ "generated_at": "2026-12-23T09:45:59Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "91dbfc46df5b",
+   "ts": "2026-12-23T09:45:08Z",
+   "headline": "Bank of Thailand leaves key rate unchanged for a fifth meeting in a row, says it could move next year",
+   "detail": "Thailand's central bank kept its policy rate on hold on Wednesday, in line with expectations, Reuters reports. It said rates could change next year depending on how the economy develops.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "e5d6eeaeb5dcea5c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5dbt66wi22o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5dbt66wi22o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "48e4e567a10a",
+   "created_at": "2026-12-23T09:45:59Z"
+  },
   {
    "id": "65cfd395083f",
    "ts": "2026-12-23T09:00:23Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "7d13adbeb5e9",
    "created_at": "2026-12-15T09:05:44Z"
-  },
-  {
-   "id": "fbbb1563ee7e",
-   "ts": "2026-12-15T08:45:11Z",
-   "headline": "Bank of Korea expects inflation to stay above its 2% target for a considerable period before easing next year",
-   "detail": "South Korea's central bank said on Tuesday it expects consumer inflation to remain above its 2.00% target for some time, citing lingering cost pass-through and rising demand-side pressures, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "9cb4b86ac195bee8"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4p2qm23l22a",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4p2qm23l22a"
-    }
-   ],
-   "model": "opus",
-   "run_id": "17486f28d5b8",
-   "created_at": "2026-12-15T08:45:56Z"
   }
  ]
 }
