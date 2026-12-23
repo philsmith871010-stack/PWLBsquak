@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T21:26:11Z",
+ "generated_at": "2026-12-23T21:36:02Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "3fa1fde34319",
+   "ts": "2026-12-23T21:35:09Z",
+   "headline": "Bank of Canada summary shows policymakers clearly agreed on December rate rise to curb inflation risk, Reuters reports",
+   "detail": "A summary of deliberations published by the Bank of Canada on Wednesday shows a clear consensus for this month's interest rate increase. Policymakers judged that it would lower the risk of higher energy prices feeding into the wider economy, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "903c155c4f21fde7"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5ejirq3gh2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5ejirq3gh2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "11d5b86af15c",
+   "created_at": "2026-12-23T21:36:02Z"
+  },
   {
    "id": "ca7d05a5f7ea",
    "ts": "2026-12-23T21:25:05Z",
@@ -4224,27 +4245,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4qrbawimn2h",
      "url": "https://bsky.app/profile/reuters.com/post/3n4qrbawimn2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4ddd14b34ee9",
-   "created_at": "2026-12-16T06:01:20Z"
-  },
-  {
-   "id": "bc8982a9a570",
-   "ts": "2026-12-15T23:10:14Z",
-   "headline": "Fed's Williams sees some further tightening likely in 2027 and a slower return of inflation to target",
-   "detail": "New York Fed President John Williams said on Tuesday that borrowing costs will probably need to rise next year. He also said inflation will take longer to reach target than he had previously expected.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "63370d19b1bfccb3"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ql3gpnqa2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4ql3gpnqa2o"
     }
    ],
    "model": "opus",
