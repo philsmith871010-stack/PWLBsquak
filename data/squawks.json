@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T16:41:02Z",
+ "generated_at": "2026-12-23T16:46:13Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "25a59acdd70d",
+   "ts": "2026-12-23T16:45:12Z",
+   "headline": "Traders bet on two more Fed rate rises in early 2027 after November US inflation data, Reuters reports",
+   "detail": "Reuters reports that traders on Wednesday were betting the Federal Reserve would follow this month's rate increase with two more in the first months of 2027. The bets came after US government data showed inflation remained elevated in November.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "f80389acb7b7062d"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5dzccdyq42o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5dzccdyq42o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5dbef5c287d7",
+   "created_at": "2026-12-23T16:46:13Z"
+  },
   {
    "id": "ff58184b1ced",
    "ts": "2026-12-23T16:40:11Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "2774f0cc2ec4",
    "created_at": "2026-12-15T14:10:54Z"
-  },
-  {
-   "id": "1c2f987373c9",
-   "ts": "2026-12-15T13:39:11Z",
-   "headline": "ONS pay data errors may leave next April's UK state pension rise £26 a year too low, FT reports",
-   "detail": "The FT reports that the ONS has disclosed a possible small understatement of recent earnings growth. Because of this, next April's state pension increase could be £26 a year lower than it should have been.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "5a77e71d69909a10"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4pl6claaz2n",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4pl6claaz2n"
-    }
-   ],
-   "model": "opus",
-   "run_id": "12ad13240612",
-   "created_at": "2026-12-15T13:40:53Z"
   }
  ]
 }
