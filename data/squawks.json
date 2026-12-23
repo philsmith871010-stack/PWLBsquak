@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T11:15:55Z",
+ "generated_at": "2026-12-23T13:46:01Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "550cd957dd26",
+   "ts": "2026-12-23T13:45:11Z",
+   "headline": "Sterling trades close to its weakest against the dollar in over 20 months before US inflation release",
+   "detail": "Reuters reports the pound was little changed near multi-month lows against the dollar on Wednesday, amid broad strength in the US currency ahead of US inflation data.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "c244dcd5a12377f4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5dpafv3su2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5dpafv3su2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "c3ce31042298",
+   "created_at": "2026-12-23T13:46:01Z"
+  },
   {
    "id": "39e6c5b64974",
    "ts": "2026-12-23T11:15:01Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "753734076530",
    "created_at": "2026-12-15T12:31:05Z"
-  },
-  {
-   "id": "f41a75e20b51",
-   "ts": "2026-12-15T12:25:09Z",
-   "headline": "Japan plans about 16 trillion yen of extra defence funding over five years, Reuters reports",
-   "detail": "Reuters reports that a Japanese government document shows plans to raise about 16 trillion yen ($99 billion) more for defence over five years. The money would come from budget reforms, tax revenues above forecast and spending cuts.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "a54d9b78a5c6d2e5"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4pgzx35cs23",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4pgzx35cs23"
-    }
-   ],
-   "model": "opus",
-   "run_id": "de55dc16e766",
-   "created_at": "2026-12-15T12:25:45Z"
   }
  ]
 }
