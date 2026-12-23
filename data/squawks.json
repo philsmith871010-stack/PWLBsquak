@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T07:40:58Z",
+ "generated_at": "2026-12-23T08:25:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "6bac1221de07",
+   "ts": "2026-12-23T08:25:07Z",
+   "headline": "Japan plans record 151.7 trillion yen budget for next fiscal year while limiting new borrowing, PM Takaichi says",
+   "detail": "Prime Minister Sanae Takaichi said on Wednesday that the government will compile a 151.7 trillion yen ($938.4 billion) budget for the next fiscal year, Reuters reports. She said strong tax revenue will allow new borrowing to be contained.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "b531634bc850435c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5d5e3g4ve2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5d5e3g4ve2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ff22a2b0c7e4",
+   "created_at": "2026-12-23T08:25:49Z"
+  },
   {
    "id": "754554f6ce66",
    "ts": "2026-12-23T07:40:07Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "a08e4c4a6998",
    "created_at": "2026-12-15T08:20:48Z"
-  },
-  {
-   "id": "6aab5090442e",
-   "ts": "2026-12-15T08:15:12Z",
-   "headline": "India says interim US trade deal cuts its tariffs in return for $500bn of US goods purchases",
-   "detail": "Reuters reports India as saying the finalised interim deal with the US will benefit its textile, pharmaceutical and farm exports. New Delhi expects lower tariffs in return for buying $500 billion of American goods, and the two countries aim to double trade by 2030.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "e92ea45139cf8107"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4oz2ygrqr2q",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4oz2ygrqr2q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "251e18523849",
-   "created_at": "2026-12-15T08:15:49Z"
   }
  ]
 }
