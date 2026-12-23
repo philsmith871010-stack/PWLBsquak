@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T16:35:53Z",
+ "generated_at": "2026-12-23T16:41:02Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ff58184b1ced",
+   "ts": "2026-12-23T16:40:11Z",
+   "headline": "US weekly jobless claims hold at historically low levels, but cyberattacks on state systems cloud the data",
+   "detail": "New claims for US unemployment benefits were unchanged last week, Reuters reports. Cyberattacks on several states' unemployment insurance systems made the figures harder to interpret.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "f7b70ffb31d822a8"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5dyze23472l",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5dyze23472l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "38f641df623c",
+   "created_at": "2026-12-23T16:41:02Z"
+  },
   {
    "id": "7e2b2be1cdef",
    "ts": "2026-12-23T16:35:06Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "12ad13240612",
    "created_at": "2026-12-15T13:40:53Z"
-  },
-  {
-   "id": "713a21bab0ad",
-   "ts": "2026-12-15T13:10:13Z",
-   "headline": "South African inflation picks up in November on higher transport and fuel costs",
-   "detail": "Reuters reports that South African consumer price inflation rose in November, mainly because of higher transport costs as fuel prices stayed high. Economists are split on the outlook for interest rates next year.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "3e9eb9d44787eb54"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4pjkjoerk2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4pjkjoerk2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4f5db0c0a5e0",
-   "created_at": "2026-12-15T13:11:00Z"
   }
  ]
 }
