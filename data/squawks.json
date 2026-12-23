@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T21:36:02Z",
+ "generated_at": "2026-12-23T22:16:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "bdc217c15462",
+   "ts": "2026-12-23T22:14:29Z",
+   "headline": "Trump signs nearly $1.4 trillion US farm bill, permitting ethanol-blended gasoline sales all year, Reuters reports",
+   "detail": "Reuters reports that President Trump signed the five-year farm bill on Wednesday, the first since 2018. The package updates subsidies, increases farm loan limits, permits year-round sales of ethanol-blended gasoline and delays moving some food stamp costs to states.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "6e1555f4be13268a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5elp46jw22t",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5elp46jw22t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9af0ee7bdc5d",
+   "created_at": "2026-12-23T22:16:00Z"
+  },
   {
    "id": "3fa1fde34319",
    "ts": "2026-12-23T21:35:09Z",
@@ -4224,27 +4245,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4qv5e5mth2q",
      "url": "https://bsky.app/profile/reuters.com/post/3n4qv5e5mth2q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4ddd14b34ee9",
-   "created_at": "2026-12-16T06:01:20Z"
-  },
-  {
-   "id": "0239cae3f170",
-   "ts": "2026-12-16T01:00:51Z",
-   "headline": "US and China weigh short-term extension of trade truce as Trump raises rare earth supply with Xi",
-   "detail": "The top US trade negotiator told Reuters that President Trump would press President Xi over dinner on Tuesday about the flow of rare earths and critical minerals. He said the two sides are considering a short-term extension of their trade truce.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "8a7954cd764265d1"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4qrbawimn2h",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4qrbawimn2h"
     }
    ],
    "model": "opus",
