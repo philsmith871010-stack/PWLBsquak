@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T09:45:59Z",
+ "generated_at": "2026-12-23T10:16:13Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "c1db5be3c77b",
+   "ts": "2026-12-23T10:15:11Z",
+   "headline": "China considers wider rare earth export restrictions in response to US chip bill, Reuters sources say",
+   "detail": "Reuters, citing two people familiar with the matter, reports that Beijing is looking at broad new limits on rare earth exports, with an outright ban among the options. The move would be retaliation for US legislation targeting China's access to advanced AI chips and chipmaking equipment.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "0d5914cf8ca4b19e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5ddivnsrj2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5ddivnsrj2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "329325ff1c51",
+   "created_at": "2026-12-23T10:16:13Z"
+  },
   {
    "id": "91dbfc46df5b",
    "ts": "2026-12-23T09:45:08Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "af7dae6c7cea",
    "created_at": "2026-12-15T10:05:41Z"
-  },
-  {
-   "id": "abbf19194c40",
-   "ts": "2026-12-15T09:03:50Z",
-   "headline": "Resolution Foundation says UK real regular weekly earnings fell in the 12 months to October, the fourth real pay squeeze since the…",
-   "detail": "In its response to this morning's ONS labour market figures, the Resolution Foundation said the fall in real regular weekly earnings began in July.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "e9f21c145f2a9770"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4p3rxiiub26",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4p3rxiiub26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "7d13adbeb5e9",
-   "created_at": "2026-12-15T09:05:44Z"
   }
  ]
 }
