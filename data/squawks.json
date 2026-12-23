@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T10:16:13Z",
+ "generated_at": "2026-12-23T11:15:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "39e6c5b64974",
+   "ts": "2026-12-23T11:15:01Z",
+   "headline": "Plaid Cymru and Labour strike Welsh Budget deal that includes £5m more for homelessness prevention",
+   "detail": "Inside Housing reports that the agreement between the two parties adds £5m for homelessness prevention. Welsh sector bodies say the sum is not enough to address pressure on services.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "71c0f3ee8f18609c"
+   ],
+   "sources": [
+    {
+     "author": "insidehousing.bsky.social",
+     "uri": "at://did:plc:4crnjat2gafdo4ezfzxgd3gg/app.bsky.feed.post/3n5dgtviuha2z",
+     "url": "https://bsky.app/profile/insidehousing.bsky.social/post/3n5dgtviuha2z"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4d18da9e9aa5",
+   "created_at": "2026-12-23T11:15:55Z"
+  },
   {
    "id": "c1db5be3c77b",
    "ts": "2026-12-23T10:15:11Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "de55dc16e766",
    "created_at": "2026-12-15T12:25:45Z"
-  },
-  {
-   "id": "cfb3e73a2643",
-   "ts": "2026-12-15T10:05:09Z",
-   "headline": "China's November refinery throughput falls 3.1% on the year while crude imports recover to prewar levels",
-   "detail": "Reuters calculations based on official Chinese data released on Tuesday show refinery throughput fell 3.1% year on year in November. Crude imports rose back to prewar levels, which led to a jump in the implied stock build.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "4b23981eb65e266d"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4p77m25fm24",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4p77m25fm24"
-    }
-   ],
-   "model": "opus",
-   "run_id": "af7dae6c7cea",
-   "created_at": "2026-12-15T10:05:41Z"
   }
  ]
 }
