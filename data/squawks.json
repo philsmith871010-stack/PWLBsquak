@@ -1,8 +1,119 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T22:46:01Z",
+ "generated_at": "2026-12-23T06:01:32Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "6888ee8ad301",
+   "ts": "2026-12-23T04:23:11Z",
+   "headline": "China's holdings of US Treasuries drop to their lowest since 2008, FT reports",
+   "detail": "The FT reports the fall in China's Treasury holdings alongside renewed buying of US stocks by Chinese investors.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "fae19d6e4dc6e4df"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5cptht52n2c",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5cptht52n2c"
+    }
+   ],
+   "model": "opus",
+   "run_id": "09e155cc17c3",
+   "created_at": "2026-12-23T06:01:32Z"
+  },
+  {
+   "id": "d48273559cae",
+   "ts": "2026-12-23T03:50:12Z",
+   "headline": "House price gap between southern England and rest of Britain is smallest since 2011, Zoopla says",
+   "detail": "Property website Zoopla published the finding on Wednesday, Reuters reports.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "6d04fe4fdfb92feb"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5cnyifcry23",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5cnyifcry23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "09e155cc17c3",
+   "created_at": "2026-12-23T06:01:32Z"
+  },
+  {
+   "id": "5ae15c0627f5",
+   "ts": "2026-12-23T03:40:11Z",
+   "headline": "UK business confidence rises in December as fewer firms plan price increases, survey shows",
+   "detail": "A survey published on Wednesday showed British companies more optimistic about the economy in 2027, Reuters reports. The share of firms planning to raise prices fell.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "63a53e173c2ae54b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5cnglo5ci2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5cnglo5ci2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "09e155cc17c3",
+   "created_at": "2026-12-23T06:01:32Z"
+  },
+  {
+   "id": "4f4f77312b26",
+   "ts": "2026-12-23T03:30:22Z",
+   "headline": "BoJ October minutes show agreement on further rate rises, with some members seeking a swift move to neutral",
+   "detail": "Minutes of the Bank of Japan's October meeting showed policymakers agreed that interest rates need to keep rising, Reuters reports. They also showed a focus on inflation risks stemming from the weak yen.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "f3b814c60085c238"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5cmv22dej2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5cmv22dej2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "09e155cc17c3",
+   "created_at": "2026-12-23T06:01:32Z"
+  },
+  {
+   "id": "06f1dfcbbd56",
+   "ts": "2026-12-23T00:35:09Z",
+   "headline": "Trump declines to say whether he will sign AI chip export control bill; Asian stocks slip",
+   "detail": "Asked on Tuesday about the bill tightening controls on advanced AI chip exports, the US President did not commit to signing it, Reuters reports. Asian stocks slipped on Wednesday on the prospect of the new restrictions.",
+   "category": "geopolitics",
+   "importance": 2,
+   "source_event_ids": [
+    "6844b8e3440f43af",
+    "8e4ef48d0d3a4cad"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5cd3ps5k42f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5cd3ps5k42f"
+    },
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5cszdfyzy2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5cszdfyzy2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "09e155cc17c3",
+   "created_at": "2026-12-23T06:01:32Z"
+  },
   {
    "id": "281a59f5f434",
    "ts": "2026-12-22T22:45:36Z",
@@ -4139,111 +4250,6 @@
    "model": "opus",
    "run_id": "fe9b735fc27b",
    "created_at": "2026-12-15T07:10:48Z"
-  },
-  {
-   "id": "fe97112adf90",
-   "ts": "2026-12-15T06:45:12Z",
-   "headline": "Indian rupee rises to a two-week high after the US-India trade deal is signed",
-   "detail": "Reuters reports that the rupee strengthened past 92 per dollar in early trade on Tuesday. The rise followed the signing of the US-India trade agreement, which is expected to support investment flows into India.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "c56e01b99bf24d84"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ou22qv2l2h",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4ou22qv2l2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6a5ff5297319",
-   "created_at": "2026-12-15T06:45:54Z"
-  },
-  {
-   "id": "f5812bce9a5e",
-   "ts": "2026-12-15T06:40:13Z",
-   "headline": "Bank of Japan expected to raise rates to a 31-year high on Friday and point to further hikes, Reuters reports",
-   "detail": "Reuters reports the Bank of Japan is set to raise interest rates to a 31-year high on Friday. It is also expected to say financial conditions remain loose, leaving room for more hikes next year to stop inflation overshooting its 2% target.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "3c6d93db495ee8b9"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4otr5nzec2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4otr5nzec2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "f8d0530b2946",
-   "created_at": "2026-12-15T06:40:51Z"
-  },
-  {
-   "id": "f7a685609722",
-   "ts": "2026-12-15T06:09:05Z",
-   "headline": "Reserve Bank of Australia sells almost half its gold reserves in its first such sale in nearly 30 years",
-   "detail": "The FT reports that the Reserve Bank of Australia has sold almost half its gold holdings, its first sale in nearly 30 years. The report says a weak Australian dollar prompted the central bank to rebalance its foreign exchange reserves.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "3a998e267201d00e"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4orzhzu2w2d",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4orzhzu2w2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5f2e6bae58e3",
-   "created_at": "2026-12-15T06:10:47Z"
-  },
-  {
-   "id": "280522e18fd0",
-   "ts": "2026-12-15T05:30:23Z",
-   "headline": "China's new home prices fall again in November despite gains in major cities",
-   "detail": "Reuters reports that China's new home prices kept falling in November as weak consumer confidence held back demand, although there were signs of improvement in major cities.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "f9a2f94cd42a51f5"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4opubqirm2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4opubqirm2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5a5e3394f742",
-   "created_at": "2026-12-15T06:05:43Z"
-  },
-  {
-   "id": "4284aaddb515",
-   "ts": "2026-12-15T05:00:21Z",
-   "headline": "Saudi-led coalition says it intercepted a Houthi ballistic missile fired at Riyadh",
-   "detail": "The Saudi-led military coalition said early on Tuesday that it had intercepted and destroyed a ballistic missile launched by Yemen's Houthis towards the Saudi capital. A Reuters witness reported hearing a boom in Riyadh.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "be6f0a571e1db293"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4oo6l6w2m2q",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4oo6l6w2m2q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5a5e3394f742",
-   "created_at": "2026-12-15T06:05:43Z"
   }
  ]
 }
