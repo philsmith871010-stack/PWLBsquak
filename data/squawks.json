@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T21:16:02Z",
+ "generated_at": "2026-12-23T21:26:11Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ca7d05a5f7ea",
+   "ts": "2026-12-23T21:25:05Z",
+   "headline": "Canadian dollar slips as monthly GDP data add to signs of slowdown and back bets on Bank of Canada pause",
+   "detail": "The Canadian dollar edged lower against the US dollar on Wednesday after monthly GDP figures gave further evidence of a slowing domestic economy, Reuters reports. The data supported expectations that the Bank of Canada will pause its interest rate rises.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "2a1a1146635fa517"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5eiws6fkd2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5eiws6fkd2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f0a0ad16396c",
+   "created_at": "2026-12-23T21:26:11Z"
+  },
+  {
+   "id": "b33321a5eb2a",
+   "ts": "2026-12-23T21:22:00Z",
+   "headline": "Bessent says US-China Busan Agreement will now expire in July under trade truce extension",
+   "detail": "US Treasury secretary Scott Bessent says Washington and Beijing have agreed to push back the expiry of the Busan Agreement to July, the FT reports. The extension to the trade truce runs for six months.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "9642859b319115db"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5eirbqosc2l",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5eirbqosc2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f0a0ad16396c",
+   "created_at": "2026-12-23T21:26:11Z"
+  },
   {
    "id": "aeb02d028f93",
    "ts": "2026-12-23T21:13:01Z",
@@ -4208,48 +4250,6 @@
    "model": "opus",
    "run_id": "4ddd14b34ee9",
    "created_at": "2026-12-16T06:01:20Z"
-  },
-  {
-   "id": "90770134da7b",
-   "ts": "2026-12-15T20:54:20Z",
-   "headline": "Zelenskiy says he would step aside and not run in future elections if Russia agrees to end the war",
-   "detail": "Ukrainian President Volodymyr Zelenskiy said in an exclusive interview with Reuters that he is prepared to stand down and not contest future elections if Russia agrees to stop the war. No market reaction was reported.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "10673d8e067ed4df"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4qdig52bk2j",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4qdig52bk2j"
-    }
-   ],
-   "model": "opus",
-   "run_id": "f2a911de1610",
-   "created_at": "2026-12-15T20:55:48Z"
-  },
-  {
-   "id": "4eac5507233c",
-   "ts": "2026-12-15T18:15:16Z",
-   "headline": "Canada's Carney rules out a US trade deal aimed only at protecting the US car industry ahead of planned US tariff increase",
-   "detail": "Canadian Prime Minister Mark Carney said on Tuesday he would not agree a trade deal with the US whose only aim was protecting the US auto industry, Reuters reports. The US has said it will raise tariffs on Canadian auto imports in less than three weeks.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "0be2905e29b55cca"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4q2lyrkvc2l",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4q2lyrkvc2l"
-    }
-   ],
-   "model": "opus",
-   "run_id": "813ce0ac7187",
-   "created_at": "2026-12-15T18:15:50Z"
   }
  ]
 }
