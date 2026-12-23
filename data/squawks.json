@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T16:46:13Z",
+ "generated_at": "2026-12-23T17:40:56Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "5de873617100",
+   "ts": "2026-12-23T17:40:15Z",
+   "headline": "US third-quarter GDP growth is confirmed at 4.3%, with signs of slower momentum towards year-end, Reuters reports",
+   "detail": "US government data published on Wednesday left the third-quarter growth estimate unchanged at 4.3%, a sharp acceleration in the quarter. Reuters reports that momentum appears to have eased as the year ends.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "2f225828e2a96481"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5e4erd4wk2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5e4erd4wk2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "c995f3e80312",
+   "created_at": "2026-12-23T17:40:56Z"
+  },
   {
    "id": "25a59acdd70d",
    "ts": "2026-12-23T16:45:12Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "a77fe6d6e7bc",
    "created_at": "2026-12-15T15:10:51Z"
-  },
-  {
-   "id": "f547b35b7f3c",
-   "ts": "2026-12-15T14:10:14Z",
-   "headline": "Sterling touches a fresh 20-month low before steadying after cooler UK jobs data",
-   "detail": "Reuters reports that sterling fell to a new 20-month low on Tuesday and then steadied as traders weighed UK employment figures that came in cooler than expected. The move comes ahead of the Bank of England's policy meeting this week.",
-   "category": "data",
-   "importance": 2,
-   "source_event_ids": [
-    "359b9882e72347bf"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4pmvtjayo2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4pmvtjayo2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "2774f0cc2ec4",
-   "created_at": "2026-12-15T14:10:54Z"
   }
  ]
 }
