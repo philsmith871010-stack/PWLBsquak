@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T17:46:00Z",
+ "generated_at": "2026-12-23T17:51:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "5007d22f5950",
+   "ts": "2026-12-23T17:50:13Z",
+   "headline": "Drones hit three oil tankers near Iraq's Basra port as shipping attacks in Iraqi waters escalate, Reuters reports",
+   "detail": "Security and port sources and Iraq's state security information service say the three tankers were struck in Iraqi territorial waters on Wednesday. Reuters describes it as an escalation of attacks on shipping in Iraqi waters since the US-Israeli war on Iran began at the start of the year.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "5ea4a042004ff79b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5e4wknz372h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5e4wknz372h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4a075c6bee54",
+   "created_at": "2026-12-23T17:51:00Z"
+  },
   {
    "id": "5b7fe59b75cb",
    "ts": "2026-12-23T17:45:10Z",
@@ -4229,27 +4250,6 @@
    "model": "opus",
    "run_id": "461ea759ea22",
    "created_at": "2026-12-15T16:35:49Z"
-  },
-  {
-   "id": "3df194a57952",
-   "ts": "2026-12-15T15:50:15Z",
-   "headline": "German ZEW investor morale falls more than expected to 24.0 in December, a six-month low",
-   "detail": "The ZEW economic research institute said German investor sentiment fell to 24.0 points in December, its lowest in six months and a bigger drop than expected. The institute said weaker reform momentum had weighed on economic expectations.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "d9c55ff4d262cef6"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4psiolydp2p",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4psiolydp2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "00ac1db92154",
-   "created_at": "2026-12-15T15:50:50Z"
   }
  ]
 }
