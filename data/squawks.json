@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T10:05:48Z",
+ "generated_at": "2026-12-24T10:50:57Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "05718b758ce1",
+   "ts": "2026-12-24T10:50:11Z",
+   "headline": "Bank of Greece's Stournaras says further debt reduction and stronger productivity are needed to win back A rating",
+   "detail": "Bank of Greece Governor Yannis Stournaras made the remarks to Reuters on Thursday, also citing competitiveness as a condition for Greece's return to an A credit rating.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "e3a21a9a79b25800"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5fvwfswnv2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5fvwfswnv2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "2f40cfc91f49",
+   "created_at": "2026-12-24T10:50:57Z"
+  },
   {
    "id": "c8b31d14a436",
    "ts": "2026-12-24T10:05:06Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "e7e3b4e51c19",
    "created_at": "2026-12-16T07:45:52Z"
-  },
-  {
-   "id": "e87be1f9be11",
-   "ts": "2026-12-16T07:37:26Z",
-   "headline": "NIESR now expects UK inflation to peak below 4.5% as oil and gas prices fall, after CPI holds at 3.6%",
-   "detail": "Responding to November's CPI figures, which showed inflation unchanged at 3.6%, the National Institute of Economic and Social Research said pressure on household finances continues. It also said falling oil and gas prices mean it now expects the peak in inflation to be below 4.5%.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "b9d3fdc62a572a9b"
-   ],
-   "sources": [
-    {
-     "author": "niesrorg.bsky.social",
-     "uri": "at://did:plc:6s7n3h2jcntzuvlw2movrget/app.bsky.feed.post/3n4rhgf2hzk2e",
-     "url": "https://bsky.app/profile/niesrorg.bsky.social/post/3n4rhgf2hzk2e"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d606d0872708",
-   "created_at": "2026-12-16T07:40:53Z"
   }
  ]
 }
