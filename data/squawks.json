@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T07:31:08Z",
+ "generated_at": "2026-12-24T10:05:48Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "c8b31d14a436",
+   "ts": "2026-12-24T10:05:06Z",
+   "headline": "Japan's government sets out about $235bn of spending over five years under PM Takaichi's growth strategy, Reuters reports",
+   "detail": "Reuters reports the spending would run for five years from April 2027. It forms part of a $1 trillion investment drive combining public and private money.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "90917b4b3825cc6e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5ftfscfvv2a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5ftfscfvv2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e89bbf7f72ef",
+   "created_at": "2026-12-24T10:05:48Z"
+  },
   {
    "id": "c9ed09de7cd8",
    "ts": "2026-12-24T07:30:18Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "d606d0872708",
    "created_at": "2026-12-16T07:40:53Z"
-  },
-  {
-   "id": "fbc5b3428676",
-   "ts": "2026-12-16T07:34:30Z",
-   "headline": "China says Trump and Xi agreed to co-operate on chips, with the US offering to export more semiconductors",
-   "detail": "Chinese state media say the US president offered to export more semiconductors to China, the FT reports. The report comes as the Nvidia scandal draws scrutiny and new US export controls on quantum and chip technology are in place.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "773ca049d809409f"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4rhb4r5ly23",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4rhb4r5ly23"
-    }
-   ],
-   "model": "opus",
-   "run_id": "f474c667a0ad",
-   "created_at": "2026-12-16T07:35:40Z"
   }
  ]
 }
