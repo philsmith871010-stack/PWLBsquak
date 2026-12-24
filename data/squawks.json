@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T18:06:15Z",
+ "generated_at": "2026-12-24T18:10:56Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "c2e5fff75652",
+   "ts": "2026-12-24T18:08:38Z",
+   "headline": "Fed's preferred inflation measure reached a three-year high in November, Semafor reports",
+   "detail": "Semafor reports that the US inflation gauge favoured by the Federal Reserve rose in November to its highest in three years. It says the reading has strengthened expectations of a Fed rate rise at the January meeting.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "0c778586b737283d"
+   ],
+   "sources": [
+    {
+     "author": "semafor.com",
+     "uri": "at://did:plc:2jwxoziacifmtqa5felhqms6/app.bsky.feed.post/3n5goggcrkd2h",
+     "url": "https://bsky.app/profile/semafor.com/post/3n5goggcrkd2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "cd770e5092f5",
+   "created_at": "2026-12-24T18:10:56Z"
+  },
   {
    "id": "07f548c90f12",
    "ts": "2026-12-24T18:05:08Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "825c1e2609cb",
    "created_at": "2026-12-16T10:15:52Z"
-  },
-  {
-   "id": "2f8eec396da5",
-   "ts": "2026-12-16T09:15:26Z",
-   "headline": "Resolution Foundation projects UK public spending rising to 45.2% of GDP by 2036-37, driven by health, pensions and defence",
-   "detail": "The Resolution Foundation says state spending has not returned to pre-pandemic levels. On its long-term assumptions, it projects public spending rising from 44.7% of GDP in 2031-32 to 45.2% by 2036-37, with health, pensions and defence driving the increase.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "e9ca55ac669f01db"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4rmvmydau2l",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4rmvmydau2l"
-    }
-   ],
-   "model": "opus",
-   "run_id": "fcd1c2bd7474",
-   "created_at": "2026-12-16T09:15:50Z"
   }
  ]
 }
