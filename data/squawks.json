@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T06:11:05Z",
+ "generated_at": "2026-12-24T06:16:02Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "438d30682040",
+   "ts": "2026-12-24T06:15:08Z",
+   "headline": "Saudi-led coalition says it shot down Houthi ballistic missile aimed at kingdom's oil-rich east, Reuters reports",
+   "detail": "The coalition announced the interception on Thursday, while the Iran-aligned Houthis claimed several attacks on Saudi Arabia. Reuters reports no sign of the cross-border hostilities easing.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "842cd840417efcd6"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5fgklwftc2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5fgklwftc2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "84a8436b94fc",
+   "created_at": "2026-12-24T06:16:02Z"
+  },
   {
    "id": "a35d369f176c",
    "ts": "2026-12-24T06:10:07Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "a6cae316e467",
    "created_at": "2026-12-16T07:15:52Z"
-  },
-  {
-   "id": "eb0c21fa6ca4",
-   "ts": "2026-12-16T07:02:10Z",
-   "headline": "PM Burnham warns an AI-assisted cyber attack in coming weeks could stop people withdrawing money from banks",
-   "detail": "The FT reports that UK prime minister Andy Burnham warned of a possible AI-assisted cyber attack on Britain that could block cash withdrawals from a bank. He said the government is doing all it can to stop that happening.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "92655b5e54143b11"
-   ],
-   "sources": [
-    {
-     "author": "tonytassell.bsky.social",
-     "uri": "at://did:plc:36jf3cibx5co5hmiknqtw7dd/app.bsky.feed.post/3n4rfhddrb22t",
-     "url": "https://bsky.app/profile/tonytassell.bsky.social/post/3n4rfhddrb22t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "05aaeb543def",
-   "created_at": "2026-12-16T07:05:57Z"
   }
  ]
 }
