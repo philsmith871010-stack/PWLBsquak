@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T06:45:58Z",
+ "generated_at": "2026-12-24T07:31:08Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "c9ed09de7cd8",
+   "ts": "2026-12-24T07:30:18Z",
+   "headline": "BoJ's Ueda says global AI demand is pushing up Japanese inflation and will help determine pace of rate rises, Reuters reports",
+   "detail": "Bank of Japan Governor Kazuo Ueda said on Thursday that strong worldwide demand for artificial intelligence is adding to domestic inflation. He said the effects of AI will be among the main factors deciding the timing and pace of rate increases, Reuters reports.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "6cabcf98ee7584fb"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5fkqyt7rk2a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5fkqyt7rk2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "53910901bbb0",
+   "created_at": "2026-12-24T07:31:08Z"
+  },
   {
    "id": "78114151b9a1",
    "ts": "2026-12-24T06:45:08Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "f474c667a0ad",
    "created_at": "2026-12-16T07:35:40Z"
-  },
-  {
-   "id": "78dc827f91ae",
-   "ts": "2026-12-16T07:20:36Z",
-   "headline": "UK core and services inflation come in slightly below expectations in November",
-   "detail": "Alongside headline CPI holding at 3.6% in November, when a rise had been widely expected, core and services inflation were both a little weaker than forecast, according to commentary on the ONS release. The post gave no figures for core or services inflation.",
-   "category": "data",
-   "importance": 2,
-   "source_event_ids": [
-    "8cae62ec4053562f"
-   ],
-   "sources": [
-    {
-     "author": "bruceandy.bsky.social",
-     "uri": "at://did:plc:zpgmsa7eo63jbc57nd5gbr2c/app.bsky.feed.post/3n4rgic6fp22z",
-     "url": "https://bsky.app/profile/bruceandy.bsky.social/post/3n4rgic6fp22z"
-    }
-   ],
-   "model": "opus",
-   "run_id": "bfc6446aa24a",
-   "created_at": "2026-12-16T07:20:49Z"
   }
  ]
 }
