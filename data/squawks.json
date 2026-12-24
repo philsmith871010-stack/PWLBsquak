@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T16:40:59Z",
+ "generated_at": "2026-12-24T18:06:15Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "07f548c90f12",
+   "ts": "2026-12-24T18:05:08Z",
+   "headline": "Trump says he will soon sign US chip export controls on China into law, NBC News reports",
+   "detail": "US President Donald Trump told NBC News on Thursday that he would approve legislation overhauling US export controls and restricting Chinese access to sensitive American chip technology, Reuters reports. The overhaul was prompted by a scandal at AI chipmaker Nvidia.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "779d7e0232c4e205"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5goa5t5na24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5goa5t5na24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "7f8bd5c63c1d",
+   "created_at": "2026-12-24T18:06:15Z"
+  },
   {
    "id": "2ef725cb276b",
    "ts": "2026-12-24T16:40:12Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "fcd1c2bd7474",
    "created_at": "2026-12-16T09:15:50Z"
-  },
-  {
-   "id": "05a250bc40dd",
-   "ts": "2026-12-16T09:05:07Z",
-   "headline": "Australian and Norwegian bonds rally as investors position for 2027 rate cuts, FT reports",
-   "detail": "The Financial Times reports that investors are buying government bonds in economies seen as strained by this year's rate rises, with Australian and Norwegian debt rallying. The report says traders are betting on rate cuts in 2027.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "5a67efae9b292c1a"
-   ],
-   "sources": [
-    {
-     "author": "iankmsmith.ft.com",
-     "uri": "at://did:plc:xbzge44ocelaiqhwia6sns3l/app.bsky.feed.post/3n4rmd5yft22m",
-     "url": "https://bsky.app/profile/iankmsmith.ft.com/post/3n4rmd5yft22m"
-    }
-   ],
-   "model": "opus",
-   "run_id": "82a28480f42f",
-   "created_at": "2026-12-16T09:06:01Z"
   }
  ]
 }
