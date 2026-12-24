@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T06:16:02Z",
+ "generated_at": "2026-12-24T06:45:58Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "78114151b9a1",
+   "ts": "2026-12-24T06:45:08Z",
+   "headline": "China's currency jumps and stocks gain on Christmas Eve after US-China trade truce extension, Reuters reports",
+   "detail": "Reuters reports that equities rose and the Chinese currency strengthened sharply on 24 December following the extension of the trade truce between Washington and Beijing. The dollar remained on course for its largest yearly gain in four years, supported by persistent US inflation and bets on rate rises.",
+   "category": "geopolitics",
+   "importance": 2,
+   "source_event_ids": [
+    "06f0deb40b0b55a3"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5fiaaaufv2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5fiaaaufv2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0fea46d5a9ae",
+   "created_at": "2026-12-24T06:45:58Z"
+  },
   {
    "id": "438d30682040",
    "ts": "2026-12-24T06:15:08Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "bfc6446aa24a",
    "created_at": "2026-12-16T07:20:49Z"
-  },
-  {
-   "id": "22f64451b040",
-   "ts": "2026-12-16T07:14:19Z",
-   "headline": "UK CPI inflation unexpectedly stays at 3.6% in November",
-   "detail": "The FT reports that UK consumer price inflation unexpectedly held at 3.6% in November. The figure comes before the Bank of England's interest rate decision this week.",
-   "category": "data",
-   "importance": 3,
-   "source_event_ids": [
-    "cd16c11429c1b47d"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4rg526goc23",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4rg526goc23"
-    }
-   ],
-   "model": "opus",
-   "run_id": "a6cae316e467",
-   "created_at": "2026-12-16T07:15:52Z"
   }
  ]
 }
