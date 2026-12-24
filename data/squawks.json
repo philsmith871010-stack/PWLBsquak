@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T11:55:50Z",
+ "generated_at": "2026-12-24T16:40:59Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "2ef725cb276b",
+   "ts": "2026-12-24T16:40:12Z",
+   "headline": "US dollar falls broadly in thin pre-Christmas trade; Canadian dollar hits two-week high as budget deficit improves",
+   "detail": "Reuters reports the Canadian dollar reached a two-week high against the US dollar on Thursday as the US currency declined broadly in thin trading before the Christmas Day holiday. Data also showed an improvement in Canada's budget deficit.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "efebd90718fad409"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5gjibobur2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5gjibobur2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4bb165df3121",
+   "created_at": "2026-12-24T16:40:59Z"
+  },
   {
    "id": "1644cf56f9af",
    "ts": "2026-12-24T11:51:40Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "82a28480f42f",
    "created_at": "2026-12-16T09:06:01Z"
-  },
-  {
-   "id": "e8464e7497cc",
-   "ts": "2026-12-16T08:15:12Z",
-   "headline": "Japan's crude oil import price in yen reaches a record high in November",
-   "detail": "Data from Japan's Ministry of Finance show the yen-denominated price of crude imports at a record in November. The ministry linked the rise to supply disruptions from the Middle East war and a weaker yen.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "240fe69d602d7fbb"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4rjjwccio2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4rjjwccio2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "be4a2982f3dc",
-   "created_at": "2026-12-16T08:15:59Z"
   }
  ]
 }
