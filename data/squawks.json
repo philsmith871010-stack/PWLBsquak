@@ -1,8 +1,71 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T22:16:00Z",
+ "generated_at": "2026-12-24T06:01:20Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "dd6976e553c1",
+   "ts": "2026-12-24T03:40:13Z",
+   "headline": "Japan's service-sector inflation gauge stays elevated in November as freight and labour costs rise, Reuters reports",
+   "detail": "Data published on Thursday show a key measure of Japanese services inflation remained elevated in November, with firms still facing higher freight and labour costs. Reuters reports that the figures keep pressure on the Bank of Japan to continue raising interest rates.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "dcf59ddac1d21526"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5f5vkvlra2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5f5vkvlra2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4c86e7ec5582",
+   "created_at": "2026-12-24T06:01:20Z"
+  },
+  {
+   "id": "6a4df982441f",
+   "ts": "2026-12-24T01:50:10Z",
+   "headline": "Libya restarts Al-Hamada-Az Zawiya oil pipeline after October shutdown by armed group, state oil firm says",
+   "detail": "National Oil Corporation chairman Massoud Suleman said on Wednesday that the pipeline had reopened and operations had resumed. Crude flows had been halted since an armed group closed a valve on the line in October.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "8ff39ec61661a162"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5exqscr2u2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5exqscr2u2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4c86e7ec5582",
+   "created_at": "2026-12-24T06:01:20Z"
+  },
+  {
+   "id": "84eac8036c1b",
+   "ts": "2026-12-23T23:35:05Z",
+   "headline": "US motorists face highest December fuel prices in more than 25 years, Reuters analysis shows",
+   "detail": "Reuters attributes the prices to continued fuel market disruption from the Iran war and attacks on Russian refineries. The analysis was published on Wednesday.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "7f31d7a507a4292c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5eq7aklef2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5eq7aklef2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4c86e7ec5582",
+   "created_at": "2026-12-24T06:01:20Z"
+  },
   {
    "id": "bdc217c15462",
    "ts": "2026-12-23T22:14:29Z",
@@ -4175,81 +4238,6 @@
    "model": "opus",
    "run_id": "8361a3ab8f81",
    "created_at": "2026-12-16T06:05:51Z"
-  },
-  {
-   "id": "a219e503c8ec",
-   "ts": "2026-12-16T04:53:04Z",
-   "headline": "Trump says Zelenskiy should resign if it helps end the war as G20 summit closes in Florida",
-   "detail": "The FT reports that at the close of the two-day G20 gathering, President Trump again attacked the Ukrainian president. It also reports that US allies were angered when the US rebuffed Ukraine at the summit.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "b2feee716ad55a42",
-    "aed09faee40b8846"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4r6aiuzim23",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4r6aiuzim23"
-    },
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4r2ouzqli2v",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4r2ouzqli2v"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4ddd14b34ee9",
-   "created_at": "2026-12-16T06:01:20Z"
-  },
-  {
-   "id": "318860190130",
-   "ts": "2026-12-16T03:40:19Z",
-   "headline": "Burnham to replace £180 BBC licence fee with £150 annual levy on every household from 2028, reports say",
-   "detail": "The Times reports that Prime Minister Andy Burnham will announce plans to scrap the licence fee from 2028 and replace it with a £150 levy on all households. The FT also reports the plan.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "bc12c2536d3538bd",
-    "1ee628db725b0bce"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4r26ex7mx2s",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4r26ex7mx2s"
-    },
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4qpqtq22k2z",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4qpqtq22k2z"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4ddd14b34ee9",
-   "created_at": "2026-12-16T06:01:20Z"
-  },
-  {
-   "id": "103e5b012c6e",
-   "ts": "2026-12-16T02:10:14Z",
-   "headline": "Oil slides to a four-month low as US stocks close at lowest since April and Treasuries draw safe-haven demand",
-   "detail": "Reuters reports that oil prices fell to a four-month low on Tuesday, with energy stocks among the weakest. The S&P 500 and Dow posted their lowest closes since April, and Treasuries saw safe-haven buying.",
-   "category": "energy",
-   "importance": 2,
-   "source_event_ids": [
-    "814617b2249dec55"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4qv5e5mth2q",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4qv5e5mth2q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4ddd14b34ee9",
-   "created_at": "2026-12-16T06:01:20Z"
   }
  ]
 }
