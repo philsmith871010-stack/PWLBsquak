@@ -1,8 +1,71 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T06:01:20Z",
+ "generated_at": "2026-12-24T06:05:47Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "15b9f14955a6",
+   "ts": "2026-12-24T05:32:44Z",
+   "headline": "US sees $45bn opportunity from EU ban on Russian LNG, FT reports",
+   "detail": "The US ambassador to Belgium, Bill White, tells the FT that the ban leaves a very large supply gap which the US intends to fill.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "264855443bdb61a7"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5fe6sapnz2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5fe6sapnz2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a5a0f7358711",
+   "created_at": "2026-12-24T06:05:47Z"
+  },
+  {
+   "id": "788905ec51a6",
+   "ts": "2026-12-24T04:20:10Z",
+   "headline": "Dollar on course for biggest annual gain in four years as sticky US inflation fuels rate rise bets; bonds hold losses",
+   "detail": "Reuters reports that bonds remained under pressure on Christmas Eve as markets bet on US interest rate rises in response to persistent inflation. Stocks edged higher, supported by the extension of the US-China trade truce.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "cc594e3c0b73b123"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5fa4yvl522l",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5fa4yvl522l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a5a0f7358711",
+   "created_at": "2026-12-24T06:05:47Z"
+  },
+  {
+   "id": "b0315d6b59cd",
+   "ts": "2026-12-24T04:10:08Z",
+   "headline": "Oil extends its decline on Thursday after Trump rules out immediate military action against Iran",
+   "detail": "Reuters reports that crude prices fell further on Thursday as the US president's comments eased concerns about more disruption to Middle East oil supplies.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "789fdb6a57131179"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5f7l2xo7u2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5f7l2xo7u2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a5a0f7358711",
+   "created_at": "2026-12-24T06:05:47Z"
+  },
   {
    "id": "dd6976e553c1",
    "ts": "2026-12-24T03:40:13Z",
@@ -4175,69 +4238,6 @@
    "model": "opus",
    "run_id": "4268ae1b4413",
    "created_at": "2026-12-16T06:35:54Z"
-  },
-  {
-   "id": "a926314f0b64",
-   "ts": "2026-12-16T06:30:22Z",
-   "headline": "Oil turns higher from four-month lows after unexpected fall in US stockpiles and continuing Middle East supply disruption",
-   "detail": "Reuters reports that oil prices rose on Wednesday after data showed an unexpected drop in US crude inventories while Middle East supply disruptions continued. Worries about weaker demand limited the gains.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "3f1482c38e01dfe6"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4rdohat6y2f",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4rdohat6y2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "60d4c8fc08df",
-   "created_at": "2026-12-16T06:31:04Z"
-  },
-  {
-   "id": "1a055b778f99",
-   "ts": "2026-12-16T06:05:09Z",
-   "headline": "Asian stocks fall to an eight-month low on AI and US rate-hike worries as investors move into bonds and the dollar",
-   "detail": "Reuters reports that Asian shares slid to a more than eight-month low on Wednesday, with concern over the AI trade and the prospect of rate rises in 2027 sending investors towards bonds and the dollar.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "4ef7b7be6a8f4007"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4rcbeuwx62o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4rcbeuwx62o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8361a3ab8f81",
-   "created_at": "2026-12-16T06:05:51Z"
-  },
-  {
-   "id": "207258905704",
-   "ts": "2026-12-16T05:20:11Z",
-   "headline": "Japan's manufacturing PMI shows activity growing at its fastest pace in four months in December",
-   "detail": "A business survey published on Wednesday showed Japanese factory output and new orders strengthening in December, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "a476a57583c3db3a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4r7qxl2tz2p",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4r7qxl2tz2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8361a3ab8f81",
-   "created_at": "2026-12-16T06:05:51Z"
   }
  ]
 }
