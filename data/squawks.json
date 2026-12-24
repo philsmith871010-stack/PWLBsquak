@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T10:50:57Z",
+ "generated_at": "2026-12-24T11:36:05Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "6139f9638079",
+   "ts": "2026-12-24T11:35:06Z",
+   "headline": "ECB's Stournaras says a pause in rate rises is very likely at the next meeting, Reuters reports",
+   "detail": "ECB policymaker Yannis Stournaras told Reuters on Thursday that the central bank will very probably hold off raising rates at its next meeting. He said he sees no need for a stronger response to the continuing rise in inflation.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "1dde552897a30dd2"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5fygpxrpq2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5fygpxrpq2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "806e677151f6",
+   "created_at": "2026-12-24T11:36:05Z"
+  },
   {
    "id": "05718b758ce1",
    "ts": "2026-12-24T10:50:11Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "e25638fb38ff",
    "created_at": "2026-12-16T08:10:49Z"
-  },
-  {
-   "id": "690da6cd4673",
-   "ts": "2026-12-16T07:45:10Z",
-   "headline": "Goldman Sachs brings forward its call for the final Fed rate rise of the cycle to January after Williams' remarks",
-   "detail": "Reuters reports Goldman Sachs moved its expected timing for the last Federal Reserve rate rise of the current cycle to January. The bank cited New York Fed President John Williams suggesting the Fed was less likely to keep tightening at a gradual pace.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "84b0e4bdd63821ee"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4rhu7smqw2g",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4rhu7smqw2g"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e7e3b4e51c19",
-   "created_at": "2026-12-16T07:45:52Z"
   }
  ]
 }
