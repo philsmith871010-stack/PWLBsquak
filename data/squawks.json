@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T11:36:05Z",
+ "generated_at": "2026-12-24T11:55:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "1644cf56f9af",
+   "ts": "2026-12-24T11:51:40Z",
+   "headline": "Russia-Ukraine Christmas truce takes effect with fighting reduced, but each side alleges breaches, FT reports",
+   "detail": "The Financial Times reports that the holiday ceasefire brokered by US President Donald Trump has started and that hostilities have slowed. Both Russia and Ukraine report violations.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "d18117fcd61ce9fe"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5fzeedjtf2d",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5fzeedjtf2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0dde90584cc9",
+   "created_at": "2026-12-24T11:55:50Z"
+  },
   {
    "id": "6139f9638079",
    "ts": "2026-12-24T11:35:06Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "be4a2982f3dc",
    "created_at": "2026-12-16T08:15:59Z"
-  },
-  {
-   "id": "943501912c26",
-   "ts": "2026-12-16T08:07:21Z",
-   "headline": "Resolution Foundation expects UK inflation to pick up in the New Year after CPI holds at 3.6% in November",
-   "detail": "The Resolution Foundation said inflation was unchanged at 3.6% in the run-up to Christmas and that it expects it to accelerate in the New Year.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "06d8ab0541c2ed4a"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4rj3vclfg27",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4rj3vclfg27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e25638fb38ff",
-   "created_at": "2026-12-16T08:10:49Z"
   }
  ]
 }
