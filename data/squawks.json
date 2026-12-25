@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T11:11:00Z",
+ "generated_at": "2026-12-25T11:31:13Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ca46f658755e",
+   "ts": "2026-12-25T11:30:17Z",
+   "headline": "China's central bank monetary policy committee pledges ample liquidity and stable financial markets, Reuters reports",
+   "detail": "The People's Bank of China's monetary policy committee said in an official statement on Friday that it would keep liquidity ample and safeguard financial market stability, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "dd968e70a9e1e2dd"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5iimzjupq2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5iimzjupq2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1f7e43087631",
+   "created_at": "2026-12-25T11:31:13Z"
+  },
   {
    "id": "abe2cba7b2c8",
    "ts": "2026-12-25T11:10:07Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "748ddc9abca5",
    "created_at": "2026-12-16T11:40:48Z"
-  },
-  {
-   "id": "81e0fcd4145c",
-   "ts": "2026-12-16T11:30:15Z",
-   "headline": "City AM's Shadow MPC votes 6-2-1 for holding Bank Rate this week, with two backing a rise and one a cut",
-   "detail": "City AM's panel of economists split three ways ahead of the BoE decision: six voted for no change, two for a rise and one for a cut. City AM reports that the call for a hold differs from market expectations.",
-   "category": "boe",
-   "importance": 1,
-   "source_event_ids": [
-    "8754548aceaa5c0d"
-   ],
-   "sources": [
-    {
-     "author": "julianhjessop.bsky.social",
-     "uri": "at://did:plc:wwxpsnwpv52qup3qdzrgacop/app.bsky.feed.post/3n4rugoyh4c2d",
-     "url": "https://bsky.app/profile/julianhjessop.bsky.social/post/3n4rugoyh4c2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ee460b4d751f",
-   "created_at": "2026-12-16T11:31:04Z"
   }
  ]
 }
