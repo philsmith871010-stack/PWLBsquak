@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T06:01:25Z",
+ "generated_at": "2026-12-25T11:11:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "abe2cba7b2c8",
+   "ts": "2026-12-25T11:10:07Z",
+   "headline": "Finnish President Stubb says object downed over Finland is thought to be a Russian cruise missile, Reuters reports",
+   "detail": "President Alexander Stubb said on Friday that the unmanned object brought down in Finland's airspace on Wednesday is believed to be an air-launched Russian cruise missile, according to Reuters.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "b76671c7294eb689"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5ihixuaj72p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5ihixuaj72p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "cd49610102e1",
+   "created_at": "2026-12-25T11:11:00Z"
+  },
   {
    "id": "7cd5901331e8",
    "ts": "2026-12-25T05:57:02Z",
@@ -4212,27 +4233,6 @@
      "author": "julianhjessop.bsky.social",
      "uri": "at://did:plc:wwxpsnwpv52qup3qdzrgacop/app.bsky.feed.post/3n4rugoyh4c2d",
      "url": "https://bsky.app/profile/julianhjessop.bsky.social/post/3n4rugoyh4c2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ee460b4d751f",
-   "created_at": "2026-12-16T11:31:04Z"
-  },
-  {
-   "id": "05078f858342",
-   "ts": "2026-12-16T11:28:21Z",
-   "headline": "PM Burnham says the government's 10-year plan, due out on Thursday, will include spending cuts",
-   "detail": "The FT reports the prime minister as saying the 10-year blueprint will set out spending cuts. He said the plan would not be 'fluffy'.",
-   "category": "fiscal",
-   "importance": 2,
-   "source_event_ids": [
-    "ec709ea8d1541fef"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4rudck24r2c",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4rudck24r2c"
     }
    ],
    "model": "opus",
