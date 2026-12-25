@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T11:31:13Z",
+ "generated_at": "2026-12-25T13:45:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "2204ccf8b84e",
+   "ts": "2026-12-25T13:45:09Z",
+   "headline": "Russia's government says newly installed refinery units will help improve domestic fuel supply, Reuters reports",
+   "detail": "The Russian government said new production units have been installed at some of the country's oil refineries and will help fuel supply, Reuters reports. The statement followed a meeting on Friday chaired by Deputy Prime Minister Alexander Novak.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "d18095285d4c508e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5iq66upth2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5iq66upth2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "490499b4f618",
+   "created_at": "2026-12-25T13:45:54Z"
+  },
   {
    "id": "ca46f658755e",
    "ts": "2026-12-25T11:30:17Z",
@@ -4217,27 +4238,6 @@
    "model": "opus",
    "run_id": "cd177e0f88e5",
    "created_at": "2026-12-16T12:35:43Z"
-  },
-  {
-   "id": "1c74ca24bcec",
-   "ts": "2026-12-16T11:40:16Z",
-   "headline": "German private sector growth slows in December as activity and new business lose momentum, flash PMI shows",
-   "detail": "A preliminary business survey published on Wednesday showed growth in Germany's private sector eased in December, Reuters reports. The report gave no index figures.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "d78dc1ce9db34213"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ruylukvd24",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4ruylukvd24"
-    }
-   ],
-   "model": "opus",
-   "run_id": "748ddc9abca5",
-   "created_at": "2026-12-16T11:40:48Z"
   }
  ]
 }
