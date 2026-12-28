@@ -1,8 +1,35 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T18:36:02Z",
+ "generated_at": "2026-12-28T19:01:25Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "63944a3c408b",
+   "ts": "2026-12-28T18:56:02Z",
+   "headline": "Trump gives Cuba a brief period to enter talks and threatens more military action if it refuses, FT reports",
+   "detail": "The US president did not specify his demands of Havana following the US strikes, the FT reports. Separately, Cuba's foreign minister rejected claims that the country had obtained or built offensive weapons to strike US territory.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "73370791b39ea38d",
+    "7f386c13bccbd89b"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5qswvm4ah2z",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5qswvm4ah2z"
+    },
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5qt4lv6qz2c",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5qt4lv6qz2c"
+    }
+   ],
+   "model": "opus",
+   "run_id": "390db8fb13b8",
+   "created_at": "2026-12-28T19:01:25Z"
+  },
   {
    "id": "1eeae7a3219f",
    "ts": "2026-12-28T18:35:05Z",
@@ -4235,27 +4262,6 @@
    "model": "opus",
    "run_id": "f0e034b799ba",
    "created_at": "2026-12-17T12:15:51Z"
-  },
-  {
-   "id": "e3c398fce42f",
-   "ts": "2026-12-17T12:05:19Z",
-   "headline": "Bank of England holds Bank Rate at 4%",
-   "detail": "The Bank of England left interest rates unchanged at 4%, saying it is waiting for clearer evidence of how much inflationary pressure the UK economy faces, the FT reports. No vote split was reported in the initial report.",
-   "category": "boe",
-   "importance": 3,
-   "source_event_ids": [
-    "6882518b11e52af3"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4uguebjxk2q",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4uguebjxk2q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "7153afe15759",
-   "created_at": "2026-12-17T12:05:45Z"
   }
  ]
 }
