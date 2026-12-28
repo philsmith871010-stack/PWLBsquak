@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T17:55:50Z",
+ "generated_at": "2026-12-28T18:36:02Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "1eeae7a3219f",
+   "ts": "2026-12-28T18:35:05Z",
+   "headline": "Cuba's Diaz-Canel accuses Washington of trying to wipe out his country and vows continued defence, Reuters reports",
+   "detail": "Cuban President Miguel Diaz-Canel made the accusation against the US government on Monday, Reuters reports. He said Cuba's leadership would keep defending the country.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "7bc52656ccd5e1a5"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5qrrg7cn42p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5qrrg7cn42p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "09baed53e467",
+   "created_at": "2026-12-28T18:36:02Z"
+  },
   {
    "id": "bb2531369bbe",
    "ts": "2026-12-28T17:52:00Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "7153afe15759",
    "created_at": "2026-12-17T12:05:45Z"
-  },
-  {
-   "id": "dc755aedc458",
-   "ts": "2026-12-17T12:00:11Z",
-   "headline": "China's commerce ministry hints it could open foreign subsidy investigations into EU companies",
-   "detail": "China's commerce ministry raised the possibility of foreign subsidy probes into EU firms at its regular press briefing on Thursday, Reuters reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "1de8ad995f39b617"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ugl4yd6y2s",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4ugl4yd6y2s"
-    }
-   ],
-   "model": "opus",
-   "run_id": "785aa6da7557",
-   "created_at": "2026-12-17T12:01:15Z"
   }
  ]
 }
