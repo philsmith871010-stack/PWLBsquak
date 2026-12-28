@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T17:15:58Z",
+ "generated_at": "2026-12-28T17:55:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "bb2531369bbe",
+   "ts": "2026-12-28T17:52:00Z",
+   "headline": "Putin acknowledges a Russian missile entered Finnish airspace on 23 December, FT reports",
+   "detail": "The Russian president confirmed that a missile said to have been aimed at Ukraine crossed deep into the territory of Finland, a Nato member, on 23 December, according to the FT.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "28891717132ad9a5"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5qpefhevf2v",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5qpefhevf2v"
+    }
+   ],
+   "model": "opus",
+   "run_id": "50636d225619",
+   "created_at": "2026-12-28T17:55:50Z"
+  },
   {
    "id": "7bf9cc33b68c",
    "ts": "2026-12-28T17:14:51Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "785aa6da7557",
    "created_at": "2026-12-17T12:01:15Z"
-  },
-  {
-   "id": "05305a01d822",
-   "ts": "2026-12-17T10:51:14Z",
-   "headline": "Failing English water companies are to be moved into mutual ownership, Guardian reports, on BoE decision day",
-   "detail": "The Guardian's business live coverage reports that failing water companies in England will be taken under mutual ownership. The report comes on the day of the Bank of England's rate decision.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "352dd528e7d1a122"
-   ],
-   "sources": [
-    {
-     "author": "rjpartington.bsky.social",
-     "uri": "at://did:plc:7gxgy7wfvg4tdsspy32rcvvw/app.bsky.feed.post/3n4ucptzq3k2p",
-     "url": "https://bsky.app/profile/rjpartington.bsky.social/post/3n4ucptzq3k2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "9f0e1b03578a",
-   "created_at": "2026-12-17T10:55:41Z"
   }
  ]
 }
