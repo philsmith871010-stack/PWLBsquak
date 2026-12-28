@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T09:05:49Z",
+ "generated_at": "2026-12-28T10:25:56Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "b68ead5e3b4a",
+   "ts": "2026-12-28T10:25:06Z",
+   "headline": "Iran rules out negotiations with US until sanctions and naval blockade are lifted, Reuters reports",
+   "detail": "Iranian Foreign Ministry spokesperson Esmaeil Baghaei set out the conditions on Monday, Reuters reports. Washington had offered direct talks that left out both sanctions and the blockade.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "5ff56b0596110638"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5pwfaerry2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5pwfaerry2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f8a630cb92ad",
+   "created_at": "2026-12-28T10:25:56Z"
+  },
   {
    "id": "bc67b9225c7f",
    "ts": "2026-12-28T09:05:06Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "b5bd1f4ea5e7",
    "created_at": "2026-12-16T22:50:50Z"
-  },
-  {
-   "id": "ac81b754a090",
-   "ts": "2026-12-16T22:25:05Z",
-   "headline": "Iran's Revolutionary Guards say four oil tankers are burning in the Strait of Hormuz and declare a new phase in managing the waterway",
-   "detail": "The Revolutionary Guards Navy said in a statement on Wednesday that four oil tankers were on fire in the Strait of Hormuz and announced what it called a new phase of management of the strait, Reuters reports. No market reaction was reported.",
-   "category": "geopolitics",
-   "importance": 2,
-   "source_event_ids": [
-    "ca81c565e758e7bd"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4syzmqrqz2q",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4syzmqrqz2q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d0785731c44b",
-   "created_at": "2026-12-16T22:25:41Z"
   }
  ]
 }
