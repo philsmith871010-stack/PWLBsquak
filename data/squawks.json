@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T13:50:59Z",
+ "generated_at": "2026-12-28T15:25:51Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "625f16ace500",
+   "ts": "2026-12-28T15:25:07Z",
+   "headline": "US goods trade gap widens to a record in November as AI spending lifts imports, Reuters reports",
+   "detail": "US government data released on Monday put the November goods trade deficit at an all-time high, Reuters reports. Imports of high-tech materials and equipment for artificial intelligence investment drove the increase.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "408a33b8f6de06cb"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5qh5pof5r2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5qh5pof5r2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d94edc54fd16",
+   "created_at": "2026-12-28T15:25:51Z"
+  },
   {
    "id": "dccb03adf46b",
    "ts": "2026-12-28T13:49:43Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "0b759ba140ee",
    "created_at": "2026-12-17T09:25:47Z"
-  },
-  {
-   "id": "c406147db0b6",
-   "ts": "2026-12-17T08:10:04Z",
-   "headline": "Japan weighs issuing about 40tn yen of new debt in fiscal year starting April, Reuters reports",
-   "detail": "Two people familiar with the government's thinking told Reuters on Thursday that Japan is considering about 40 trillion yen ($246.70 billion) of new debt issuance for the fiscal year beginning in April. The sources described the figure as broadly in line with market projections.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "928a6c0b5f220fbd"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tzpnrptl2g",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4tzpnrptl2g"
-    }
-   ],
-   "model": "opus",
-   "run_id": "97bb7e2269ff",
-   "created_at": "2026-12-17T08:11:01Z"
   }
  ]
 }
