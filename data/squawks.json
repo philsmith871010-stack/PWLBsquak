@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T08:45:59Z",
+ "generated_at": "2026-12-28T09:05:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "bc67b9225c7f",
+   "ts": "2026-12-28T09:05:06Z",
+   "headline": "Russia's crude sales outside China and India stay limited in 2026, LSEG data shows, Reuters reports",
+   "detail": "Traders cited strong Chinese and Indian demand, along with legal and financing obstacles, as holding back Russian crude shipments to other buyers in 2026, according to Reuters. LSEG data also showed limited volumes to those markets.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "41b89d6478d5399b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5prw6hh6m2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5prw6hh6m2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8341b48ec07c",
+   "created_at": "2026-12-28T09:05:49Z"
+  },
   {
    "id": "d61a949fb6e6",
    "ts": "2026-12-28T08:41:02Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "d0785731c44b",
    "created_at": "2026-12-16T22:25:41Z"
-  },
-  {
-   "id": "ae622c82e47c",
-   "ts": "2026-12-16T19:00:00Z",
-   "headline": "Burnham's 10-year plan, due Thursday, will be built around investing now to save later under tight fiscal rules, City AM reports",
-   "detail": "City AM reports that the Prime Minister's 10-year plan will focus on spending that saves money later, with AI adoption and local government reform as its foundations, as he seeks to refocus government budgets within tight fiscal rules. The plan is due to be published on Thursday.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "b806ef453d1eec97"
-   ],
-   "sources": [
-    {
-     "author": "cityam.com.web.brid.gy",
-     "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n4swstlzumd2",
-     "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n4swstlzumd2"
-    }
-   ],
-   "model": "opus",
-   "run_id": "3711d708b570",
-   "created_at": "2026-12-16T21:50:52Z"
   }
  ]
 }
