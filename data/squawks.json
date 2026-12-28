@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T17:01:30Z",
+ "generated_at": "2026-12-28T17:05:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d38f18b430d6",
+   "ts": "2026-12-28T17:05:06Z",
+   "headline": "Cuba requests emergency sessions of UN Security Council and General Assembly over US strikes, Reuters reports",
+   "detail": "Cuba's UN ambassador, Ernesto Soberon Guzman, made the request on Monday after the US struck the country early that morning, according to Reuters.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "8fe3e3d215233938"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5qmqiw5zd2l",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5qmqiw5zd2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "798e766ed11d",
+   "created_at": "2026-12-28T17:05:52Z"
+  },
   {
    "id": "f25707bda89a",
    "ts": "2026-12-28T17:01:10Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "0ed2f5a493ff",
    "created_at": "2026-12-17T10:31:07Z"
-  },
-  {
-   "id": "1455921d14ef",
-   "ts": "2026-12-17T09:50:07Z",
-   "headline": "UK government to cap long-distance anytime train fares at 60p a mile under PM Burnham's 10-year plan",
-   "detail": "On Thursday the government announced a price cap of 60 pence a mile on long-distance anytime rail tickets. The cap is part of Prime Minister Andy Burnham's 10-year plan, Reuters reports.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "20dfae1083f1c380"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4u7ckt2v42p",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4u7ckt2v42p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "05ce09758149",
-   "created_at": "2026-12-17T09:50:54Z"
   }
  ]
 }
