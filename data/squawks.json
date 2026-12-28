@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T11:31:20Z",
+ "generated_at": "2026-12-28T11:36:06Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "03cee27c4848",
+   "ts": "2026-12-28T11:32:01Z",
+   "headline": "London house prices expected to drop further in 2027, FT poll finds",
+   "detail": "An FT poll published on 28 December points to further falls in London house prices in 2027, with high mortgage rates cited as a possible drag on demand. The FT says other UK regions have outperformed the capital for years.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "4188557adc12d3f1"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5q24wjqgz2n",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5q24wjqgz2n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6ffb1bd7356b",
+   "created_at": "2026-12-28T11:36:06Z"
+  },
   {
    "id": "00f9c3895f58",
    "ts": "2026-12-28T11:30:20Z",
@@ -4236,27 +4257,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tg5xobrc2p",
      "url": "https://bsky.app/profile/reuters.com/post/3n4tg5xobrc2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b537e58eb108",
-   "created_at": "2026-12-17T06:01:16Z"
-  },
-  {
-   "id": "80d9f847289f",
-   "ts": "2026-12-17T01:00:35Z",
-   "headline": "Trump gives no sign of progress on extending the US-China trade truce before it expires on 10 January",
-   "detail": "In an interview with Reuters on Wednesday, the US President said he would be open to safeguards on AI models if President Xi agreed to do the same. He did not say whether the two sides were any closer to extending the truce.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "97c65556e4040556"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tbpo7lja2l",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4tbpo7lja2l"
     }
    ],
    "model": "opus",
