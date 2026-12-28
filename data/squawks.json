@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T13:25:52Z",
+ "generated_at": "2026-12-28T13:50:59Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "dccb03adf46b",
+   "ts": "2026-12-28T13:49:43Z",
+   "headline": "Trump signals no further strikes on Cuba and rules out ground troops, Reuters reports",
+   "detail": "Reuters reports that the US president has indicated Monday morning's strikes on Havana will not be followed by more, and that ground forces will not be used. The strikes hit military facilities and destroyed offensive drones in the Cuban capital, according to the report.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "cc46a5a411cf4d91"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5qbt52rdc2e",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5qbt52rdc2e"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5d1dcfa09302",
+   "created_at": "2026-12-28T13:50:59Z"
+  },
   {
    "id": "a3d9cd25fe50",
    "ts": "2026-12-28T13:25:08Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "97bb7e2269ff",
    "created_at": "2026-12-17T08:11:01Z"
-  },
-  {
-   "id": "34b48a6fc3df",
-   "ts": "2026-12-17T08:05:04Z",
-   "headline": "Yen nears levels that prompted joint Japan-US intervention in July, with a BoJ rate rise expected on Friday",
-   "detail": "Reuters reports that Japan is under renewed pressure to support the yen as it approaches the levels that led to coordinated intervention with the US in July. The report adds that the rate rise the Bank of Japan is expected to make on Friday may do little to ease the pressure.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "e3d7414f67b18619"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tzgpkckt24",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4tzgpkckt24"
-    }
-   ],
-   "model": "opus",
-   "run_id": "61323685a4fc",
-   "created_at": "2026-12-17T08:05:58Z"
   }
  ]
 }
