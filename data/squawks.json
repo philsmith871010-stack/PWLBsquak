@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T10:35:48Z",
+ "generated_at": "2026-12-28T10:41:15Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "1d04fb5fcab7",
+   "ts": "2026-12-28T10:40:09Z",
+   "headline": "South Africa denounces US strikes on Cuba and urges UN to step in, Reuters reports",
+   "detail": "South Africa's foreign ministry said on Monday that the US military action against Cuba breached international law and called for the United Nations to intervene urgently, according to Reuters.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "8f25c4232a094c39"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5pxa66j6q2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5pxa66j6q2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "db0778cc6eb7",
+   "created_at": "2026-12-28T10:41:15Z"
+  },
   {
    "id": "01f0de5480da",
    "ts": "2026-12-28T10:35:06Z",
@@ -4236,27 +4257,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tb53oukh2p",
      "url": "https://bsky.app/profile/reuters.com/post/3n4tb53oukh2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b537e58eb108",
-   "created_at": "2026-12-17T06:01:16Z"
-  },
-  {
-   "id": "c1dbc441b7f2",
-   "ts": "2026-12-16T23:12:26Z",
-   "headline": "Welfare reform to be central to PM Burnham's 10-year plan for Britain, FT reports",
-   "detail": "The Financial Times reports that the plan is also expected to include greater public control over privatised utilities, re-industrialisation and social housing.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "4e5f7c54c9d17a0b"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4t3obom3o23",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4t3obom3o23"
     }
    ],
    "model": "opus",
