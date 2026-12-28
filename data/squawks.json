@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T15:51:03Z",
+ "generated_at": "2026-12-28T17:01:30Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "f25707bda89a",
+   "ts": "2026-12-28T17:01:10Z",
+   "headline": "EU leaders Costa, von der Leyen and Kallas appeal for de-escalation after US strikes on Cuba, Reuters reports",
+   "detail": "The European Council and Commission presidents and the EU foreign policy chief said on Monday that international law should be respected, following US attacks on Cuban military targets, according to Reuters.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "0bc2bffe95d70575"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5qmjh72id2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5qmjh72id2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "323609f468fd",
+   "created_at": "2026-12-28T17:01:30Z"
+  },
   {
    "id": "ae71e2d4db04",
    "ts": "2026-12-28T15:50:13Z",
@@ -4235,27 +4256,6 @@
    "model": "opus",
    "run_id": "05ce09758149",
    "created_at": "2026-12-17T09:50:54Z"
-  },
-  {
-   "id": "2740c18a3083",
-   "ts": "2026-12-17T09:30:47Z",
-   "headline": "UK food prices rose at a 4.8% annualised rate in November, up from a 1% average earlier in the year, Resolution Foundation says",
-   "detail": "The Resolution Foundation says Wednesday's data show seasonally adjusted food prices rising at an annualised 4.8% in November. This compares with an average of 1% over the first ten months of the year.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "1900eef778e6fb7e"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4u67ynjmw26",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4u67ynjmw26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "90dfe60d0927",
-   "created_at": "2026-12-17T09:31:05Z"
   }
  ]
 }
