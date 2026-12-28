@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T15:25:51Z",
+ "generated_at": "2026-12-28T15:36:06Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4eb68c04f01d",
+   "ts": "2026-12-28T15:35:09Z",
+   "headline": "US takes Chinese memory chipmaker CXMT off Pentagon list of Chinese military companies, Reuters reports",
+   "detail": "A Federal Register notice posted on Monday shows the US government has decided to delist ChangXin Memory Technologies from the Pentagon's register of Chinese military companies, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "fe8111d20b91404d"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5qhpngev22p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5qhpngev22p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a1009774a002",
+   "created_at": "2026-12-28T15:36:06Z"
+  },
   {
    "id": "625f16ace500",
    "ts": "2026-12-28T15:25:07Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "90dfe60d0927",
    "created_at": "2026-12-17T09:31:05Z"
-  },
-  {
-   "id": "924a0f524516",
-   "ts": "2026-12-17T09:25:05Z",
-   "headline": "IEA expects global coal demand to hit a record 8.9bn tonnes this year as the Middle East conflict limits oil and gas flows",
-   "detail": "In its annual coal outlook, the International Energy Agency puts global coal demand for this year at 8.9 billion tonnes, 0.3% above 2025. It says the Middle East conflict cut oil and gas flows and pushed prices higher, which led many countries to burn more coal for power.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "8cc59e33dc66b172"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4u5vsir5v2g",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4u5vsir5v2g"
-    }
-   ],
-   "model": "opus",
-   "run_id": "0b759ba140ee",
-   "created_at": "2026-12-17T09:25:47Z"
   }
  ]
 }
