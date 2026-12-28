@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T06:20:56Z",
+ "generated_at": "2026-12-28T06:31:13Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "659cdaf361cb",
+   "ts": "2026-12-28T06:31:08Z",
+   "headline": "Eurozone import prices for Chinese goods rise about 10% a year for a fourth month in a row, FT reports",
+   "detail": "The FT reports that prices of goods imported into the eurozone from China have increased at an annual pace of around 10% in each of four consecutive months.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "d2cf1d26401b8100"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5pjcvd7wj2v",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5pjcvd7wj2v"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6d04b9d8613a",
+   "created_at": "2026-12-28T06:31:13Z"
+  },
   {
    "id": "24c68109dd10",
    "ts": "2026-12-28T06:18:00Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "aba825245c99",
    "created_at": "2026-12-16T17:46:00Z"
-  },
-  {
-   "id": "535200454319",
-   "ts": "2026-12-16T17:30:34Z",
-   "headline": "Drones hit two oil tankers near Iraq's Basra port, setting one on fire, and target a third further offshore",
-   "detail": "Security and port officials told Reuters on Wednesday that drones struck two tankers near Basra, setting one ablaze, and both crews were evacuated. Sources said a third vessel was targeted further offshore.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "0c99e778a3324c25"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4siky3hts2s",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4siky3hts2s"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5c9daab32fff",
-   "created_at": "2026-12-16T17:31:07Z"
   }
  ]
 }
