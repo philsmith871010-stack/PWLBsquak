@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T11:46:03Z",
+ "generated_at": "2026-12-28T11:51:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d273ce929de4",
+   "ts": "2026-12-28T11:50:07Z",
+   "headline": "China condemns US strikes on Cuba and calls for military operations to end at once, Reuters reports",
+   "detail": "Beijing on Monday denounced the US strikes on targets in Cuba and called on Washington to halt its military action without delay, according to Reuters.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "de87472f70596012"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5q35blptd2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5q35blptd2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d3a0278715f7",
+   "created_at": "2026-12-28T11:51:00Z"
+  },
   {
    "id": "f9cfb5cfd12b",
    "ts": "2026-12-28T11:45:12Z",
@@ -4236,27 +4257,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tqrvphmy2s",
      "url": "https://bsky.app/profile/reuters.com/post/3n4tqrvphmy2s"
-    }
-   ],
-   "model": "opus",
-   "run_id": "5d19bb730887",
-   "created_at": "2026-12-17T06:05:43Z"
-  },
-  {
-   "id": "3a38e0d61b41",
-   "ts": "2026-12-17T05:26:46Z",
-   "headline": "US and UK banks gain a $2.2tn boost from looser capital rules, FT reports",
-   "detail": "The Financial Times reports that US and UK banks have gained a $2.2tn boost from weaker capital rules. It links this to the Trump administration's deregulation drive, which follows years of lobbying against post-financial crisis reforms.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "5d08e063a707041f"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4tqlnynj32c",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4tqlnynj32c"
     }
    ],
    "model": "opus",
