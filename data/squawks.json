@@ -1,8 +1,92 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T06:16:01Z",
+ "generated_at": "2026-12-28T06:20:56Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "24c68109dd10",
+   "ts": "2026-12-28T06:18:00Z",
+   "headline": "UK pension risk transfer market cools as US private capital firms face higher prices, FT reports",
+   "detail": "The FT reports that UK pension risk transfer deals have become less attractive to large US private capital groups this year, with higher prices and squeezed profit margins.",
+   "category": "supply",
+   "importance": 1,
+   "source_event_ids": [
+    "6ba4af37f36e05c8"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5pilgmz7n23",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5pilgmz7n23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "93c7d56d0dd2",
+   "created_at": "2026-12-28T06:20:56Z"
+  },
+  {
+   "id": "98fadf04ce58",
+   "ts": "2026-12-28T06:05:05Z",
+   "headline": "Trump describes Taiwan as part of China in social media post, Reuters reports",
+   "detail": "US President Donald Trump made the reference in a post on Sunday. Reuters reports that it appears to conflict with long-held US policy on Taiwan and Beijing.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "b5df8387e83e8d03"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5phucp4572g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5phucp4572g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "93c7d56d0dd2",
+   "created_at": "2026-12-28T06:20:56Z"
+  },
+  {
+   "id": "ff65b17748c8",
+   "ts": "2026-12-28T05:40:08Z",
+   "headline": "Indian rupee falls to one-month low as dollar strengthens broadly, Reuters reports",
+   "detail": "The rupee weakened on Monday, with Reuters citing a broadly firmer dollar and signs of lower foreign purchases of Indian shares.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "d4776b2a4750ed8e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5pghoclcw2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5pghoclcw2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "93c7d56d0dd2",
+   "created_at": "2026-12-28T06:20:56Z"
+  },
+  {
+   "id": "785c4892faaf",
+   "ts": "2026-12-28T05:37:01Z",
+   "headline": "China's public investment slows as infrastructure spending is reined in, FT reports",
+   "detail": "The FT reports that the slowdown in public investment leaves China's economy reliant on exports for growth.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "f8c66b866e5efa87"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5pgc5asw72v",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5pgc5asw72v"
+    }
+   ],
+   "model": "opus",
+   "run_id": "93c7d56d0dd2",
+   "created_at": "2026-12-28T06:20:56Z"
+  },
   {
    "id": "8195f2934d3d",
    "ts": "2026-12-28T04:20:07Z",
@@ -4178,90 +4262,6 @@
    "model": "opus",
    "run_id": "5c9daab32fff",
    "created_at": "2026-12-16T17:31:07Z"
-  },
-  {
-   "id": "414d36beba81",
-   "ts": "2026-12-16T16:58:26Z",
-   "headline": "Dollar gains another 0.8% against peers as markets question whether this week's expected BoE and ECB hikes could be the last",
-   "detail": "An FT markets journalist reports the dollar up a further 0.8% against peers. He links the move to UK inflation data and weaker UK and European PMIs, which have prompted questions over whether the rate rises expected from the BoE and ECB tomorrow could be the final ones.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "00208638dda99a91"
-   ],
-   "sources": [
-    {
-     "author": "iankmsmith.ft.com",
-     "uri": "at://did:plc:xbzge44ocelaiqhwia6sns3l/app.bsky.feed.post/3n4sgrjyp7k2t",
-     "url": "https://bsky.app/profile/iankmsmith.ft.com/post/3n4sgrjyp7k2t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "1c0210cbb0f5",
-   "created_at": "2026-12-16T17:01:50Z"
-  },
-  {
-   "id": "4dc18a6fa7f8",
-   "ts": "2026-12-16T16:48:26Z",
-   "headline": "Fed vice-chair for supervision Bowman warns the AI boom poses a risk to financial stability",
-   "detail": "Michelle Bowman, the Federal Reserve's vice-chair for supervision, said equities could fall sharply if returns on technology investment disappoint, the FT reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "a8ca14e4bf065303"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4sg7nfzzz2d",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4sg7nfzzz2d"
-    }
-   ],
-   "model": "opus",
-   "run_id": "12b86c573444",
-   "created_at": "2026-12-16T16:50:54Z"
-  },
-  {
-   "id": "2ff851c700e4",
-   "ts": "2026-12-16T16:10:15Z",
-   "headline": "Sterling has lost 5% against the dollar since early last month as the dollar strengthens broadly, Reuters analysis shows",
-   "detail": "A Reuters market analysis says sterling has fallen 5% against the dollar since early last month amid broad dollar strength. It comes ahead of the Bank of England's interest rate decision on Thursday.",
-   "category": "boe",
-   "importance": 1,
-   "source_event_ids": [
-    "47985e2a4f9de87a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4se3emkzr2q",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4se3emkzr2q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "9703dcb06d3d",
-   "created_at": "2026-12-16T16:10:52Z"
-  },
-  {
-   "id": "657911d911ee",
-   "ts": "2026-12-16T15:45:15Z",
-   "headline": "Dutch PM Jetten tells Trump the proposed MATCH Act limiting US exports to China is a very bad bill",
-   "detail": "Dutch broadcaster NOS reports, via Reuters, that Prime Minister Rob Jetten criticised the proposed US restrictions on exports to China in a conversation with President Trump. The restrictions would hurt Dutch chip-equipment maker ASML.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "9a7c91624697b56c"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4sconukut2f",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4sconukut2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "540c53b6a935",
-   "created_at": "2026-12-16T15:46:02Z"
   }
  ]
 }
