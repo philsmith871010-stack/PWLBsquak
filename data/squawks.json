@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T13:01:22Z",
+ "generated_at": "2026-12-28T13:25:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a3d9cd25fe50",
+   "ts": "2026-12-28T13:25:08Z",
+   "headline": "US strategic oil reserve drops to 255.7 million barrels, lowest in records back to 1982, Reuters reports",
+   "detail": "US Department of Energy data show crude held in the Strategic Petroleum Reserve fell by about 3.7 million barrels last week to 255.7 million barrels, Reuters reports. Records began in 1982.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "b4df52ce2c3ae7a3"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5qah6l3ez2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5qah6l3ez2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d73903593124",
+   "created_at": "2026-12-28T13:25:52Z"
+  },
   {
    "id": "3b5060282211",
    "ts": "2026-12-28T13:00:51Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "61323685a4fc",
    "created_at": "2026-12-17T08:05:58Z"
-  },
-  {
-   "id": "dd8dffd0ff0f",
-   "ts": "2026-12-17T07:22:23Z",
-   "headline": "PM Burnham puts greater state control at the centre of the government's 10-year plan for the UK, FT reports",
-   "detail": "The Financial Times reports that the Prime Minister's 10-year plan, due out on Thursday, will put greater state control at its centre. Burnham says the measures will end years of drift.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "226321ee6d46a1dc"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4tx2flxy623",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4tx2flxy623"
-    }
-   ],
-   "model": "opus",
-   "run_id": "9bdd61d6d0eb",
-   "created_at": "2026-12-17T07:25:44Z"
   }
  ]
 }
