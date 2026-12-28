@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T08:35:54Z",
+ "generated_at": "2026-12-28T08:45:59Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d61a949fb6e6",
+   "ts": "2026-12-28T08:41:02Z",
+   "headline": "Trump says Cuba strike destroyed naval shipyard and military site in Havana, hitting drone and missile programme, FT reports",
+   "detail": "The US president says the overnight attack was aimed at Cuba's drone and missile programme and destroyed a military facility and a naval shipyard in the capital, according to the FT.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "1852d5539ba0bf79"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5pql6hebz2z",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5pql6hebz2z"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5db86ee919d9",
+   "created_at": "2026-12-28T08:45:59Z"
+  },
   {
    "id": "61c31f6f2268",
    "ts": "2026-12-28T08:35:06Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "3711d708b570",
    "created_at": "2026-12-16T21:50:52Z"
-  },
-  {
-   "id": "62a58c511df7",
-   "ts": "2026-12-16T19:35:03Z",
-   "headline": "Fed's Bowman says incoming data will guide her view on rates at coming meetings, with returning inflation to 2% the priority",
-   "detail": "Federal Reserve Vice Chair for Supervision Michelle Bowman said on Wednesday she is watching inflation data closely for signals on the next policy move, Reuters reports. She said bringing inflation back to the 2% target remains the overriding goal.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "c99c37830dcebf42"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4spjlt6c22q",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4spjlt6c22q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ab4883a1f0a8",
-   "created_at": "2026-12-16T19:35:44Z"
   }
  ]
 }
