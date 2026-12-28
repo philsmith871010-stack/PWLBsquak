@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T10:41:15Z",
+ "generated_at": "2026-12-28T11:31:20Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "00f9c3895f58",
+   "ts": "2026-12-28T11:30:20Z",
+   "headline": "US strikes on Cuba and pending China chip curbs weigh on risk appetite, with US stock futures lower, Reuters reports",
+   "detail": "Reuters reports that US stock index futures fell on Monday, citing geopolitical tensions after the US strikes on Cuba and renewed concern about the AI trade ahead of chip restrictions on China.",
+   "category": "geopolitics",
+   "importance": 2,
+   "source_event_ids": [
+    "1d3d9b6ee471de70"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5pzzvk6qf2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5pzzvk6qf2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "43e9078b72fd",
+   "created_at": "2026-12-28T11:31:20Z"
+  },
   {
    "id": "1d04fb5fcab7",
    "ts": "2026-12-28T10:40:09Z",
@@ -4236,27 +4257,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tbpo7lja2l",
      "url": "https://bsky.app/profile/reuters.com/post/3n4tbpo7lja2l"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b537e58eb108",
-   "created_at": "2026-12-17T06:01:16Z"
-  },
-  {
-   "id": "882699300cc3",
-   "ts": "2026-12-17T00:50:11Z",
-   "headline": "Canada's Carney says trade talks with the US will continue in coming days, with no agreement yet",
-   "detail": "The Canadian Prime Minister said on Wednesday that Canadian and US officials have held talks on a possible trade deal and will meet again in the coming days, Reuters reports.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "09b97286506cb26e"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tb53oukh2p",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4tb53oukh2p"
     }
    ],
    "model": "opus",
