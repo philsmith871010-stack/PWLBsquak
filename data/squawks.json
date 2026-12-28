@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T15:36:06Z",
+ "generated_at": "2026-12-28T15:51:03Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ae71e2d4db04",
+   "ts": "2026-12-28T15:50:13Z",
+   "headline": "UN Secretary-General Guterres says US strikes on Cuba breach international law and urges de-escalation, Reuters reports",
+   "detail": "UN Secretary-General Antonio Guterres criticised the US strikes on Cuba on Monday as a violation of international law, Reuters reports. He urged restraint and talks between Washington and Havana.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "a097d5557ed8ff60"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5qiklxnis2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5qiklxnis2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ba3203c77d3a",
+   "created_at": "2026-12-28T15:51:03Z"
+  },
   {
    "id": "4eb68c04f01d",
    "ts": "2026-12-28T15:35:09Z",
@@ -4230,33 +4251,6 @@
      "author": "resolutionfoundation.org",
      "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4u67ynjmw26",
      "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4u67ynjmw26"
-    }
-   ],
-   "model": "opus",
-   "run_id": "90dfe60d0927",
-   "created_at": "2026-12-17T09:31:05Z"
-  },
-  {
-   "id": "3f94a790435e",
-   "ts": "2026-12-17T09:27:27Z",
-   "headline": "PM Burnham begins setting out the government's 10-year plan for the UK",
-   "detail": "Reuters is carrying a live broadcast of Prime Minister Andy Burnham presenting the 10-year plan on Thursday morning. The Institute for Government will hold an online analysis event on the plan at 15:00.",
-   "category": "fiscal",
-   "importance": 2,
-   "source_event_ids": [
-    "eea5c59122fbbb5e",
-    "edcd4b39f6d9d822"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4u5zzqbos2h",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4u5zzqbos2h"
-    },
-    {
-     "author": "instituteforgovernment.org.uk",
-     "uri": "at://did:plc:d656x5rt365ylfpbzpwgpl4i/app.bsky.feed.post/3n4u67t6i7s2n",
-     "url": "https://bsky.app/profile/instituteforgovernment.org.uk/post/3n4u67t6i7s2n"
     }
    ],
    "model": "opus",
