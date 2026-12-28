@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T10:25:56Z",
+ "generated_at": "2026-12-28T10:35:48Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "01f0de5480da",
+   "ts": "2026-12-28T10:35:06Z",
+   "headline": "Cuban state media acknowledges US strikes on Havana port for the first time, Reuters reports",
+   "detail": "State-run newspaper Granma says US forces attacked facilities at the port of Havana early on Monday, Reuters reports. It is the first confirmation by Cuban state media of the strikes announced earlier by President Trump.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "abb853a6706d1cb9"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5pwx4c2hc2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5pwx4c2hc2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f6d1a85c8c7d",
+   "created_at": "2026-12-28T10:35:48Z"
+  },
   {
    "id": "b68ead5e3b4a",
    "ts": "2026-12-28T10:25:06Z",
@@ -4241,27 +4262,6 @@
    "model": "opus",
    "run_id": "b537e58eb108",
    "created_at": "2026-12-17T06:01:16Z"
-  },
-  {
-   "id": "bfdd3ffbbeb9",
-   "ts": "2026-12-16T22:50:12Z",
-   "headline": "Ireland proposes removing Japan and South Korea from countries eligible under planned EU 'Made in Europe' rules ahead of a vote",
-   "detail": "Reuters reports that EU countries are to vote on the proposal, which Ireland put forward on Wednesday. It would also give carmakers more flexibility on combustion engines.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "4df6dff9301c11f6"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4t2gk5dzb23",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4t2gk5dzb23"
-    }
-   ],
-   "model": "opus",
-   "run_id": "b5bd1f4ea5e7",
-   "created_at": "2026-12-16T22:50:50Z"
   }
  ]
 }
