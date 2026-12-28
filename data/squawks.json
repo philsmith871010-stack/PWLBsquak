@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T19:01:25Z",
+ "generated_at": "2026-12-28T19:35:58Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "768843ea0eaf",
+   "ts": "2026-12-28T19:35:06Z",
+   "headline": "France's Macron condemns US strikes on Cuba as unlawful and calls on Washington to hold back, Reuters reports",
+   "detail": "The French president said on Monday that the US strikes on Cuba breached international law and appealed to Washington for restraint, according to Reuters.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "d28e7da5371d7da4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5qv4psxvx2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5qv4psxvx2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d83e877603bb",
+   "created_at": "2026-12-28T19:35:58Z"
+  },
   {
    "id": "63944a3c408b",
    "ts": "2026-12-28T18:56:02Z",
@@ -4235,33 +4256,6 @@
    "model": "opus",
    "run_id": "77a6366f0507",
    "created_at": "2026-12-17T12:35:56Z"
-  },
-  {
-   "id": "ab692e8a255b",
-   "ts": "2026-12-17T12:14:47Z",
-   "headline": "BoE MPC splits 5-4 in favour of holding Bank Rate at 4%; sterling falls to fresh lows",
-   "detail": "The Monetary Policy Committee voted five to four to keep Bank Rate at 4%, with the hold following a recent drop in oil prices, the FT reports. Sterling was reported at fresh lows after the decision.",
-   "category": "boe",
-   "importance": 3,
-   "source_event_ids": [
-    "f6d3607ebe01871c",
-    "09aecb60659f6e22"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4uhfa776o2h",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4uhfa776o2h"
-    },
-    {
-     "author": "chriswhittall.bsky.social",
-     "uri": "at://did:plc:mw33frnll5jjux3vvkfyyrdt/app.bsky.feed.post/3n4uhfmbjvk2f",
-     "url": "https://bsky.app/profile/chriswhittall.bsky.social/post/3n4uhfmbjvk2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "f0e034b799ba",
-   "created_at": "2026-12-17T12:15:51Z"
   }
  ]
 }
