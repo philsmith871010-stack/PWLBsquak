@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T06:01:19Z",
+ "generated_at": "2026-12-29T06:16:01Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "fb4640718abf",
+   "ts": "2026-12-29T06:15:09Z",
+   "headline": "Russian factory activity expands in December after four months without growth, PMI survey shows, Reuters reports",
+   "detail": "A business survey published on Tuesday shows Russia's manufacturing sector growing for the first time in five months in December. Output and new orders rose at the quickest rate since January 2025, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "f03a52e0603ce0d4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5ryv7yd2o2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5ryv7yd2o2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b360e5206cfe",
+   "created_at": "2026-12-29T06:16:01Z"
+  },
   {
    "id": "63b572a5fea2",
    "ts": "2026-12-29T04:35:39Z",
@@ -4248,27 +4269,6 @@
      "author": "resolutionfoundation.org",
      "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4ulnerx7z2a",
      "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4ulnerx7z2a"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e8262c4fdc66",
-   "created_at": "2026-12-17T13:31:08Z"
-  },
-  {
-   "id": "4e3f773abbab",
-   "ts": "2026-12-17T13:26:13Z",
-   "headline": "ECB raises interest rates by a quarter point to 2.75%",
-   "detail": "The FT reports that this is the ECB's third rate rise this year. It comes despite a fall in energy prices.",
-   "category": "global_rates",
-   "importance": 3,
-   "source_event_ids": [
-    "818f53bbfdbc5780"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4ulexnuzc2t",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4ulexnuzc2t"
     }
    ],
    "model": "opus",
