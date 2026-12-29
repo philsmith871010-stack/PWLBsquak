@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T13:35:53Z",
+ "generated_at": "2026-12-29T15:11:02Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "b305ab65922d",
+   "ts": "2026-12-29T15:10:08Z",
+   "headline": "Iran increases weapons and funding for Iraq's Kataib Hezbollah as Baghdad seeks to disband the militia, Reuters reports",
+   "detail": "Reuters cites three people close to Tehran and a senior Western diplomat as saying Iran has raised its support for the group. Iraq's prime minister is trying to disarm and dissolve the militia.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "8fdc2b46482fd231"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5swrtlsvv2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5swrtlsvv2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9e0f5ab106ea",
+   "created_at": "2026-12-29T15:11:02Z"
+  },
   {
    "id": "9c2e8806072d",
    "ts": "2026-12-29T13:35:05Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "e800ba246ac2",
    "created_at": "2026-12-17T19:50:53Z"
-  },
-  {
-   "id": "85b82685e4a1",
-   "ts": "2026-12-17T19:35:04Z",
-   "headline": "UK to move £20bn of planned carbon capture funding into social and affordable housing under Burnham's 10-year plan",
-   "detail": "The government said on Thursday it will redirect £20bn ($26bn) previously earmarked for carbon capture to social and affordable housing, as part of PM Burnham's 10-year plan, Reuters reports.",
-   "category": "fiscal",
-   "importance": 2,
-   "source_event_ids": [
-    "e66252631b3f1c81"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4v7ykenjh2h",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4v7ykenjh2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6e819fecc57f",
-   "created_at": "2026-12-17T19:35:47Z"
   }
  ]
 }
