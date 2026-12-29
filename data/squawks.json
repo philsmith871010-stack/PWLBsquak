@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T10:40:59Z",
+ "generated_at": "2026-12-29T10:50:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "272fa2c15fbc",
+   "ts": "2026-12-29T10:50:09Z",
+   "headline": "Iran's foreign minister acknowledges friction with Iraq over Baghdad's push to disarm Tehran-aligned militias, Reuters reports",
+   "detail": "Iran's foreign minister said on Tuesday that the two governments have had misunderstandings, according to state media cited by Reuters. Iraq is pressing armed groups allied with Iran to give up their weapons.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "bae420b039d6f684"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5siaxc2if2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5siaxc2if2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "56b4c3d3ccb7",
+   "created_at": "2026-12-29T10:50:54Z"
+  },
   {
    "id": "aadbe4cc80fb",
    "ts": "2026-12-29T10:40:13Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "2deaea45aaa4",
    "created_at": "2026-12-17T16:11:03Z"
-  },
-  {
-   "id": "60bccb5dd99b",
-   "ts": "2026-12-17T16:05:06Z",
-   "headline": "Cyberattack disrupts Orlen gas trading and its Czech and Lithuanian operations; Plock refinery cut off from IT systems",
-   "detail": "A spokesperson for Polish energy group Orlen said a cyberattack on Thursday disrupted its gas trading and forced the Plock refinery to disconnect from IT systems, Reuters reports. The attack also hit its Czech and Lithuanian operations.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "38bf05e38bd609cf"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4uub3ani72q",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4uub3ani72q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "270ae4949e58",
-   "created_at": "2026-12-17T16:05:50Z"
   }
  ]
 }
