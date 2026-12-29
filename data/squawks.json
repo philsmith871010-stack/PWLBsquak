@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T11:31:36Z",
+ "generated_at": "2026-12-29T11:35:54Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "fa75fe235892",
+   "ts": "2026-12-29T11:32:13Z",
+   "headline": "UK civil service headcount at 21-year high; IfG says compulsory redundancies needed to hit Treasury targets, FT reports",
+   "detail": "The FT reports that civil service numbers are at their highest in 21 years despite Labour's pledge to reduce them. The Institute for Government think-tank says the Treasury's targets cannot be met without compulsory redundancies.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "c088229b5d3eb719"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5skm7g7cl23",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5skm7g7cl23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8718812a880e",
+   "created_at": "2026-12-29T11:35:54Z"
+  },
   {
    "id": "f47e8f1199d8",
    "ts": "2026-12-29T09:08:50Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "b98e88d7e1c8",
    "created_at": "2026-12-17T17:05:46Z"
-  },
-  {
-   "id": "fbf29f5cdbc4",
-   "ts": "2026-12-17T16:55:38Z",
-   "headline": "PM Burnham publishes the government's 10-year plan as a 202-page document titled Hope for Britain",
-   "detail": "The Financial Times reports that the Prime Minister unveiled the plan on Thursday, setting out the government's long-term agenda in a 202-page document.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "5ffeba2e8ff2c9bc"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4ux3igrf22t",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4ux3igrf22t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "9dae4d16a9f6",
-   "created_at": "2026-12-17T16:55:56Z"
   }
  ]
 }
