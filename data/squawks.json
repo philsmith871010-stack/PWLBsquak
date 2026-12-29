@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T12:11:05Z",
+ "generated_at": "2026-12-29T12:55:48Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "6fd057a77803",
+   "ts": "2026-12-29T12:55:21Z",
+   "headline": "Global bond sell-off reported after US strikes on Cuba, with US 10-year yield rising by far more than the global average",
+   "detail": "Economist Robin J Brooks reports government bonds selling off globally following the US action in Cuba. He says the rise in the US 10-year yield is well above the global mean, closer to the move in France than in Sweden; no yield levels were given.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "b2560390e9293173"
+   ],
+   "sources": [
+    {
+     "author": "robin-j-brooks.bsky.social",
+     "uri": "at://did:plc:ud2qlpa2iyw2yamklvfl246q/app.bsky.feed.post/3n5spasttvs2l",
+     "url": "https://bsky.app/profile/robin-j-brooks.bsky.social/post/3n5spasttvs2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b0dedce6fca3",
+   "created_at": "2026-12-29T12:55:48Z"
+  },
   {
    "id": "e627cca10f71",
    "ts": "2026-12-29T12:10:09Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "a3ea3493f6f9",
    "created_at": "2026-12-17T17:45:58Z"
-  },
-  {
-   "id": "26de343f055f",
-   "ts": "2026-12-17T17:40:15Z",
-   "headline": "US weekly jobless claims fall to their lowest level in more than 57 years",
-   "detail": "Reuters reports that new US claims for unemployment benefits fell last week to their lowest in more than 57 years. The report says this points to a rebound in nonfarm payrolls after November's unexpected decline.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "71c501c675f93512"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4uzl7xzur24",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4uzl7xzur24"
-    }
-   ],
-   "model": "opus",
-   "run_id": "39b9769c7cfb",
-   "created_at": "2026-12-17T17:40:55Z"
   }
  ]
 }
