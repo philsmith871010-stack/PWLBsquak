@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T10:50:54Z",
+ "generated_at": "2026-12-29T11:01:28Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "2bcc47d92bdb",
+   "ts": "2026-12-29T11:00:38Z",
+   "headline": "Slovakia refuses to sign EU statement on Cuba backed by the other 26 members, Reuters reports",
+   "detail": "Slovakia said on Tuesday it withheld its signature because the text did not explicitly accuse the US of violating international law, according to Reuters. All 26 other EU member states supported the statement.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "be4522e8594f8f24"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5sitpfvbj2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5sitpfvbj2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "66831da8a88f",
+   "created_at": "2026-12-29T11:01:28Z"
+  },
   {
    "id": "272fa2c15fbc",
    "ts": "2026-12-29T10:50:09Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "b74e5d82b5e6",
    "created_at": "2026-12-17T16:36:11Z"
-  },
-  {
-   "id": "69686e82a785",
-   "ts": "2026-12-17T16:10:09Z",
-   "headline": "Iran's Revolutionary Guards say two oil tankers struck naval mines and caught fire in the east of the Strait of Hormuz",
-   "detail": "Reuters reports that the Revolutionary Guards navy said on Thursday the two tankers exploded during oil transfers after hitting mines. It called the incident part of a new phase of controlling maritime traffic in the waterway.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "720afb768969fb9b"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4uuk4hky52f",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4uuk4hky52f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "2deaea45aaa4",
-   "created_at": "2026-12-17T16:11:03Z"
   }
  ]
 }
