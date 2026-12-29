@@ -1,8 +1,89 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T19:35:58Z",
+ "generated_at": "2026-12-29T06:01:19Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "63b572a5fea2",
+   "ts": "2026-12-29T04:35:39Z",
+   "headline": "US House Democrats to move resolution to halt military hostilities once they take control on 3 January, FT reports",
+   "detail": "Hakeem Jeffries, who is set to become Speaker of the House of Representatives, said Democrats will bring the resolution as soon as they take control of the chamber, the FT reports. It follows the US strikes on Cuba.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "cbea1014cd372bd5"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5rtddu4n32j",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5rtddu4n32j"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6f452d39ddc5",
+   "created_at": "2026-12-29T06:01:19Z"
+  },
+  {
+   "id": "247830885c2d",
+   "ts": "2026-12-29T01:50:13Z",
+   "headline": "Oil edges higher in early Asian trade as Strait of Hormuz shipping attacks keep Gulf supply in focus, Reuters reports",
+   "detail": "Reuters reports oil prices rose slightly in early Asian trading on Tuesday after attacks on shipping in the Strait of Hormuz. An earlier short-lived lift from the US airstrikes on Cuba had faded.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "b57fbf8d3465fc19",
+    "343c321561bec152"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5rk3hwfwk2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5rk3hwfwk2o"
+    },
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5rmuu2wea2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5rmuu2wea2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6f452d39ddc5",
+   "created_at": "2026-12-29T06:01:19Z"
+  },
+  {
+   "id": "60e04de5db3b",
+   "ts": "2026-12-29T01:10:11Z",
+   "headline": "Dollar holds firm on safe-haven demand after US strikes on Cuba; yen near five-month low, Reuters reports",
+   "detail": "Reuters reports the dollar was strong on Tuesday as the strikes added to geopolitical tensions, with the yen close to a five-month low. Asian shares edged up as Cuba had not retaliated, and investors were awaiting minutes of the Federal Reserve's latest policy meeting.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "9fd7fabccdb98cee",
+    "883165d259a7df45",
+    "46c35a161c4840df"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5rhtvbmxj23",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5rhtvbmxj23"
+    },
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5rhf2n5tw2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5rhf2n5tw2f"
+    },
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5rghcaef32p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5rghcaef32p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6f452d39ddc5",
+   "created_at": "2026-12-29T06:01:19Z"
+  },
   {
    "id": "768843ea0eaf",
    "ts": "2026-12-28T19:35:06Z",
@@ -4193,69 +4274,6 @@
    "model": "opus",
    "run_id": "e8262c4fdc66",
    "created_at": "2026-12-17T13:31:08Z"
-  },
-  {
-   "id": "4274b996f737",
-   "ts": "2026-12-17T13:25:05Z",
-   "headline": "Taiwan's central bank raises its benchmark rate for the first time in three years to curb inflation",
-   "detail": "Reuters reports that Taiwan's central bank lifted its benchmark rate on Thursday to its highest in almost 20 years and also raised its growth outlook for the year, citing strong tech-driven exports. The report did not give the size of the rise.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "e91316f1bae72d50"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ulcwpcaz2p",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4ulcwpcaz2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "d40e392ac8ce",
-   "created_at": "2026-12-17T13:25:45Z"
-  },
-  {
-   "id": "d05f9d42f671",
-   "ts": "2026-12-17T12:50:14Z",
-   "headline": "Bessent says Nvidia's H200 is the most advanced AI chip the US will sell to China, but the limit will rise over time",
-   "detail": "US Treasury Secretary Scott Bessent said the US will not sell China AI chips more advanced than Nvidia's H200, though that ceiling will rise, Reuters reports. The remarks follow China's statement that the US had offered to export more semiconductors.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "bbfb291207623a3c"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ujemth5z23",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4ujemth5z23"
-    }
-   ],
-   "model": "opus",
-   "run_id": "1f1604074dc0",
-   "created_at": "2026-12-17T12:50:51Z"
-  },
-  {
-   "id": "4084e631c24b",
-   "ts": "2026-12-17T12:34:57Z",
-   "headline": "PM Burnham's 10-year plan includes a pledge to increase council housebuilding, FT reports",
-   "detail": "The Financial Times reports that the Prime Minister's long-term agenda, set out on Thursday, includes promises to increase council housebuilding and to abolish the House of Lords. The report gives no figures.",
-   "category": "fiscal",
-   "importance": 1,
-   "source_event_ids": [
-    "18645860c54c2187"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4uijc62jp2n",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4uijc62jp2n"
-    }
-   ],
-   "model": "opus",
-   "run_id": "77a6366f0507",
-   "created_at": "2026-12-17T12:35:56Z"
   }
  ]
 }
