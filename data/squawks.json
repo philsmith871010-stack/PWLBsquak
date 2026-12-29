@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T15:11:02Z",
+ "generated_at": "2026-12-29T15:16:01Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4329dd1d58b7",
+   "ts": "2026-12-29T15:15:15Z",
+   "headline": "UN Security Council convenes emergency session on US strikes on Cuba, Reuters reports",
+   "detail": "Reuters reports the Security Council is meeting on Tuesday following Monday's US airstrikes on Cuba. The White House is facing fresh calls to show evidence that Cuba presented a serious enough threat to warrant the action.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "f9a102f24e1d76b6"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5sx2yi5mf2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5sx2yi5mf2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f4b4b0bd784b",
+   "created_at": "2026-12-29T15:16:01Z"
+  },
   {
    "id": "b305ab65922d",
    "ts": "2026-12-29T15:10:08Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "9938d6555d5f",
    "created_at": "2026-12-17T20:01:17Z"
-  },
-  {
-   "id": "9bf871779d3e",
-   "ts": "2026-12-17T19:50:10Z",
-   "headline": "UK government weighs limits on gas-fired power station profits as part of energy market reforms",
-   "detail": "The UK government said on Thursday it is looking at new controls on the profits of gas-fired power stations as part of a wider energy market overhaul aimed at lowering bills and improving security of supply, Reuters reports.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "5e805f64b03416da"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vatjwd242o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4vatjwd242o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e800ba246ac2",
-   "created_at": "2026-12-17T19:50:53Z"
   }
  ]
 }
