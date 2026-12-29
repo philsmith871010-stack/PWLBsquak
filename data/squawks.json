@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T10:11:10Z",
+ "generated_at": "2026-12-29T10:40:59Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "aadbe4cc80fb",
+   "ts": "2026-12-29T10:40:13Z",
+   "headline": "Gilts reported weaker on Tuesday; long-dated UK bonds had outperformed all G7 peers this year as of Monday",
+   "detail": "A UK economics commentator reports a poor session for gilts on 29 December, without giving yield or price figures. As of 28 December, long-dated UK government bonds had performed better, or less badly, in 2026 than those of any other G7 country, according to the same post.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "e9a302c94bcdb99e"
+   ],
+   "sources": [
+    {
+     "author": "bruceandy.bsky.social",
+     "uri": "at://did:plc:zpgmsa7eo63jbc57nd5gbr2c/app.bsky.feed.post/3n5shp6hjyk2u",
+     "url": "https://bsky.app/profile/bruceandy.bsky.social/post/3n5shp6hjyk2u"
+    }
+   ],
+   "model": "opus",
+   "run_id": "34c3d555bba0",
+   "created_at": "2026-12-29T10:40:59Z"
+  },
   {
    "id": "4ebf8befa37e",
    "ts": "2026-12-29T10:07:07Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "270ae4949e58",
    "created_at": "2026-12-17T16:05:50Z"
-  },
-  {
-   "id": "a29499f026bd",
-   "ts": "2026-12-17T14:15:23Z",
-   "headline": "UK petrol falls to 150p a litre in November, its lowest since the summer, Resolution Foundation says",
-   "detail": "The Resolution Foundation says fuel has been the largest single source of upward pressure on UK inflation this year. It says petrol fell to 150p a litre in November and diesel fell by less.",
-   "category": "data",
-   "importance": 1,
-   "source_event_ids": [
-    "bb92cc198e2f3d1f"
-   ],
-   "sources": [
-    {
-     "author": "resolutionfoundation.org",
-     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4uo4vfyjf27",
-     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4uo4vfyjf27"
-    }
-   ],
-   "model": "opus",
-   "run_id": "7afa0c80d544",
-   "created_at": "2026-12-17T14:16:01Z"
   }
  ]
 }
