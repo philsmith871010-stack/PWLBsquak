@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T13:31:16Z",
+ "generated_at": "2026-12-29T13:35:53Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "9c2e8806072d",
+   "ts": "2026-12-29T13:35:05Z",
+   "headline": "China extends consumer trade-in subsidies through 2027 but drops smartphones, home appliances and petrol cars, Reuters reports",
+   "detail": "China has prolonged its consumer goods trade-in subsidy scheme through 2027 to support household spending, Reuters reports. Electric home appliances, smartphones and petrol cars are no longer on the list of eligible products.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "8e1dbdcea47800b7"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5srhuxaln2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5srhuxaln2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "03b123c14d9b",
+   "created_at": "2026-12-29T13:35:53Z"
+  },
   {
    "id": "853ffa93dccf",
    "ts": "2026-12-29T13:28:59Z",
@@ -4253,27 +4274,6 @@
    "model": "opus",
    "run_id": "6e819fecc57f",
    "created_at": "2026-12-17T19:35:47Z"
-  },
-  {
-   "id": "f9c3e8194b2f",
-   "ts": "2026-12-17T19:00:55Z",
-   "headline": "US single-family housing starts fall to a 6-1/2-year low in November as permits drop sharply",
-   "detail": "Reuters reports that US single-family homebuilding dropped to its lowest in six and a half years in November and that permits for future construction fell steeply. It attributes the weaker demand to higher mortgage rates and inflation.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "322eee312a51140a"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4v63hkjc52s",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4v63hkjc52s"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6d161e4ead17",
-   "created_at": "2026-12-17T19:01:18Z"
   }
  ]
 }
