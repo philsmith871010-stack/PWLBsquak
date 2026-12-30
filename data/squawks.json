@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T06:05:57Z",
+ "generated_at": "2026-12-30T06:11:04Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "cd9023c9c0c0",
+   "ts": "2026-12-30T06:10:07Z",
+   "headline": "Trump defends Havana strikes at Latin American allies summit, citing aim of ridding hemisphere of communism, Reuters reports",
+   "detail": "Speaking at the Shield of the Americas summit at his Florida estate, the US president pledged to free Cuba and said he ordered the bombing of Havana harbour facilities partly to remove communism from the region, according to Reuters.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "b12fb4598864a535"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5uj35hf3q2a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5uj35hf3q2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ecd749df8fb3",
+   "created_at": "2026-12-30T06:11:04Z"
+  },
   {
    "id": "10a86819d0fa",
    "ts": "2026-12-30T06:02:37Z",
@@ -4277,33 +4298,6 @@
    "model": "opus",
    "run_id": "ab63cb5c8f60",
    "created_at": "2026-12-18T06:06:05Z"
-  },
-  {
-   "id": "fb1484013041",
-   "ts": "2026-12-18T03:09:28Z",
-   "headline": "Bank of Japan raises interest rates by a quarter point to a 31-year high",
-   "detail": "The Bank of Japan raised rates by a quarter point on Friday as Japanese inflation ran at its fastest pace in a year, the FT reports. Reuters had reported ahead of the decision that the BoJ would signal more rises as the yen weakens again.",
-   "category": "global_rates",
-   "importance": 3,
-   "source_event_ids": [
-    "01f6feed1a0c50c0",
-    "987775b32af93a73"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4vzf2iwnl2t",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4vzf2iwnl2t"
-    },
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vufgyagm24",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4vufgyagm24"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6e81d7c4e1ab",
-   "created_at": "2026-12-18T06:01:22Z"
   }
  ]
 }
