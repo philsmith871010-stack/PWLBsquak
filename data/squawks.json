@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T10:05:49Z",
+ "generated_at": "2026-12-30T10:46:06Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "af2ffd5dc651",
+   "ts": "2026-12-30T10:45:08Z",
+   "headline": "Hungary to draw up euro adoption timetable with its central bank in 2027, finance minister says, Reuters reports",
+   "detail": "Finance Minister Andras Karman says the government and central bank intend to agree a schedule next year for joining the euro, including the date of entry to the ERM-2 exchange rate mechanism, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "c3332106bdc86425"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5uygvizjd2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5uygvizjd2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f137f43191e8",
+   "created_at": "2026-12-30T10:46:06Z"
+  },
   {
    "id": "ef109ca9b9ca",
    "ts": "2026-12-30T10:05:07Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "8e967bc8ea37",
    "created_at": "2026-12-18T10:50:56Z"
-  },
-  {
-   "id": "4c546b8be72e",
-   "ts": "2026-12-18T10:35:05Z",
-   "headline": "Japan unveils plans for record defence spending over the next five years",
-   "detail": "Reuters reports that Japan set out plans on Friday to upgrade its military with record defence spending over the coming five years. The plans follow reports that Japan intends to raise corporate tax in phases to help fund higher defence spending.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "2fba27bcbd990e0d"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wsbvgirg2q",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4wsbvgirg2q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "809d68635ea0",
-   "created_at": "2026-12-18T10:35:51Z"
   }
  ]
 }
