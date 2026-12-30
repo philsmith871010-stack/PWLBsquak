@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T06:16:00Z",
+ "generated_at": "2026-12-30T07:35:52Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "18b45b00b38e",
+   "ts": "2026-12-30T07:35:05Z",
+   "headline": "UK house prices down 0.1% year on year in December, first annual fall since January 2024, Nationwide data shows",
+   "detail": "Nationwide Building Society published the figures on Wednesday, showing prices 0.1% lower in the 12 months to December, Reuters reports. It is the first annual decline since January 2024.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "f43b90971196f835"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5unt2wok22s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5unt2wok22s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "76a1f720fe23",
+   "created_at": "2026-12-30T07:35:52Z"
+  },
   {
    "id": "35291b361a72",
    "ts": "2026-12-30T06:15:10Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "04719ddb14fd",
    "created_at": "2026-12-18T07:15:51Z"
-  },
-  {
-   "id": "13a4a2054113",
-   "ts": "2026-12-18T06:05:07Z",
-   "headline": "Oil dips on Friday but is on course for a weekly gain of more than 5% after Iranian attacks on tankers",
-   "detail": "Reuters reports that the main oil benchmarks slipped on Friday but are on track to rise more than 5% this week. Iran's escalating attacks on tankers in the Middle East have revived concerns about supply disruption.",
-   "category": "energy",
-   "importance": 2,
-   "source_event_ids": [
-    "e1d258fe6a51818f"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wd75noq52g",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4wd75noq52g"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ab63cb5c8f60",
-   "created_at": "2026-12-18T06:06:05Z"
   }
  ]
 }
