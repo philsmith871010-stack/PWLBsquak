@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T12:51:01Z",
+ "generated_at": "2026-12-30T13:16:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "116cfecdd7fb",
+   "ts": "2026-12-30T13:15:12Z",
+   "headline": "Fed to publish December meeting minutes on Wednesday, with officials' inflation debate in focus, Reuters reports",
+   "detail": "The Federal Reserve releases the minutes of its December meeting on Wednesday. Reuters reports they are due to set out officials' views on why inflation remains elevated and how economic changes may make it harder to control, with rate increases in prospect for 2027.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "1f2beb062ead84e6"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5vatawpck2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5vatawpck2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "60ddae4c6bf0",
+   "created_at": "2026-12-30T13:16:00Z"
+  },
   {
    "id": "8364816e8a81",
    "ts": "2026-12-30T12:46:03Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "fa97af53fdbf",
    "created_at": "2026-12-18T12:40:57Z"
-  },
-  {
-   "id": "129a2d7e7942",
-   "ts": "2026-12-18T12:01:08Z",
-   "headline": "BoE Deputy Governor Ramsden describes a February rate rise as likely, as MPC watches for second-round effects of energy shock",
-   "detail": "Bloomberg reports Ramsden's description of a rise at February's meeting, and says the MPC is watching for evidence that firms and wage bargainers are passing on the energy shock. The report follows Thursday's hold, when four of the nine MPC members voted for an immediate increase.",
-   "category": "boe",
-   "importance": 2,
-   "source_event_ids": [
-    "bf9e35b06886cc51"
-   ],
-   "sources": [
-    {
-     "author": "philaldrick.bsky.social",
-     "uri": "at://did:plc:izljvq2jlmv7tyix54lxhek5/app.bsky.feed.post/3n4wx3r4xwc2f",
-     "url": "https://bsky.app/profile/philaldrick.bsky.social/post/3n4wx3r4xwc2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "1b047e707d57",
-   "created_at": "2026-12-18T12:05:47Z"
   }
  ]
 }
