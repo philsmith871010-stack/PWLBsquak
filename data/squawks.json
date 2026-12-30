@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T19:51:14Z",
+ "generated_at": "2026-12-30T20:35:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a9c0afc73137",
+   "ts": "2026-12-30T20:35:07Z",
+   "headline": "Fed may lean more on repo operations than outright liquidity injections to ease money market strains, minutes suggest, Reuters reports",
+   "detail": "Minutes of the Federal Reserve's early December policy meeting suggest officials could make greater use of automatic liquidity tools to handle near-term money market pressures, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "c48aed719ec2a50c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5vzfv3u2u2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5vzfv3u2u2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9151d6129753",
+   "created_at": "2026-12-30T20:35:49Z"
+  },
   {
    "id": "5341bcfff054",
    "ts": "2026-12-30T19:48:10Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "82c8d66989c5",
    "created_at": "2026-12-18T14:31:10Z"
-  },
-  {
-   "id": "e41d8cb13e98",
-   "ts": "2026-12-18T13:53:17Z",
-   "headline": "UK government abandons target for 95% of Britain's electricity to come from low-carbon sources by 2030",
-   "detail": "The Financial Times reports that the government has dropped the 2030 clean power pledge, which was introduced by Ed Miliband and aimed for 95% of electricity in Britain to come from low-carbon sources.",
-   "category": "energy",
-   "importance": 2,
-   "source_event_ids": [
-    "fa7c348a75a16746"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4x5ecobhe2t",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4x5ecobhe2t"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8d90b07f144d",
-   "created_at": "2026-12-18T13:55:48Z"
   }
  ]
 }
