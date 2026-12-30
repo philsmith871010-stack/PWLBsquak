@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T14:01:30Z",
+ "generated_at": "2026-12-30T14:16:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "1d3fb07bc6ce",
+   "ts": "2026-12-30T14:15:10Z",
+   "headline": "Banks worldwide step up cyber security after holiday-period attacks disrupt financial services, Reuters reports",
+   "detail": "Reuters reports that lenders globally are strengthening their cyber defences following a series of attacks over the year-end holidays that disrupted financial services.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "0d59a03228327823"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5ve6hw5fc2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5ve6hw5fc2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8105d314b77b",
+   "created_at": "2026-12-30T14:16:00Z"
+  },
   {
    "id": "69c183fa0085",
    "ts": "2026-12-30T14:00:59Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "2de89a4765ea",
    "created_at": "2026-12-18T13:31:12Z"
-  },
-  {
-   "id": "d15b69f77815",
-   "ts": "2026-12-18T13:10:10Z",
-   "headline": "Bank of France lowers its growth forecasts, citing energy prices, higher borrowing costs and political uncertainty",
-   "detail": "On Friday the Bank of France cut its growth forecasts for the French economy. It said a renewed rise in energy prices, higher borrowing costs and political uncertainty would delay France's gradual recovery over the coming years, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "1f2bc489f529b10f"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4x2x6sehy2q",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4x2x6sehy2q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "7892451e2365",
-   "created_at": "2026-12-18T13:11:16Z"
   }
  ]
 }
