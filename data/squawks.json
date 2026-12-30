@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T07:35:52Z",
+ "generated_at": "2026-12-30T09:11:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "75d234d31786",
+   "ts": "2026-12-30T09:06:12Z",
+   "headline": "UK productivity growth since the financial crisis now put at around 1% a year, twice the earlier estimate, IFS says",
+   "detail": "The Institute for Fiscal Studies says the upward revision stems from properly accounting for annual leave in the measurement of hours worked. The think tank discussed the change in a podcast episode publicised on 30 December.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "7f52059e99eff1b1"
+   ],
+   "sources": [
+    {
+     "author": "theifs.bsky.social",
+     "uri": "at://did:plc:migxim34fyw7yvdbzw5maym5/app.bsky.feed.post/3n5usvyc77r2h",
+     "url": "https://bsky.app/profile/theifs.bsky.social/post/3n5usvyc77r2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "10cf9323ccb2",
+   "created_at": "2026-12-30T09:11:00Z"
+  },
   {
    "id": "18b45b00b38e",
    "ts": "2026-12-30T07:35:05Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "3e7dc78026d0",
    "created_at": "2026-12-18T08:05:41Z"
-  },
-  {
-   "id": "5e1a85058867",
-   "ts": "2026-12-18T07:15:09Z",
-   "headline": "Yen holds firmer against the dollar on Friday after the Bank of Japan's rate rise",
-   "detail": "Reuters reports the yen stayed stronger against the dollar and Japan's Nikkei share average extended gains on Friday. This followed the widely expected Bank of Japan decision to raise rates to a 31-year high.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "9d81b783af100868"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wh4egivg24",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4wh4egivg24"
-    }
-   ],
-   "model": "opus",
-   "run_id": "04719ddb14fd",
-   "created_at": "2026-12-18T07:15:51Z"
   }
  ]
 }
