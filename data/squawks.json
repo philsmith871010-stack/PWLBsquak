@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T06:01:23Z",
+ "generated_at": "2026-12-30T06:05:57Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "10a86819d0fa",
+   "ts": "2026-12-30T06:02:37Z",
+   "headline": "UK infrastructure deals using private finance almost double as Labour seeks investment within fiscal rules, FT reports",
+   "detail": "The Financial Times reports that UK infrastructure deals have nearly doubled, with the government seeking private investors to fund projects while staying within its fiscal rules.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "fa734a5889195882"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5uinqr2ma2v",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5uinqr2ma2v"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6291ce6704d1",
+   "created_at": "2026-12-30T06:05:57Z"
+  },
   {
    "id": "52e13a9aebfb",
    "ts": "2026-12-30T05:56:03Z",
@@ -4278,27 +4299,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vufgyagm24",
      "url": "https://bsky.app/profile/reuters.com/post/3n4vufgyagm24"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6e81d7c4e1ab",
-   "created_at": "2026-12-18T06:01:22Z"
-  },
-  {
-   "id": "5e315362186f",
-   "ts": "2026-12-18T03:00:36Z",
-   "headline": "US bond yields rise steeply on Thursday after a sharp gain in oil prices, Reuters reports",
-   "detail": "A substantial rise in oil prices on Thursday drove a steep rise in bond yields, according to Reuters' Trading Day column. No yield levels were given.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "f6c2aea24b27c16c"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vyv7omts2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4vyv7omts2o"
     }
    ],
    "model": "opus",
