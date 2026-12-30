@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T12:41:00Z",
+ "generated_at": "2026-12-30T12:51:01Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "8364816e8a81",
+   "ts": "2026-12-30T12:46:03Z",
+   "headline": "Cuba's president rejects submission to Washington's demands following US strikes, FT reports",
+   "detail": "The Financial Times reports that Cuba's president has said the country will not submit to the US after the strikes. The FT describes the remarks as a sign that the communist government will not give in to Washington's demands.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "7a1bf74f21731db4"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5v7756cre2z",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5v7756cre2z"
+    }
+   ],
+   "model": "opus",
+   "run_id": "53354fc246ff",
+   "created_at": "2026-12-30T12:51:01Z"
+  },
   {
    "id": "757d5f77cb8c",
    "ts": "2026-12-30T12:36:37Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "1b047e707d57",
    "created_at": "2026-12-18T12:05:47Z"
-  },
-  {
-   "id": "65c3924b3e59",
-   "ts": "2026-12-18T11:15:09Z",
-   "headline": "German consumer sentiment expected to weaken in January as high energy and food prices squeeze households, survey shows",
-   "detail": "A survey published on Friday and reported by Reuters points to German consumer mood worsening again in January. It names high energy and food prices as the strain on households. The report gives no index figure.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "315008d0f4fa79c1"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wujjxecw2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4wujjxecw2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "02181fb8a423",
-   "created_at": "2026-12-18T11:15:55Z"
   }
  ]
 }
