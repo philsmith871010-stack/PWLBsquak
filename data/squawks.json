@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T13:16:00Z",
+ "generated_at": "2026-12-30T14:01:30Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "69c183fa0085",
+   "ts": "2026-12-30T14:00:59Z",
+   "headline": "Sterling eases against firmer dollar, heading for its weakest year versus the US currency since 2022, Reuters reports",
+   "detail": "Reuters reports the pound edged down on Wednesday as the dollar strengthened before the release of Federal Reserve meeting minutes later in the day. Sterling is on course for its poorest annual showing against the dollar since 2022.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "0efefe363059675a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5vdf4go6n2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5vdf4go6n2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "26be6c8caa5c",
+   "created_at": "2026-12-30T14:01:30Z"
+  },
   {
    "id": "116cfecdd7fb",
    "ts": "2026-12-30T13:15:12Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "7892451e2365",
    "created_at": "2026-12-18T13:11:16Z"
-  },
-  {
-   "id": "15f2d53fe73c",
-   "ts": "2026-12-18T12:40:13Z",
-   "headline": "ECB policymakers clashed over staff inflation projections at Thursday's meeting, sources tell Reuters",
-   "detail": "People familiar with the discussions told Reuters that at Thursday's ECB meeting, policymakers disagreed over the inflation projections and the risks around them. Some argued that staff were overestimating future price growth.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "32ddbd8567de5ebc"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wzbnj4qw2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4wzbnj4qw2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "fa97af53fdbf",
-   "created_at": "2026-12-18T12:40:57Z"
   }
  ]
 }
