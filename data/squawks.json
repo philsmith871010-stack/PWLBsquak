@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T10:46:06Z",
+ "generated_at": "2026-12-30T11:35:58Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "f66aa2c5092f",
+   "ts": "2026-12-30T11:35:06Z",
+   "headline": "Russian petrol and diesel prices up around 16% to 18% on the year after Ukrainian drone strikes on refineries, Reuters reports",
+   "detail": "Reuters reports that motorists in Russia, the world's third-largest oil producer, are paying about 16% to 18% more for petrol and diesel than a year earlier. It links the increase to Ukrainian drone attacks on refineries.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "fa2786614698ed1c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5v3aapfiv2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5v3aapfiv2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "152cf30682b1",
+   "created_at": "2026-12-30T11:35:58Z"
+  },
   {
    "id": "af2ffd5dc651",
    "ts": "2026-12-30T10:45:08Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "1a74538f732e",
    "created_at": "2026-12-18T11:05:45Z"
-  },
-  {
-   "id": "554362a1fa5e",
-   "ts": "2026-12-18T10:50:10Z",
-   "headline": "Turkey says it will act to protect its industrial interests under the EU customs union as the bloc pursues 'Made in Europe' rules",
-   "detail": "Turkey's Trade Ministry said on Friday it will take whatever measures are needed to defend its rights under its customs union with the EU as the bloc advances its proposed 'Made in Europe' rules, Reuters reports. No specific measures were announced.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "b8ca7f110e4a8054"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wt4tusru2s",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4wt4tusru2s"
-    }
-   ],
-   "model": "opus",
-   "run_id": "8e967bc8ea37",
-   "created_at": "2026-12-18T10:50:56Z"
   }
  ]
 }
