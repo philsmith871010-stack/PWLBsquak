@@ -1,8 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T09:46:22Z",
+ "generated_at": "2026-12-30T10:05:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ef109ca9b9ca",
+   "ts": "2026-12-30T10:05:07Z",
+   "headline": "Russian crude exports from western ports set to fall 10% in January, traders say, Reuters reports",
+   "detail": "Two traders cited by Reuters attribute the expected drop to higher domestic refining and winter weather disrupting shipments. They say Ukrainian drone attacks could lead to the export figure being revised up.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "eb5a31c49c5680ca"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5uw7dq3e22a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5uw7dq3e22a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "be687455b342",
+   "created_at": "2026-12-30T10:05:49Z"
+  },
+  {
+   "id": "72ff89e144d7",
+   "ts": "2026-12-30T10:03:26Z",
+   "headline": "Russian missiles strike Ukraine's power and water supply hours ahead of two-day ceasefire, FT reports",
+   "detail": "The FT reports that the barrage caused blackouts in parts of Ukraine and left hundreds of miners trapped underground. It came hours before a two-day ceasefire was due to begin.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "a6e5d991133f41c6"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5uw4efmno2c",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5uw4efmno2c"
+    }
+   ],
+   "model": "opus",
+   "run_id": "be687455b342",
+   "created_at": "2026-12-30T10:05:49Z"
+  },
   {
    "id": "4f21cb1aa56c",
    "ts": "2026-12-30T09:45:07Z",
@@ -4256,48 +4298,6 @@
    "model": "opus",
    "run_id": "809d68635ea0",
    "created_at": "2026-12-18T10:35:51Z"
-  },
-  {
-   "id": "9d0b7ae0c0b3",
-   "ts": "2026-12-18T09:40:11Z",
-   "headline": "China expected to keep benchmark lending rates unchanged for a 19th straight month on Monday, Reuters survey shows",
-   "detail": "A Reuters survey shows China is expected to leave its benchmark lending rates unchanged on Monday for a 19th consecutive month. Reuters links this to monetary tightening in major overseas economies, which it says may limit Beijing's room to ease despite weak domestic demand.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "3fe97abbb382d964"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wp7pphbf2p",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4wp7pphbf2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "da1c70db6f4e",
-   "created_at": "2026-12-18T09:41:12Z"
-  },
-  {
-   "id": "e65bdd97e8fc",
-   "ts": "2026-12-18T08:55:39Z",
-   "headline": "UK retail sales rise unexpectedly by 0.3% in November, ONS says, helped by strong video game sales",
-   "detail": "The ONS reports that retail sales volumes rose 0.3% in November, an increase that was not expected. The FT reports that strong video game sales, including the release of Grand Theft Auto VI, were part of the reason.",
-   "category": "data",
-   "importance": 2,
-   "source_event_ids": [
-    "86630ca4b5195b20"
-   ],
-   "sources": [
-    {
-     "author": "iankmsmith.ft.com",
-     "uri": "at://did:plc:xbzge44ocelaiqhwia6sns3l/app.bsky.feed.post/3n4wmq3ls7c2z",
-     "url": "https://bsky.app/profile/iankmsmith.ft.com/post/3n4wmq3ls7c2z"
-    }
-   ],
-   "model": "opus",
-   "run_id": "e83563e58b16",
-   "created_at": "2026-12-18T08:55:48Z"
   }
  ]
 }
