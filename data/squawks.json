@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T12:20:59Z",
+ "generated_at": "2026-12-30T12:41:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "757d5f77cb8c",
+   "ts": "2026-12-30T12:36:37Z",
+   "headline": "Dollar climbs to its highest level of 2026 against G10 currencies, economist says",
+   "detail": "The US dollar hit a new 2026 high against the G10 currencies on Wednesday 30 December, according to an economist's published chart. The economist says the rise exceeds what interest rate differentials would justify.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "026b1cc4b2211a7f"
+   ],
+   "sources": [
+    {
+     "author": "robin-j-brooks.bsky.social",
+     "uri": "at://did:plc:ud2qlpa2iyw2yamklvfl246q/app.bsky.feed.post/3n5v6oafm3226",
+     "url": "https://bsky.app/profile/robin-j-brooks.bsky.social/post/3n5v6oafm3226"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0a962f80d22c",
+   "created_at": "2026-12-30T12:41:00Z"
+  },
   {
    "id": "a24dcdd333a1",
    "ts": "2026-12-30T12:16:06Z",
@@ -4277,27 +4298,6 @@
    "model": "opus",
    "run_id": "02181fb8a423",
    "created_at": "2026-12-18T11:15:55Z"
-  },
-  {
-   "id": "baf6841b31a2",
-   "ts": "2026-12-18T11:05:06Z",
-   "headline": "ECB's Moulin says euro area rates are still very moderate despite three hikes this year",
-   "detail": "In a Le Figaro interview published on Friday, French ECB policymaker Emmanuel Moulin said ECB interest rates remain very moderate, with inflation still above target, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "43dc370cb5b859f4"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wtxkegjq2f",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4wtxkegjq2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "1a74538f732e",
-   "created_at": "2026-12-18T11:05:45Z"
   }
  ]
 }
