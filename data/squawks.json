@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T06:11:04Z",
+ "generated_at": "2026-12-30T06:16:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "35291b361a72",
+   "ts": "2026-12-30T06:15:10Z",
+   "headline": "Russian services activity shrinks in December at quickest rate since September 2025, PMI survey shows, Reuters reports",
+   "detail": "A business survey published on Wednesday shows Russia's services sector contracting more sharply in December, Reuters reports. New business fell at the steepest rate in four years amid weak demand.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "d15cd0c49db67b33"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5uje6bp5k2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5uje6bp5k2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "aed0aa97a1e7",
+   "created_at": "2026-12-30T06:16:00Z"
+  },
   {
    "id": "cd9023c9c0c0",
    "ts": "2026-12-30T06:10:07Z",
@@ -4272,27 +4293,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wd75noq52g",
      "url": "https://bsky.app/profile/reuters.com/post/3n4wd75noq52g"
-    }
-   ],
-   "model": "opus",
-   "run_id": "ab63cb5c8f60",
-   "created_at": "2026-12-18T06:06:05Z"
-  },
-  {
-   "id": "dd310e9771b4",
-   "ts": "2026-12-18T04:20:08Z",
-   "headline": "Japan's core consumer inflation rises to 2.6% in November, its fastest pace in a year",
-   "detail": "Data released on Friday show Japan's core consumer prices rose 2.6% in November from a year earlier, Reuters reports. It is the fastest annual increase in a year.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "04a8cdc30e0f88e2"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4w5dg7em62g",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4w5dg7em62g"
     }
    ],
    "model": "opus",
