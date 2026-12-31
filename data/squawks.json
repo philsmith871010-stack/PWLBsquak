@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T13:15:59Z",
+ "generated_at": "2026-12-31T13:41:04Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "92ead494d7ed",
+   "ts": "2026-12-31T13:40:16Z",
+   "headline": "Chinese developer Country Garden halts payments on offshore debt of more than $12 billion, Reuters reports",
+   "detail": "The property developer said on Thursday it would stop paying on offshore debt with original principal of more than $12 billion. Reuters reports the company is facing liquidity problems and weak sales.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "d95c31190bf2f3b3"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5xsoy5lkr2l",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5xsoy5lkr2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "68e715dc9665",
+   "created_at": "2026-12-31T13:41:04Z"
+  },
   {
    "id": "172bb58bb63d",
    "ts": "2026-12-31T13:15:10Z",
@@ -4289,27 +4310,6 @@
    "model": "opus",
    "run_id": "f82f3dbaf6e4",
    "created_at": "2026-12-21T11:40:59Z"
-  },
-  {
-   "id": "6a993200ea6c",
-   "ts": "2026-12-21T11:05:05Z",
-   "headline": "US Senate passes bill to restrict Chinese tech firms' access to advanced American AI chips",
-   "detail": "Reuters reports that the bill, which passed the Senate on Sunday, aims to make it harder for Chinese companies including Alibaba, Tencent and ByteDance to obtain advanced US AI chips, including through operations outside China.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "7a1bf9c2edbc9793"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56febzvb32o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n56febzvb32o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4b76d6e16e7e",
-   "created_at": "2026-12-21T11:05:50Z"
   }
  ]
 }
