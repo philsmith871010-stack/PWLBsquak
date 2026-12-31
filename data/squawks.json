@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T18:35:53Z",
+ "generated_at": "2026-12-31T19:05:55Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "70d8f0ade514",
+   "ts": "2026-12-31T19:05:06Z",
+   "headline": "Trump says his administration is trying to bring stranded US citizens home from Cuba, Reuters reports",
+   "detail": "The US president made the remarks to NBC News on Thursday, according to Reuters.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "1c4503d2f9280ceb"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5yetu2j7f2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5yetu2j7f2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5103015bee31",
+   "created_at": "2026-12-31T19:05:55Z"
+  },
   {
    "id": "c1f44597e3b4",
    "ts": "2026-12-31T18:35:13Z",
@@ -4289,27 +4310,6 @@
    "model": "opus",
    "run_id": "846114188ab9",
    "created_at": "2026-12-21T16:11:17Z"
-  },
-  {
-   "id": "2a4d79d94ec0",
-   "ts": "2026-12-21T15:48:17Z",
-   "headline": "EU and UK approve a delay to post-Brexit electric vehicle trade terms, avoiding 10% tariffs on cars traded between them",
-   "detail": "The Financial Times reports that the EU and UK have approved changes to the post-Brexit trade deal that stop 10% levies from applying to cars moving between the two markets. Earlier reports had said the two sides were set to agree the delay on Monday.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "7816cbf3b48f007e"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n56v6pbkqy2h",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n56v6pbkqy2h"
-    }
-   ],
-   "model": "opus",
-   "run_id": "a68438fe8aec",
-   "created_at": "2026-12-21T15:50:58Z"
   }
  ]
 }
