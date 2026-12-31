@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T08:25:55Z",
+ "generated_at": "2026-12-31T08:35:50Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "bd4a8c6de4e5",
+   "ts": "2026-12-31T08:35:05Z",
+   "headline": "Italian banking technology firm CSE to take online services down for more than three days over New Year, Reuters reports",
+   "detail": "CSE, which supplies IT to Italian banks, says the suspension over the New Year holiday is for extraordinary systems maintenance, according to Reuters.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "188312fbd9886b54"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5xbnbmqsr2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5xbnbmqsr2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "54753dc4a48d",
+   "created_at": "2026-12-31T08:35:50Z"
+  },
   {
    "id": "821db3b1bea5",
    "ts": "2026-12-31T08:25:08Z",
@@ -4295,27 +4316,6 @@
    "model": "opus",
    "run_id": "04c40b0e7d8e",
    "created_at": "2026-12-18T19:15:57Z"
-  },
-  {
-   "id": "a87a05955087",
-   "ts": "2026-12-18T18:45:11Z",
-   "headline": "US consumer sentiment improves in December though inflation worries persist, survey shows",
-   "detail": "A survey released on Friday shows US consumer sentiment improved in December, Reuters reports. It says uncertainty about the economic outlook has not gone away. The report gives no figures.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "f83d56276b8072ca"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xnoahsm32f",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4xnoahsm32f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "38e6aa6c31fa",
-   "created_at": "2026-12-18T18:45:58Z"
   }
  ]
 }
