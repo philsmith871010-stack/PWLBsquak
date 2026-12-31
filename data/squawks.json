@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T22:01:25Z",
+ "generated_at": "2026-12-31T22:35:49Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d642b7a0b402",
+   "ts": "2026-12-31T22:35:09Z",
+   "headline": "Trump signs proclamation seeking federal investigations into people alleged to have Cuban government links, Reuters reports",
+   "detail": "The US president signed the proclamation on Thursday, calling for federal investigations and enforcement under a law dating from the Cold War, Reuters reports. It covers people accused of links to Cuba's government.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "9723981e190d739a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5yqlgxomb24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5yqlgxomb24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8942f9d9fd6c",
+   "created_at": "2026-12-31T22:35:49Z"
+  },
   {
    "id": "c3e887de292c",
    "ts": "2026-12-31T22:00:57Z",
@@ -4289,27 +4310,6 @@
    "model": "opus",
    "run_id": "3cbae5777b12",
    "created_at": "2026-12-21T21:25:48Z"
-  },
-  {
-   "id": "a9985aa597f1",
-   "ts": "2026-12-21T16:15:14Z",
-   "headline": "ECB's Santos Pereira says second-round effects from higher inflation are still contained",
-   "detail": "European Central Bank policymaker Alvaro Santos Pereira said on Monday that inflation has risen more than expected because of higher energy prices, but there have been no significant second-round effects, according to Reuters.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "70aafb754e724d49"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56woveakv2q",
-     "url": "https://bsky.app/profile/reuters.com/post/3n56woveakv2q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "6399a1717cd2",
-   "created_at": "2026-12-21T16:16:00Z"
   }
  ]
 }
