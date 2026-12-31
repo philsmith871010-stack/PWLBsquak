@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T16:16:04Z",
+ "generated_at": "2026-12-31T18:31:18Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "7e6b112f3ca5",
+   "ts": "2026-12-31T18:28:00Z",
+   "headline": "New US tariffs on Canada's auto industry due to take effect at the turn of the year, FT reports",
+   "detail": "The Financial Times reports that Canada is facing a deadline for new Trump administration levies on its car industry. The measures are scheduled to come into force as the new year begins.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "0965b31fc1c1cb29"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5ycrjmysi2l",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5ycrjmysi2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9ef106930eca",
+   "created_at": "2026-12-31T18:31:18Z"
+  },
   {
    "id": "e2cc5c4a36d7",
    "ts": "2026-12-31T16:15:16Z",
@@ -4289,27 +4310,6 @@
    "model": "opus",
    "run_id": "71fd79a44a1f",
    "created_at": "2026-12-21T14:46:13Z"
-  },
-  {
-   "id": "7616b7c14099",
-   "ts": "2026-12-21T14:10:11Z",
-   "headline": "UK retail sales fall back in December after a strong November, CBI survey shows",
-   "detail": "The CBI's distributive trades survey, published on Monday, showed British retail sales weakening in December following a strong November. Reuters reported that the slowdown may be linked to households cutting spending as inflation rises.",
-   "category": "data",
-   "importance": 2,
-   "source_event_ids": [
-    "47bfc4b406a73431"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56ppbsyyh2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n56ppbsyyh2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "bc9e713bc459",
-   "created_at": "2026-12-21T14:10:58Z"
   }
  ]
 }
