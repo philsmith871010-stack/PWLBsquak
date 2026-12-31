@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T09:11:01Z",
+ "generated_at": "2026-12-31T09:31:12Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "0b80e2b15ced",
+   "ts": "2026-12-31T09:30:26Z",
+   "headline": "Swiss National Bank sells SFr13 million of foreign currency in third quarter after heavy buying earlier, Reuters reports",
+   "detail": "Swiss National Bank data published on Thursday show it sold 13 million Swiss francs ($14.96 million) worth of foreign currencies in the third quarter of 2026. It had made substantial purchases over the preceding six months, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "0a13c76ec7e6bd5f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5xeqbcmsb2a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5xeqbcmsb2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "194246fdf8e5",
+   "created_at": "2026-12-31T09:31:12Z"
+  },
   {
    "id": "99a0ddbc9b8d",
    "ts": "2026-12-31T09:10:07Z",
@@ -4295,27 +4316,6 @@
    "model": "opus",
    "run_id": "86168777769b",
    "created_at": "2026-12-18T22:15:56Z"
-  },
-  {
-   "id": "aad830f0be8f",
-   "ts": "2026-12-18T20:45:12Z",
-   "headline": "US Senate passes farm bill permitting year-round sales of higher-ethanol E15 gasoline",
-   "detail": "Reuters reports that the US Senate has approved a farm bill allowing E15 gasoline to be sold all year round, after years of lobbying by corn farmers and biofuel producers. Reuters says any relief for motorists facing high fuel prices is unlikely to be immediate.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "3fcda1c49f39ee95"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xueumwyf2f",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4xueumwyf2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4784039b14cb",
-   "created_at": "2026-12-18T20:46:15Z"
   }
  ]
 }
