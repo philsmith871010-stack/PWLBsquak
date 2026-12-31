@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T10:05:59Z",
+ "generated_at": "2026-12-31T10:41:01Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "072c89089964",
+   "ts": "2026-12-31T10:40:09Z",
+   "headline": "Russia alleges Ukraine has breached New Year ceasefire as the two sides swap 700 prisoners of war, Reuters reports",
+   "detail": "Reuters reports that Moscow has accused Kyiv of breaking the mutually agreed truce, which runs from 31 December to 2 January. A second ceasefire is due from 6 to 8 January for Orthodox Christmas.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "ad5fdcacc04ec23d"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5ximwftr32p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5ximwftr32p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b0f6ee2825cb",
+   "created_at": "2026-12-31T10:41:01Z"
+  },
   {
    "id": "2a0c682b48b8",
    "ts": "2026-12-31T10:05:09Z",
@@ -4284,33 +4305,6 @@
      "author": "reuters.com",
      "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n55kszkn2t2f",
      "url": "https://bsky.app/profile/reuters.com/post/3n55kszkn2t2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "a784d7f44c5a",
-   "created_at": "2026-12-21T06:26:06Z"
-  },
-  {
-   "id": "41809355e3ee",
-   "ts": "2026-12-21T01:30:26Z",
-   "headline": "Oil rises in early Monday trade on concerns over Iranian and Houthi attacks on energy facilities and tankers",
-   "detail": "Reuters reports that oil prices rose early on Monday on continuing worries about attacks on oil and gas facilities and tankers by Iran and Yemen's Houthis. The Saudi-led coalition separately said the Houthis had attacked a pier at an industrial port in Jazan, southern Saudi Arabia.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "6f057e722774633a",
-    "55fedf0b82e3e7cd"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n55fapymyq2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n55fapymyq2o"
-    },
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5554ubs3h2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n5554ubs3h2o"
     }
    ],
    "model": "opus",
