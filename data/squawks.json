@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T10:45:58Z",
+ "generated_at": "2026-12-31T12:35:48Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "41b261851539",
+   "ts": "2026-12-31T12:33:09Z",
+   "headline": "Cornwall Insight forecasts only a 1% fall in UK energy bills in spring after January's large increase, FT reports",
+   "detail": "Cornwall Insight estimates that energy bills will come down by 1% in spring, following a big rise in January, the FT reports. Andy Burnham has pledged to reduce living costs.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "963b3c7a87b9b8be"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5xowyi4je23",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5xowyi4je23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "08166aa23d21",
+   "created_at": "2026-12-31T12:35:48Z"
+  },
   {
    "id": "bc6eb2ba2070",
    "ts": "2026-12-31T10:45:11Z",
@@ -4289,27 +4310,6 @@
    "model": "opus",
    "run_id": "598f68056f8f",
    "created_at": "2026-12-21T10:45:57Z"
-  },
-  {
-   "id": "50646fade609",
-   "ts": "2026-12-21T09:15:07Z",
-   "headline": "Philippine central bank governor expects economy to recover in 2027 and says a rate pause depends on inflation",
-   "detail": "The governor of the Philippine central bank said growth has probably bottomed out and should recover strongly as government infrastructure spending picks up again, Reuters reports. He said any pause in rate moves will depend on inflation.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "4b3f806e0489664b"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5677o5cfv24",
-     "url": "https://bsky.app/profile/reuters.com/post/3n5677o5cfv24"
-    }
-   ],
-   "model": "opus",
-   "run_id": "4ae8437e4269",
-   "created_at": "2026-12-21T09:15:57Z"
   }
  ]
 }
