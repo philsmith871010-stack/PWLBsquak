@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T08:35:50Z",
+ "generated_at": "2026-12-31T09:01:26Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "f1d4ebda0e6a",
+   "ts": "2026-12-31T09:00:34Z",
+   "headline": "Iran's foreign minister says fresh US strikes would put the entire region at risk and set back peace efforts, Reuters reports",
+   "detail": "Abbas Araqchi made the remarks on Thursday, after the New York Times reported that President Trump was weighing a new round of attacks on Iran.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "80171a3791da7350"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5xd2ua6sq2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5xd2ua6sq2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "42d042feea54",
+   "created_at": "2026-12-31T09:01:26Z"
+  },
   {
    "id": "bd4a8c6de4e5",
    "ts": "2026-12-31T08:35:05Z",
@@ -4295,27 +4316,6 @@
    "model": "opus",
    "run_id": "4212b3086003",
    "created_at": "2026-12-18T19:51:02Z"
-  },
-  {
-   "id": "2a558e1b44d9",
-   "ts": "2026-12-18T19:15:17Z",
-   "headline": "Fed's Williams says demand-driven inflation points to a need for tighter US monetary policy",
-   "detail": "New York Fed President John Williams told CNBC on Friday that the forces behind high inflation are shifting towards demand and call for a tighter policy stance from the Federal Reserve, Reuters reports.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "e42342df4b4b40a3"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xpe3stip2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4xpe3stip2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "04c40b0e7d8e",
-   "created_at": "2026-12-18T19:15:57Z"
   }
  ]
 }
