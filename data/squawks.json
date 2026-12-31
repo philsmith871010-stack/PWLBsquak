@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T06:01:34Z",
+ "generated_at": "2026-12-31T07:25:57Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "a3e5c071dd26",
+   "ts": "2026-12-31T07:25:06Z",
+   "headline": "Seven tankers ablaze after striking naval mines in Strait of Hormuz, Iran's army says, Reuters reports",
+   "detail": "Iranian state media cited the country's army on Thursday as saying the seven vessels had caught fire since 11:30 p.m. on Wednesday, according to Reuters.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "5f9779c86dc82bcd"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5x5q56g3z2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5x5q56g3z2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1a7eab198ae7",
+   "created_at": "2026-12-31T07:25:57Z"
+  },
   {
    "id": "4207155dc1f1",
    "ts": "2026-12-31T04:10:08Z",
@@ -4295,27 +4316,6 @@
    "model": "opus",
    "run_id": "7692f4cc41c2",
    "created_at": "2026-12-18T18:35:48Z"
-  },
-  {
-   "id": "2d8deb48f4f8",
-   "ts": "2026-12-18T17:50:14Z",
-   "headline": "RBI minutes show most Indian rate setters backed an outsized hike to anchor inflation expectations",
-   "detail": "Minutes of the Reserve Bank of India's policy meeting, released on Friday, show most members favoured a larger rate rise to reinforce the central bank's inflation-fighting credibility as price pressures broaden, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "b8487f374f206ec3"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xklyoe2a2p",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4xklyoe2a2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "84b30b2d883e",
-   "created_at": "2026-12-18T17:50:55Z"
   }
  ]
 }
