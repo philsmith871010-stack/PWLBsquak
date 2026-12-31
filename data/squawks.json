@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T09:31:12Z",
+ "generated_at": "2026-12-31T10:05:59Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "2a0c682b48b8",
+   "ts": "2026-12-31T10:05:09Z",
+   "headline": "China to give euro a larger weight than the US dollar in its CFETS yuan basket from 2027, Reuters reports",
+   "detail": "China's foreign exchange trade platform said on Thursday it will change the currency weightings of the CFETS yuan basket in 2027. The euro will replace the US dollar as the basket's most heavily weighted currency, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "9f580882202ec087"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5xgod7uyz24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5xgod7uyz24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "11c0f0d9cc7a",
+   "created_at": "2026-12-31T10:05:59Z"
+  },
   {
    "id": "0b80e2b15ced",
    "ts": "2026-12-31T09:30:26Z",
@@ -4295,27 +4316,6 @@
    "model": "opus",
    "run_id": "a784d7f44c5a",
    "created_at": "2026-12-21T06:26:06Z"
-  },
-  {
-   "id": "bcfb0b238a66",
-   "ts": "2026-12-18T22:15:19Z",
-   "headline": "US imposes new Iran-related sanctions aimed at Tehran's trade in petroleum and petrochemical products",
-   "detail": "The US State Department announced the new sanctions on Friday, targeting Iran's petroleum and petrochemical products trade, Reuters reports. No market reaction was reported.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "52148f3121e76266"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xzfz3bzf2o",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4xzfz3bzf2o"
-    }
-   ],
-   "model": "opus",
-   "run_id": "86168777769b",
-   "created_at": "2026-12-18T22:15:56Z"
   }
  ]
 }
