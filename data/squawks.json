@@ -1,8 +1,131 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T20:35:49Z",
+ "generated_at": "2026-12-31T06:01:34Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "4207155dc1f1",
+   "ts": "2026-12-31T04:10:08Z",
+   "headline": "Trump sets 15% tariff on refined copper imports from 1 January, rising to 30% a year later; copper price jumps",
+   "detail": "The US president signed the proclamation on Wednesday, Reuters reports. The FT reports that copper jumped after the announcement.",
+   "category": "geopolitics",
+   "importance": 2,
+   "source_event_ids": [
+    "6c34191b737291bc",
+    "b862e1b9ad03a111"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5wstj4ipi2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5wstj4ipi2h"
+    },
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5wuviosns2v",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5wuviosns2v"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ef41f01d1d13",
+   "created_at": "2026-12-31T06:01:34Z"
+  },
+  {
+   "id": "c0bd49bcee67",
+   "ts": "2026-12-31T03:30:37Z",
+   "headline": "Dollar on course for its largest annual gain in more than a decade as global stocks dip, Reuters reports",
+   "detail": "Global stocks eased on the final trading day of 2026 amid investor wariness over AI. Reuters separately reports gold heading for its biggest annual fall since 2013 after hawkish Fed minutes reinforced expectations of further US rate rises next year.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "4ada983caac84a45",
+    "26a6dec75bbb8b0f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5wqmtp7ql2a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5wqmtp7ql2a"
+    },
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5wh4ae27v2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5wh4ae27v2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ef41f01d1d13",
+   "created_at": "2026-12-31T06:01:34Z"
+  },
+  {
+   "id": "88731e16718a",
+   "ts": "2026-12-31T03:20:17Z",
+   "headline": "Trump signs law banning Chinese cars until at least 2042, White House official tells Reuters",
+   "detail": "The US president signed the legislation on Wednesday, according to a White House official cited by Reuters.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "4983fbe5368bcced"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5wq2eu4bl2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5wq2eu4bl2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ef41f01d1d13",
+   "created_at": "2026-12-31T06:01:34Z"
+  },
+  {
+   "id": "14318c3e8859",
+   "ts": "2026-12-31T02:00:56Z",
+   "headline": "Oil jumps more than 2% after new Houthi strikes on Riyadh and reports Trump is weighing military action on Iran",
+   "detail": "Reuters reports oil prices up more than 2% on Thursday after Houthi strikes on Riyadh led Saudi authorities to issue a danger alert for the capital. The FT links the rise to fears of a new attack on Iran, with Trump reported to be seriously considering a return to major strikes.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "a5ecc46859871f8c",
+    "89f5fc016515e909"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5wlmikgrt2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5wlmikgrt2p"
+    },
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5wwcejl6b2l",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5wwcejl6b2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ef41f01d1d13",
+   "created_at": "2026-12-31T06:01:34Z"
+  },
+  {
+   "id": "8d348067b369",
+   "ts": "2026-12-31T01:50:10Z",
+   "headline": "China's factory activity contracts for a third month in December, official PMI shows, Reuters reports",
+   "detail": "The official survey published on Thursday showed manufacturing conditions worsening for a third consecutive month. Reuters cites sluggish consumer demand as weighing on the sector and on business sentiment.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "a985fcf420702cab"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5wkz7t6st2l",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5wkz7t6st2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ef41f01d1d13",
+   "created_at": "2026-12-31T06:01:34Z"
+  },
   {
    "id": "a9c0afc73137",
    "ts": "2026-12-30T20:35:07Z",
@@ -4193,111 +4316,6 @@
    "model": "opus",
    "run_id": "84b30b2d883e",
    "created_at": "2026-12-18T17:50:55Z"
-  },
-  {
-   "id": "0156a4327ac3",
-   "ts": "2026-12-18T17:40:12Z",
-   "headline": "Trump to receive White House recommendation on whether to fire Fed Governor Cook soon, Hassett says",
-   "detail": "White House economic adviser Kevin Hassett said on Friday that President Trump will soon review a report recommending whether to dismiss Federal Reserve Governor Lisa Cook. The report follows a White House hearing earlier this week on her alleged false statements on mortgage applications, Reuters reports.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "469410a160c180ee"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xk22drgb2f",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4xk22drgb2f"
-    }
-   ],
-   "model": "opus",
-   "run_id": "738ec6ca6505",
-   "created_at": "2026-12-18T17:41:08Z"
-  },
-  {
-   "id": "0e66790a96b9",
-   "ts": "2026-12-18T17:10:12Z",
-   "headline": "UAE stock markets fall on Friday as Iranian tanker strikes raise fresh shipping risk fears in the region",
-   "detail": "Reuters reports that UAE equities declined on Friday. Maritime security sources said Iran had hit at least eight oil tankers across the Middle East in the previous 24 hours, and Tehran has denied any serious talks with the US.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "4853bd602b8e01b1"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xiefwaos23",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4xiefwaos23"
-    }
-   ],
-   "model": "opus",
-   "run_id": "265064c41de0",
-   "created_at": "2026-12-18T17:11:01Z"
-  },
-  {
-   "id": "7d295374ba59",
-   "ts": "2026-12-18T15:25:05Z",
-   "headline": "BoE's Mann says central banks should act early to head off high inflation risk, after backing a hike this week",
-   "detail": "MPC member Catherine Mann, one of the minority who voted unsuccessfully to raise Bank Rate at this week's meeting, said central banks should move early against the risk of high inflation, Reuters reports.",
-   "category": "boe",
-   "importance": 2,
-   "source_event_ids": [
-    "6c8dd73c6cd42fa4"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xcih4pza24",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4xcih4pza24"
-    }
-   ],
-   "model": "opus",
-   "run_id": "80b1331a4706",
-   "created_at": "2026-12-18T15:25:55Z"
-  },
-  {
-   "id": "af0821820275",
-   "ts": "2026-12-18T15:10:11Z",
-   "headline": "Dutch central bank raises its Netherlands growth outlook for this year and next as AI investment lifts chip exports",
-   "detail": "The Dutch central bank (DNB) said on Friday that the Dutch economy will grow much faster this year and next than it had previously forecast. It said global investment in artificial intelligence is boosting exports from the country's semiconductor sector.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "151af696da969956"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xbnsiu7n2s",
-     "url": "https://bsky.app/profile/reuters.com/post/3n4xbnsiu7n2s"
-    }
-   ],
-   "model": "opus",
-   "run_id": "570965eb32c9",
-   "created_at": "2026-12-18T15:10:58Z"
-  },
-  {
-   "id": "56a28c0628be",
-   "ts": "2026-12-18T14:26:00Z",
-   "headline": "FT says US Treasury Secretary Bessent's 'stealth QE' is stepping up and is already straining funding markets",
-   "detail": "The Financial Times published an analysis piece saying US Treasury Secretary Scott Bessent's approach, which it calls 'stealth QE', is intensifying. The FT reports that it is already causing some stress in funding markets.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "bf726cade7c41daa"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4x76snizf2q",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n4x76snizf2q"
-    }
-   ],
-   "model": "opus",
-   "run_id": "82c8d66989c5",
-   "created_at": "2026-12-18T14:31:10Z"
   }
  ]
 }
