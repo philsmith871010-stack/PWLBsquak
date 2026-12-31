@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T14:25:50Z",
+ "generated_at": "2026-12-31T15:11:03Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "df9ac94f4541",
+   "ts": "2026-12-31T15:10:11Z",
+   "headline": "Indian government bonds record weakest year since 2022 amid higher oil prices and central bank rate rises, Reuters reports",
+   "detail": "Reuters reports that Indian government debt closed 2026 with its poorest annual performance in four years. It attributes the losses to surging oil prices, higher US yields and aggressive rate rises by India's central bank to curb inflation.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "11d8c564c2fbf1b0"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5xxprscoy2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5xxprscoy2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1c976911f3f3",
+   "created_at": "2026-12-31T15:11:03Z"
+  },
   {
    "id": "4d6e13185f66",
    "ts": "2026-12-31T14:25:06Z",
@@ -4289,27 +4310,6 @@
    "model": "opus",
    "run_id": "86a7fcb893d2",
    "created_at": "2026-12-21T13:55:47Z"
-  },
-  {
-   "id": "da6f69fb3b48",
-   "ts": "2026-12-21T13:45:11Z",
-   "headline": "Future of the Fed's rate-projection chart is unclear as Warsh overhauls its public communications, Reuters reports",
-   "detail": "Reuters reports that it is uncertain whether the Federal Reserve will keep its year-ahead interest rate projections while Warsh revamps how the central bank communicates. The report notes that each December's projections have more often than not ended up within a quarter of a percentage point of the policy rate a year later.",
-   "category": "global_rates",
-   "importance": 1,
-   "source_event_ids": [
-    "8b2d0f7f6c102c2f"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56ockowoa2g",
-     "url": "https://bsky.app/profile/reuters.com/post/3n56ockowoa2g"
-    }
-   ],
-   "model": "opus",
-   "run_id": "30d1c1a37bec",
-   "created_at": "2026-12-21T13:46:00Z"
   }
  ]
 }
