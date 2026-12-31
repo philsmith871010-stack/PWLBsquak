@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T13:41:04Z",
+ "generated_at": "2026-12-31T14:16:02Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "d7393ea4d45d",
+   "ts": "2026-12-31T14:15:14Z",
+   "headline": "Houthis start placing drifting naval mines in southern Red Sea, Saudi-led coalition says, Reuters reports",
+   "detail": "The Saudi-led coalition said on Thursday that Yemen's Houthis had started deploying drifting mines in the southern Red Sea, describing it as a threat to commercial shipping and global supply chains, according to Reuters.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "a74c74900941da21"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5xunjenhu2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5xunjenhu2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9ee37260b08f",
+   "created_at": "2026-12-31T14:16:02Z"
+  },
   {
    "id": "92ead494d7ed",
    "ts": "2026-12-31T13:40:16Z",
@@ -4289,27 +4310,6 @@
    "model": "opus",
    "run_id": "173b387c1f0e",
    "created_at": "2026-12-21T13:31:15Z"
-  },
-  {
-   "id": "487091b5c1d2",
-   "ts": "2026-12-21T11:36:42Z",
-   "headline": "EU member states fail to agree on 'Made in Europe' local content rules and car emissions as talks collapse",
-   "detail": "The Financial Times reports that EU talks on 'Made in Europe' local content requirements and car emissions rules have broken down because member states could not reach agreement.",
-   "category": "geopolitics",
-   "importance": 1,
-   "source_event_ids": [
-    "596cdb780becac4c"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n56h4th2pu2n",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n56h4th2pu2n"
-    }
-   ],
-   "model": "opus",
-   "run_id": "f82f3dbaf6e4",
-   "created_at": "2026-12-21T11:40:59Z"
   }
  ]
 }
