@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T06:21:00Z",
+ "generated_at": "2027-01-01T11:46:00Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "ca4cf7044013",
+   "ts": "2027-01-01T11:45:11Z",
+   "headline": "RBI reports $166.88 billion of total inflows through its concessional forex swap facility, Reuters reports",
+   "detail": "The Reserve Bank of India put aggregate inflows under the concessional foreign-exchange swap scheme at $166.88 billion, Reuters reports. The facility was set up to help banks and state-run companies hedge funds raised overseas.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "5e3c94c81449ec0e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n624q4lqwh2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n624q4lqwh2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "18c70bbf3db6",
+   "created_at": "2027-01-01T11:46:00Z"
+  },
   {
    "id": "69ab12a84a27",
    "ts": "2027-01-01T06:16:01Z",
@@ -4283,27 +4304,6 @@
    "model": "opus",
    "run_id": "38bf202aeb1f",
    "created_at": "2026-12-22T06:05:50Z"
-  },
-  {
-   "id": "d8ad532f3b3c",
-   "ts": "2026-12-22T04:30:20Z",
-   "headline": "Oil steady on Tuesday as Saudi crude exports reach highest since February and ships are attacked in Hormuz",
-   "detail": "Reuters reports little change in oil prices on Tuesday, with attacks on ships in the Strait of Hormuz offset by a surge in Saudi crude exports.",
-   "category": "energy",
-   "importance": 1,
-   "source_event_ids": [
-    "7e4e0762c185ad45"
-   ],
-   "sources": [
-    {
-     "author": "reuters.com",
-     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5a7rdkkga2p",
-     "url": "https://bsky.app/profile/reuters.com/post/3n5a7rdkkga2p"
-    }
-   ],
-   "model": "opus",
-   "run_id": "761dea51596c",
-   "created_at": "2026-12-22T06:01:24Z"
   }
  ]
 }
