@@ -1,8 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T15:01:25Z",
+ "generated_at": "2027-01-01T16:36:07Z",
  "count": 200,
  "squawks": [
+  {
+   "id": "c5642f4bfa54",
+   "ts": "2027-01-01T16:34:05Z",
+   "headline": "Saudi finance minister signs off 2027 borrowing plan with financing needs of about $67.42 billion, Reuters reports",
+   "detail": "Saudi Arabia's state news agency said on Friday that the finance minister had approved the 2027 borrowing plan, which puts financing needs at about 253 billion riyals ($67.42 billion). Reuters reports that the kingdom's economy is coming under pressure.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "b693543de5221288"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n62mupyeba23",
+     "url": "https://bsky.app/profile/reuters.com/post/3n62mupyeba23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "cb88bfd59d74",
+   "created_at": "2027-01-01T16:36:07Z"
+  },
   {
    "id": "01516c99ba0b",
    "ts": "2027-01-01T15:01:03Z",
@@ -4278,27 +4299,6 @@
      "author": "financialtimes.com",
      "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5acvoimm72c",
      "url": "https://bsky.app/profile/financialtimes.com/post/3n5acvoimm72c"
-    }
-   ],
-   "model": "opus",
-   "run_id": "38bf202aeb1f",
-   "created_at": "2026-12-22T06:05:50Z"
-  },
-  {
-   "id": "640d49ab73d4",
-   "ts": "2026-12-22T05:26:27Z",
-   "headline": "Euro heads for its largest annual fall in over ten years amid French bond sell-off and high energy costs, FT reports",
-   "detail": "The Financial Times reports that a sell-off in French government bonds and elevated energy prices have helped wipe out most of the gains the euro made last year.",
-   "category": "global_rates",
-   "importance": 2,
-   "source_event_ids": [
-    "9b7cf74ac2de9860"
-   ],
-   "sources": [
-    {
-     "author": "financialtimes.com",
-     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5acvowz6p2v",
-     "url": "https://bsky.app/profile/financialtimes.com/post/3n5acvowz6p2v"
     }
    ],
    "model": "opus",
